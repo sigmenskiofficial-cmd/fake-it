@@ -1,7 +1,6 @@
 name: Publish web version
+# manual only: turn on Settings -> Pages -> Source: GitHub Actions first, then run this from the Actions tab
 on:
-  push:
-    branches: [main, master]
   workflow_dispatch:
 permissions:
   contents: read
