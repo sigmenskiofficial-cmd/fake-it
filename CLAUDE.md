@@ -51,7 +51,7 @@ All must pass with 0 JS errors before you call anything done. Add tests for ever
 8. Hints rewritten: every hint is a 2–4 word clue in English and Bulgarian (tested: no one-word hints). Rule of thumb: a hint must clearly belong to the word but fit 2–3 other words in the same category, so the impostor can bluff without knowing the answer ("Offside" -> "referee's whistle call", not "Flag"; "Mars" -> "rocky planet next door", not "the red planet"). The impostor card also shows the category (except on Hard).
 
 ## Known limitations (be honest about these)
-- APK never built in the original environment (Gradle/Maven hosts were blocked). Android parts, FLAG_SECURE and back button are untested on a device. If you can build here, do it and report the real result.
+- APK is built by GitHub Actions (repo sigmenskiofficial-cmd/fake-it, Releases -> "Fake It (latest build)" -> FakeIt.apk, rebuilt on every push). First green build 2026-12-13, ~4.3 MB, debug-signed, contains the current src/www. Not yet confirmed installed/played on a real phone: FLAG_SECURE and back button still untested on a device.
 - Bulgarian text is hand-written, not proofread by a native speaker.
 - No per-entry difficulty; difficulty only changes the hint.
 - Offline worker / Add to Home screen untested on a real phone. TalkBack untested.
