@@ -1,0 +1,8 @@
+{
+  "appId": "com.fakeit.game",
+  "appName": "Fake It",
+  "webDir": "src/www",
+  "backgroundColor": "#101117",
+  "android": { "allowMixedContent": false },
+  "plugins": { "SplashScreen": { "launchShowDuration": 0 } }
+}

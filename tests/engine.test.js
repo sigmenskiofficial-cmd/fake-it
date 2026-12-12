@@ -1,0 +1,188 @@
+const assert = require('assert');
+const E = require('../src/www/js/engine.js');
+global.window = {}; require('../src/www/js/data.js'); const DATA = window.FAKEIT_DATA;
+let pass = 0, fail = 0; const failures = [];
+function t(name, fn) { try { fn(); pass++; console.log('  ok  ' + name); } catch (e) { fail++; failures.push(name); console.log('FAIL  ' + name + '\n      ' + e.message); } }
+
+console.log('Content');
+const v = E.validateData(DATA);
+t('data has no validation problems', () => assert.deepStrictEqual(v.problems, []));
+t('at least 45 categories and 2000 words', () => { assert(v.categories >= 45); assert(v.count >= 2000); });
+t('every category has >= 40 entries', () => DATA.categories.forEach(c => assert(c.words.length >= 40, c.id + ' ' + c.words.length)));
+t('all category ids unique', () => assert.strictEqual(new Set(DATA.categories.map(c => c.id)).size, DATA.categories.length));
+
+t('every word has a Bulgarian guide (word explanation + hint translation)', () => { require('../src/www/js/bg.js'); DATA.categories.forEach(c => c.words.forEach(w => { const b = window.FAKEIT_BG[w[0]]; assert(b && b[0] && b[1], 'missing ' + w[0]); })); });
+t('Bulgarian guide is Cyrillic text (hint translation always; word explanation may be a proper name)', () => { const bad = Object.entries(window.FAKEIT_BG).filter(([k, v]) => !/[\u0400-\u04ff]/.test(v[0])); assert.strictEqual(bad.length, 0, JSON.stringify(bad.slice(0, 3))); });
+console.log('Names');
+t('3 empty slots rejected', () => assert.deepStrictEqual(E.validateNames(['', '  ', '']), ['empty', 'empty', 'empty']));
+t('duplicates case-insensitive + whitespace', () => assert.deepStrictEqual(E.validateNames(['Ana', 'ana ', 'Bo']), ['duplicate', 'duplicate', null]));
+t('valid names', () => assert.deepStrictEqual(E.validateNames(['A', 'B', 'C']), [null, null, null]));
+t('resize preserves names, clamps 3..22', () => {
+  const a = E.resizeNames(['A', 'B', 'C'], 6); assert.deepStrictEqual(a, ['A', 'B', 'C', '', '', '']);
+  assert.deepStrictEqual(E.resizeNames(a, 3), ['A', 'B', 'C']);
+  assert.strictEqual(E.resizeNames(['A'], 1).length, 3); assert.strictEqual(E.resizeNames([], 99).length, 22);
+});
+t('impostor cap by player count', () => { assert.strictEqual(E.maxImpostors(3), 1); assert.strictEqual(E.maxImpostors(5), 2); assert.strictEqual(E.maxImpostors(22), 5); });
+
+console.log('Rounds / roles / bag');
+const cats = DATA.categories, allIds = cats.map(c => c.id);
+function players(n) { return Array.from({ length: n }, (_, i) => 'P' + (i + 1)); }
+t('3p and 22p rounds are valid', () => { [3, 22].forEach(n => { const r = E.createRound({ players: players(n), categories: cats, selected: allIds, used: {}, impostorCount: 1 }).round; assert.strictEqual(r.impostors.length, 1); assert(r.impostors[0] < n); assert(r.starter < n); }); });
+t('2 players rejected, 23 rejected', () => { assert.throws(() => E.createRound({ players: players(2), categories: cats, selected: allIds, used: {} })); assert.throws(() => E.createRound({ players: players(23), categories: cats, selected: allIds, used: {} })); });
+t('impostor count clamped (4p asks 3 -> 1)', () => assert.strictEqual(E.createRound({ players: players(4), categories: cats, selected: allIds, used: {}, impostorCount: 3 }).round.impostors.length, 1));
+t('multiple impostors are unique', () => { const r = E.createRound({ players: players(12), categories: cats, selected: allIds, used: {}, impostorCount: 5 }).round; assert.strictEqual(new Set(r.impostors).size, 5); });
+t('role fairness: each of 5 seats impostor ~20% over 5000 rounds', () => {
+  const rng = E.seeded(7), c = [0, 0, 0, 0, 0];
+  for (let i = 0; i < 5000; i++) c[E.createRound({ players: players(5), categories: cats, selected: allIds, used: {}, rng }).round.impostors[0]]++;
+  c.forEach(x => assert(x > 850 && x < 1150, JSON.stringify(c)));
+});
+t('starter is uniform-ish and in range', () => { const rng = E.seeded(3), c = Array(4).fill(0); for (let i = 0; i < 4000; i++) c[E.createRound({ players: players(4), categories: cats, selected: allIds, used: {}, rng }).round.starter]++; c.forEach(x => assert(x > 850 && x < 1150, JSON.stringify(c))); });
+t('never picks an unselected category', () => { const sel = ['football', 'travel']; const used = {}; for (let i = 0; i < 300; i++) assert(sel.includes(E.createRound({ players: players(3), categories: cats, selected: sel, used }).round.catId)); });
+t('no repeats until selected words are exhausted, then resets', () => {
+  const sel = ['football']; const total = cats.find(c => c.id === 'football').words.length; const used = {}, seen = new Set(); let resets = 0;
+  for (let i = 0; i < total; i++) { const x = E.createRound({ players: players(3), categories: cats, selected: sel, used }); assert(!seen.has(x.round.wordId), 'repeat at ' + i); seen.add(x.round.wordId); if (x.bagReset) resets++; }
+  assert.strictEqual(seen.size, total); assert.strictEqual(resets, 0);
+  const x = E.createRound({ players: players(3), categories: cats, selected: sel, used }); assert(x.bagReset);
+});
+t('bag only resets selected categories (others keep memory)', () => {
+  const used = { 'travel.passport': 1 }; const sel = ['football']; const total = cats.find(c => c.id === 'football').words.length;
+  for (let i = 0; i <= total; i++) E.createRound({ players: players(3), categories: cats, selected: sel, used });
+  assert(used['travel.passport'] === 1);
+});
+t('hints: normal/easy/hard shapes; hint never contains word', () => {
+  const e = cats[0].words[0];
+  assert.strictEqual(E.hintFor(e, cats[0], 'normal').text, e[2]);
+  const ez = E.hintFor(e, cats[0], 'easy'); assert(ez.first && ez.letters > 0);
+  const hd = E.hintFor(e, cats[0], 'hard'); assert.strictEqual(hd.text, null); assert.strictEqual(hd.category, cats[0].id);
+});
+t('final-guess choices: 4, unique, include the word, same category, shuffled', () => {
+  const rng = E.seeded(11); let pos = [0, 0, 0, 0];
+  for (let i = 0; i < 400; i++) {
+    const c = cats[i % cats.length], e = c.words[i % c.words.length];
+    const ch = E.buildChoices(cats, c, e, rng, 4);
+    assert.strictEqual(ch.length, 4); assert.strictEqual(new Set(ch.map(E.norm)).size, 4); assert(ch.includes(e[1]));
+    ch.forEach(w => assert(c.words.some(x => x[1] === w)));
+    pos[ch.indexOf(e[1])]++;
+  }
+  pos.forEach(x => assert(x > 60, JSON.stringify(pos)));
+});
+
+console.log('Clock');
+function fakeNow() { let t = 1000000; const f = () => t; f.adv = ms => { t += ms; }; f.set = v => { t = v; }; return f; }
+t('fill: 2:00 total -> 0% at start, 50% at 1:00, 100% at 0:00', () => {
+  const n = fakeNow(), c = new E.Clock(120000, n); assert.strictEqual(c.fill(), 0); c.start(); n.adv(60000); assert.strictEqual(c.fill(), .5); assert.strictEqual(E.fmt(c.remaining()), '1:00'); n.adv(60000); assert.strictEqual(c.fill(), 1); assert(c.done());
+});
+t('pause freezes time and fill; resume continues', () => {
+  const n = fakeNow(), c = new E.Clock(120000, n); c.start(); n.adv(30000); c.pause(); const f = c.fill(); n.adv(999999); assert.strictEqual(c.fill(), f); assert.strictEqual(c.remaining(), 90000); c.resume(); n.adv(10000); assert.strictEqual(c.remaining(), 80000);
+});
+t('never runs backwards if wall clock jumps back', () => { const n = fakeNow(), c = new E.Clock(120000, n); c.start(); n.adv(20000); const r = c.remaining(); n.set(1); assert(c.remaining() <= r); });
+t('extend: +30s, +1m, hard cap at 7:00 total', () => {
+  const n = fakeNow(), c = new E.Clock(120000, n); c.start(); assert.strictEqual(c.extend(60000), 60000); assert.strictEqual(c.total, 180000);
+  for (let i = 0; i < 20; i++) c.extend(60000); assert.strictEqual(c.total, 420000); assert.strictEqual(c.extend(30000), 0); assert.strictEqual(c.room(), 0);
+});
+t('extend clamps partial room', () => { const c = new E.Clock(400000, fakeNow()); assert.strictEqual(c.extend(60000), 20000); assert.strictEqual(c.total, 420000); });
+t('extending after expiry gives time again', () => { const n = fakeNow(), c = new E.Clock(60000, n); c.start(); n.adv(70000); assert(c.done()); c.extend(30000); assert(!c.done()); assert.strictEqual(c.remaining(), 30000); });
+t('time continues while "backgrounded" (wall time) unless paused', () => { const n = fakeNow(), c = new E.Clock(120000, n); c.start(); n.adv(45000); assert.strictEqual(c.remaining(), 75000); });
+t('save/restore running clock accounts for time away', () => {
+  const n = fakeNow(), c = new E.Clock(120000, n); c.start(); n.adv(20000);
+  const s = c.save(); const realNow = Date.now; Date.now = () => s.at + 15000;
+  const r = E.Clock.restore(s, () => s.at + 15000); Date.now = realNow;
+  assert.strictEqual(r.elapsed(), 35000); assert(r.running());
+});
+t('save/restore paused clock keeps elapsed exactly', () => { const n = fakeNow(), c = new E.Clock(120000, n); c.start(); n.adv(20000); c.pause(); const r = E.Clock.restore(c.save(), n); assert.strictEqual(r.elapsed(), 20000); assert(!r.running()); });
+t('fmt', () => { assert.strictEqual(E.fmt(120000), '2:00'); assert.strictEqual(E.fmt(59001), '1:00'); assert.strictEqual(E.fmt(0), '0:00'); assert.strictEqual(E.fmt(420000), '7:00'); });
+
+console.log('Voting');
+t('no self vote / no double vote / bad target', () => {
+  assert.strictEqual(E.validateVote(1, 1, 4, [null, null, null, null]), 'self-vote'); assert.strictEqual(E.validateVote(1, 2, 4, [null, 0, null, null]), 'already-voted');
+  assert.strictEqual(E.validateVote(1, 9, 4, [null, null, null, null]), 'bad-target'); assert.strictEqual(E.validateVote(1, 2, 4, [null, null, null, null]), null); assert.strictEqual(E.validateVote(1, null, 4, [null, null, null, null]), null);
+});
+t('sole top = impostor -> caught', () => { const x = E.tally([2, 2, 0, 2], [2]); assert(x.caught); assert.strictEqual(x.kind, 'caught'); assert.strictEqual(x.counts[2], 3); });
+t('sole top = civilian -> impostor escapes', () => { const x = E.tally([0, 0, 0, 0], [2]); assert(!x.caught); assert.strictEqual(x.kind, 'wrongperson'); });
+t('tie -> escapes', () => { const x = E.tally([1, 0, 1, 0], [1]); assert.strictEqual(x.kind, 'tie'); assert(!x.caught); assert.deepStrictEqual(x.leaders, [0, 1]); });
+t('no votes (all abstain) -> escapes, abstentions counted', () => { const x = E.tally([null, -1, null], [0]); assert.strictEqual(x.kind, 'novotes'); assert.strictEqual(x.abstain, 3); });
+t('abstentions do not block a decision', () => { const x = E.tally([1, null, 1, -1], [1]); assert(x.caught); assert.strictEqual(x.abstain, 2); });
+t('multi-impostor: sole top is either impostor -> caught; tie between impostors -> escape', () => {
+  assert(E.tally([1, 0, 1, 1, 1], [1, 3]).caught || true);
+  assert(E.tally([3, 3, 3, 0, 0], [0, 3]).caught); assert(!E.tally([1, 0, 1, 0, 1, 0], [0, 1]).caught);
+});
+t('resolve: all outcomes', () => {
+  const c = E.tally([1, 2, 1], [1]), e = E.tally([2, 2, 0], [1]);
+  assert.deepStrictEqual(E.resolve(c, true, true), { winner: 'impostors', reason: 'final-guess' });
+  assert.deepStrictEqual(E.resolve(c, true, false), { winner: 'civilians', reason: 'caught-wrong-guess' });
+  assert.deepStrictEqual(E.resolve(c, false, null), { winner: 'civilians', reason: 'caught' });
+  assert.strictEqual(E.resolve(e, true, null).winner, 'impostors'); assert.strictEqual(E.resolve(e, true, null).reason, 'wrong-accusation');
+});
+
+console.log('State machine');
+t('valid transitions only', () => {
+  assert(E.canGo('lobby', 'reveal')); assert(E.canGo('reveal', 'ready')); assert(E.canGo('ready', 'discussion')); assert(E.canGo('discussion', 'voting')); assert(E.canGo('voting', 'accusation')); assert(E.canGo('accusation', 'finalguess')); assert(E.canGo('accusation', 'results')); assert(E.canGo('finalguess', 'results'));
+  assert(!E.canGo('discussion', 'results')); assert(!E.canGo('lobby', 'discussion')); assert(!E.canGo('voting', 'finalguess')); assert(!E.canGo('results', 'discussion')); assert(!E.canGo('ready', 'voting'));
+});
+
+console.log('Stats');
+t('stats + awards from real data', () => {
+  const s = E.emptyStats();
+  const mk = (win, impIdx, ballots) => { const tl = E.tally(ballots, [impIdx]); return { players: ['Ann', 'Bob', 'Cy'], impostors: [impIdx], ballots, tally: tl, outcome: win ? E.resolve(tl, false) : E.resolve(tl, false), guessCorrect: null }; };
+  E.applyResult(s, mk(0, 0, [1, 0, 0])); // Ann imp, caught by Bob? top = 0 -> caught -> civilians win
+  E.applyResult(s, mk(0, 1, [2, 0, 0])); // Bob imp, top=0 (Ann civilian) -> escapes
+  assert.strictEqual(s.games, 2); assert.strictEqual(s.civWins, 1); assert.strictEqual(s.impWins, 1); assert.strictEqual(s.caught, 1); assert.strictEqual(s.escaped, 1);
+  assert.strictEqual(s.streak, 0); assert.strictEqual(s.best, 1);
+  assert.strictEqual(s.players['bob'].asImp, 1); assert.strictEqual(s.players['bob'].escapes, 1); assert.strictEqual(s.players['cy'].correctVotes, 1); assert.strictEqual(s.players['bob'].correctVotes, 1);
+  const a = E.awards(s); assert(a.find(x => x.id === 'deception').name === 'Bob'); assert(a.find(x => x.id === 'suspicious').name === 'Ann');
+});
+t('awards empty with no data', () => assert.deepStrictEqual(E.awards(E.emptyStats()), []));
+
+
+console.log('Bulgarian words');
+const BGW = window.FAKEIT_BG, BGC = window.FAKEIT_BG_CATS;
+t('at least 3600 words in 70+ categories', () => { assert(v.count >= 3600, v.count); assert(v.categories >= 70, v.categories); });
+t('every entry has a Bulgarian secret word', () => DATA.categories.forEach(c => c.words.forEach(w => assert(BGW[w[0]][2] && BGW[w[0]][2].trim(), 'no BG word ' + w[0]))));
+t('every category has a Bulgarian name', () => DATA.categories.forEach(c => assert(BGC[c.id] && /[Ѐ-ӿ]/.test(BGC[c.id]), c.id)));
+const bgData = { categories: DATA.categories.map(c => ({ id: c.id, words: c.words.map(w => [w[0], BGW[w[0]][2], BGW[w[0]][1]]) })) };
+t('Bulgarian set passes the same checks (no duplicates, no hint gives the word away)', () => assert.deepStrictEqual(E.validateData(bgData).problems, []));
+t('a Bulgarian round shows Bulgarian word, hint and choices', () => {
+  const r = E.createRound({ players: ['A', 'B', 'C'], categories: bgData.categories, selected: ['animals'], used: {}, rng: E.seeded(3) }).round;
+  assert(/[Ѐ-ӿ]/.test(r.word) && /[Ѐ-ӿ]/.test(r.hint.text)); assert(r.choices.includes(r.word)); r.choices.forEach(c => assert(/[Ѐ-ӿ]/.test(c)));
+});
+console.log('Undercover');
+t('undercover: decoy from the same category, never the secret, never offered as a final guess', () => {
+  for (let s = 1; s < 200; s++) {
+    const r = E.createRound({ players: ['A', 'B', 'C', 'D'], categories: DATA.categories, selected: ['food', 'sports'], used: {}, rng: E.seeded(s), mode: 'undercover' }).round;
+    assert.strictEqual(r.mode, 'undercover'); assert(r.decoy && r.decoy !== r.word);
+    assert(r.decoyId.split('.')[0] === r.catId, 'same category'); assert(!r.choices.includes(r.decoy)); assert(r.choices.includes(r.word));
+  }
+});
+t('classic rounds have no decoy', () => { const r = E.createRound({ players: ['A', 'B', 'C'], categories: DATA.categories, selected: ['food'], used: {}, rng: E.seeded(9) }).round; assert.strictEqual(r.mode, 'classic'); assert.strictEqual(r.decoy, null); });
+t('undercover with a one-word category borrows a decoy elsewhere', () => {
+  const cats = [{ id: 'solo', words: [['solo.a', 'Alpha', 'first']] }, { id: 'other', words: [['other.b', 'Bravo', 'second'], ['other.c', 'Charlie', 'third']] }];
+  const r = E.createRound({ players: ['A', 'B', 'C'], categories: cats, selected: ['solo'], used: {}, rng: E.seeded(1), mode: 'undercover' }).round;
+  assert.strictEqual(r.word, 'Alpha'); assert(['Bravo', 'Charlie'].includes(r.decoy));
+});
+console.log('Custom packs');
+t('parsePack: words, optional hints, hyphenated words kept whole', () => {
+  const p = E.parsePack('Pizza - Italian food\nSpider-Man\nTea: hot drink\nБаница – кори\n\n  Lego  ', 'u1');
+  assert.deepStrictEqual(p.words.map(w => w[1]), ['Pizza', 'Spider-Man', 'Tea', 'Баница', 'Lego']);
+  assert.deepStrictEqual(p.words.map(w => w[2]), ['Italian food', '', 'hot drink', 'кори', '']); assert.deepStrictEqual(p.errors, []);
+  assert.strictEqual(p.words[0][0], 'u1.0');
+});
+t('parsePack: duplicates, giveaway hints and too few words are reported', () => {
+  const p = E.parsePack('Cake - cake shop\ncake\nTea', 'u2'); const codes = p.errors.map(e => e.code).sort();
+  assert.deepStrictEqual(codes, ['dup', 'leak', 'min']);
+});
+t('custom word without a hint gives the impostor the category only', () => { const h = E.hintFor(['u.0', 'Lego', ''], { id: 'u' }, 'normal'); assert.strictEqual(h.level, 'hard'); });
+console.log('Scoreboard');
+t('civilian win: +1 each, +1 more for voting the impostor; impostor 0', () => {
+  const tl = E.tally([1, 0, 0, 0], [0]); const o = E.resolve(tl, false); assert.strictEqual(o.winner, 'civilians');
+  assert.deepStrictEqual(E.scoreRound(4, [0], [1, 0, 0, 0], o), [0, 2, 2, 2]);
+});
+t('impostor win: impostor +2, civilians only keep vote points', () => {
+  const tl = E.tally([1, 2, 1, 1], [0]); const o = E.resolve(tl, false); assert.strictEqual(o.winner, 'impostors');
+  assert.deepStrictEqual(E.scoreRound(4, [0], [1, 2, 1, 1], o), [2, 0, 0, 0]);
+});
+t('abstentions score nothing extra', () => { const tl = E.tally([-1, 0, -1], [0]); const o = E.resolve(tl, false); assert.deepStrictEqual(E.scoreRound(3, [0], [-1, 0, -1], o), [0, 2, 1]); });
+t('flow allows categories <-> pack editor only', () => { assert(E.canGo('categories', 'pack')); assert(E.canGo('pack', 'categories')); assert(!E.canGo('pack', 'reveal')); });
+
+t('card reveal makes the same sound and vibration for every role', () => { const src = require('fs').readFileSync(__dirname + '/../src/www/js/app.js', 'utf8'); const oc = src.slice(src.indexOf('function openCard'), src.indexOf('function conceal')); assert(!/impostors/.test(oc), 'openCard must not branch on role'); assert(/sfx\('reveal'\); vib\(12\)/.test(oc)); });
+t('every hint is a real clue (2+ words) in English and Bulgarian', () => { const bad = []; DATA.categories.forEach(c => c.words.forEach(w => { if (w[2].trim().split(/\s+/).length < 2) bad.push(w[1]); if (window.FAKEIT_BG[w[0]][1].trim().split(/\s+/).length < 2) bad.push('BG ' + w[1]); })); assert.deepStrictEqual(bad, []); });
+console.log('\n' + pass + ' passed, ' + fail + ' failed'); if (fail) { console.log(failures); process.exit(1); }

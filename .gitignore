@@ -1,0 +1,9 @@
+node_modules/
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+shots/
+tests/e2e-result.json
+__pycache__/
+*.pyc
