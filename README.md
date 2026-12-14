@@ -1,3 +1,6 @@
+# What's new in 3.2
+More casual words, a new home screen, a mascot with 8 new moods and 100 improvements in total: see [IMPROVEMENTS.md](IMPROVEMENTS.md).
+
 # Fake It — offline pass-and-play impostor word game (V3.1)
 
 One phone, 3–22 players. Civilians see a secret word, the impostor sees only a hint.
@@ -13,7 +16,7 @@ Everything is offline: no network calls, no ads, no accounts, no locked content.
 
 ## What's new in V3.0
 - **Bulgarian words:** Settings → Word language plays every word, hint and final-guess answer in Bulgarian. It follows the UI language until you change it.
-- **3,716 words in 73 categories**, up from 3,162 in 62. New: Bulgarian Food, Bulgarian Traditions, Bugs, Farm, Beach & Summer, Winter & Snow, Camping & Hiking, Office Life, Toys & Childhood, Spooky Night, Detectives & Mystery. If you update from an older version, the new categories are switched on for you.
+- **3,497 everyday words in 73 categories** (v3.2 swapped 546 obscure words for 327 casual ones; see IMPROVEMENTS.md). Earlier: 3,716 words, up from 3,162 in 62. New: Bulgarian Food, Bulgarian Traditions, Bugs, Farm, Beach & Summer, Winter & Snow, Camping & Hiking, Office Life, Toys & Childhood, Spooky Night, Detectives & Mystery. If you update from an older version, the new categories are switched on for you.
 - **Undercover mode:** the impostor gets a different word from the same category and isn't told. Their card looks like everyone else's. If caught, they get the Final Chance, and their own word is never one of the 4 options.
 - **Your own packs:** Categories → Create your own pack. Write one word per line and add an optional hint after " - ". The editor rejects repeated words, hints that give the word away and packs with fewer than 5 words. A word without a hint gives the impostor only the pack name.
 - **Party scoreboard** on the results screen: civilian win +1, voting for an impostor +1, impostor win +2. It shows only the current players and has a Reset button. It is separate from the long-term Stats.
@@ -23,7 +26,7 @@ Everything is offline: no network calls, no ads, no accounts, no locked content.
 ## Layout
 - `src/www/` — the game (HTML/CSS/JS, no build step, no CDN, font bundled)
   - `js/engine.js` pure logic (rounds, roles, Undercover decoys, shuffle-bag, timer, votes, custom-pack parser, scoreboard, stats). Unit-tested.
-  - `js/data.js` English word database (73 categories, 3,716 entries `[id, word, hint]`)
+  - `js/data.js` English word database (73 categories, 3,497 entries `[id, word, hint]`)
   - `js/bg.js` Bulgarian data: `FAKEIT_BG[id] = [explanation, hint, word]`, `FAKEIT_BG_CATS[categoryId] = name`
   - `js/i18n.js` English + Bulgarian UI strings, `js/app.js` UI and phase flow
   - `manifest.webmanifest`, `sw.js`, `icons/` for the installable web version

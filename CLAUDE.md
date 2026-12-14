@@ -17,19 +17,19 @@ You are continuing work on **Fake It**, an offline pass-and-play impostor word p
 - `src/www/` — the whole game, plain HTML/CSS/JS, no build step.
   - `js/engine.js` — pure logic (UMD, `window.FakeIt` / `require`). Rounds, roles, shuffle-bag word picking, `hintFor` (easy/normal/hard), `buildChoices`, `pickDecoy` (Undercover), `createRound`, `Clock` (wall-clock, monotonic, pause/extend/save/restore), `validateVote`, `tally`, `resolve`, `parsePack` (custom packs), `scoreRound` (party scoreboard), `FLOW`/`canGo` state machine, stats + awards.
   - `js/app.js` — single IIFE UI. `VIEW[phase]` returns HTML, `POST[phase]` wires it up, actions via `data-a="name"` → `ACT.name`. `go(phase)` changes screens. Prefs in localStorage key `fakeit-v2`, live session in `fakeit-session-v2`. Test hook: `window.FakeItApp` (`ACT`, `G`, `P`, `phase`, `go`).
-  - `js/data.js` — `window.FAKEIT_DATA.categories[] = {id, name, color, icon(svg paths), words: [[id, word, hint], ...]}`. 73 categories, 3,716 entries. Ids look like `food.pizza`.
+  - `js/data.js` — `window.FAKEIT_DATA.categories[] = {id, name, color, icon(svg paths), words: [[id, word, hint], ...]}`. 73 categories, 3,497 entries (v3.2 swapped obscure words for everyday ones). Ids look like `food.pizza`.
   - `js/bg.js` — `FAKEIT_BG[id] = [bulgarianExplanation, bulgarianHint, bulgarianWord]`, `FAKEIT_BG_CATS[categoryId] = 'Bulgarian name'`. Every entry must have all three.
   - `js/i18n.js` — `window.I18N.en` / `.bg`, same keys in both (test this).
   - `css/app.css`, bundled Nunito font, `manifest.webmanifest`, `sw.js` (network-first, registers only on https top-level outside Capacitor), `icons/`.
 - `android/` — Capacitor 7 project (`webDir: src/www`), portrait, FLAG_SECURE `PrivacyPlugin.java`, no INTERNET permission, versionName 3.0. Run `npx cap sync android` after web changes.
 - `.github/workflows/android.yml` builds a debug APK; `pages.yml` publishes `src/www` to GitHub Pages.
-- `tests/engine.test.js` (58 unit tests), `tests/e2e.py` (74 Playwright checks), `tests/e2e_v3.py` (42 checks for V3 features).
+- `tests/engine.test.js` (64 unit tests), `tests/e2e.py` (75 Playwright checks), `tests/e2e_v3.py` (~42 checks for V3 features), `tests/e2e_v32.py` (47 checks for 3.2).
 
 ## How to run and test
 ```
 cd src/www && python3 -m http.server 8765      # keep running
 npm test                                        # unit tests
-python3 tests/e2e.py && python3 tests/e2e_v3.py # browser tests (need playwright + chromium)
+python3 tests/e2e.py && python3 tests/e2e_v3.py && python3 tests/e2e_v32.py # browser tests (need playwright + chromium)
 ```
 All must pass with 0 JS errors before you call anything done. Add tests for every new feature.
 
@@ -49,6 +49,7 @@ All must pass with 0 JS errors before you call anything done. Add tests for ever
 6. V3.1: full visual overhaul inspired by a competitor's bold style (not copied): red grid menus (`.scr`), dark grid gameplay (`.scr.dk`), Rubik display font, `charSvg(seed)` cartoon characters in app.js, category tiles (`.cgrid .cw .row`), voting character tiles (`.vgrid .opt.vt`). Grids use `grid-auto-rows:max-content` (otherwise rows shrink inside the scroll container).
 7. Animated mascot: `mascot(body, mode, stamp)` with modes idle (home), sneak (impostor card: slides in, shifty eyes, hand rub, sneaky sound), busted (civilians win: shake, hat flies, moustache falls, BUSTED stamp) and party (impostor wins: jumps, shades, hat flip, sparkles). Animations live in app.css under "mascot animations" and pause until the results stage is shown.
 8. Hints rewritten: every hint is a 2–4 word clue in English and Bulgarian (tested: no one-word hints). Rule of thumb: a hint must clearly belong to the word but fit 2–3 other words in the same category, so the impostor can bluff without knowing the answer ("Offside" -> "referee's whistle call", not "Flag"; "Mars" -> "rocky planet next door", not "the red planet"). The impostor card also shows the category (except on Hard).
+9. V3.2 ("make the words casual + 100 improvements", full list in IMPROVEMENTS.md): 546 obscure words removed, 327 everyday ones added (EN+BG, slang, Bulgarian life); new players start on the Everyday preset (`PRESETS` in app.js: everyday/party/kids/bg); new home (EN/BG + sound toggles, speech bubble, tappable mascot + characters, Last party + Quick start); mascot moods wave/wink/think/shock/sleep/laugh/nervous/spin used across screens; fair impostor rotation (`createRound({avoid})`), round counter, question helper, tap-clock pause, progress dots, confetti, share, crown, lobby shuffle/clear/impostor chips, settings sections, text size, auto theme, reset word history, landscape cover, toasts. Owner's taste: casual everyday words everyone at a Bulgarian party knows; no nerdy/obscure entries.
 
 ## Known limitations (be honest about these)
 - APK is built by GitHub Actions (repo sigmenskiofficial-cmd/fake-it, Releases -> "Fake It (latest build)" -> FakeIt.apk, rebuilt on every push). First green build 2026-12-13, ~4.3 MB, debug-signed, contains the current src/www. Not yet confirmed installed/played on a real phone: FLAG_SECURE and back button still untested on a device.

@@ -43,7 +43,8 @@ with sync_playwright() as p:
     # ---------- fresh install: new categories on, Bulgarian names, web-app files ----------
     b, c, pg = mk(p); pg.goto(URL); pg.wait_for_timeout(400)
     sel = ev(pg, "FakeItApp.P.selected")
-    ok('fresh install: 73 categories, the 11 new ones switched on', len(sel) == 73 and all(x in sel for x in NEW), len(sel))
+    ok('fresh install: starts on the Everyday preset (everyday words only)', len(sel) == 32 and 'food' in sel and 'dinosaurs' not in sel and 'bg-traditions' not in sel, len(sel))
+    ok('fresh install: all 73 categories exist', ev(pg, "FAKEIT_DATA.categories.length") == 73)
     m = ev(pg, "fetch('manifest.webmanifest').then(r=>r.json())")
     ok('web app manifest served (name, standalone, icons)', m['name'] == 'Fake It' and m['display'] == 'standalone' and len(m['icons']) == 3)
     ok('offline worker file and icons served', ev(pg, "Promise.all(['sw.js','icons/icon-192.png','icons/icon-512.png'].map(u=>fetch(u).then(r=>r.ok))).then(a=>a.every(Boolean))"))
@@ -145,7 +146,7 @@ with sync_playwright() as p:
     ok('categories back returns where you came from', ev(pg, "FakeItApp.phase") == 'home')
     # how to play has the new steps
     act(pg, 'to-howto'); pg.wait_for_timeout(150)
-    ok('how to play: 9 steps incl. Undercover, Bulgarian words, own packs', pg.locator('.step').count() == 9 and 'Undercover' in pg.inner_text('.scroll'))
+    ok('how to play: 11 steps incl. Undercover, Bulgarian words, own packs, clue tips', pg.locator('.step').count() == 11 and 'Undercover' in pg.inner_text('.scroll'))
     b.close()
     # ---------- upgrade from the previous version: new categories get switched on ----------
     b, c, pg = mk(p); pg.goto(URL); pg.wait_for_timeout(300)

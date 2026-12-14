@@ -127,6 +127,9 @@
     var k = clamp(o.impostorCount || 1, 1, maxImpostors(n));
     var pick = pickWord(o.categories, o.selected, o.used, rng);
     var idx = shuffle(o.players.map(function (_, i) { return i; }), rng);
+    // fair rotation: players who were impostor last round go to the back of the line (if enough others are left)
+    var avoid = Array.isArray(o.avoid) ? o.avoid.filter(function (i) { return i >= 0 && i < n; }) : [];
+    if (avoid.length && n - avoid.length >= k) idx = idx.filter(function (i) { return avoid.indexOf(i) < 0; }).concat(idx.filter(function (i) { return avoid.indexOf(i) >= 0; }));
     var impostors = idx.slice(0, k).sort(function (a, b) { return a - b; });
     var mode = o.mode === 'undercover' ? 'undercover' : 'classic';
     var decoy = mode === 'undercover' ? pickDecoy(o.categories, pick.cat, pick.entry, rng) : null;

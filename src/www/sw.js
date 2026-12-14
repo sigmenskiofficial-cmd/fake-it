@@ -1,6 +1,6 @@
 /* Fake It offline support for the web version (not used inside the Android app).
    Network first, so an online visit always gets the newest files; the cache is the fallback when offline. */
-var CACHE = 'fakeit-v4';
+var CACHE = 'fakeit-v5';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/data.js', 'js/bg.js', 'js/i18n.js', 'js/engine.js', 'js/app.js',
   'fonts/nunito-latin-wght-normal.woff2', 'fonts/nunito-cyrillic-wght-normal.woff2', 'fonts/rubik-latin-wght-normal.woff2', 'fonts/rubik-cyrillic-wght-normal.woff2', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 self.addEventListener('install', function (e) {

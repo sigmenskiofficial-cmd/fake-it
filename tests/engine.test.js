@@ -136,7 +136,7 @@ t('awards empty with no data', () => assert.deepStrictEqual(E.awards(E.emptyStat
 
 console.log('Bulgarian words');
 const BGW = window.FAKEIT_BG, BGC = window.FAKEIT_BG_CATS;
-t('at least 3600 words in 70+ categories', () => { assert(v.count >= 3600, v.count); assert(v.categories >= 70, v.categories); });
+t('at least 3400 everyday words in 70+ categories', () => { assert(v.count >= 3400, v.count); assert(v.categories >= 70, v.categories); });
 t('every entry has a Bulgarian secret word', () => DATA.categories.forEach(c => c.words.forEach(w => assert(BGW[w[0]][2] && BGW[w[0]][2].trim(), 'no BG word ' + w[0]))));
 t('every category has a Bulgarian name', () => DATA.categories.forEach(c => assert(BGC[c.id] && /[Ѐ-ӿ]/.test(BGC[c.id]), c.id)));
 const bgData = { categories: DATA.categories.map(c => ({ id: c.id, words: c.words.map(w => [w[0], BGW[w[0]][2], BGW[w[0]][1]]) })) };
@@ -185,4 +185,8 @@ t('flow allows categories <-> pack editor only', () => { assert(E.canGo('categor
 
 t('card reveal makes the same sound and vibration for every role', () => { const src = require('fs').readFileSync(__dirname + '/../src/www/js/app.js', 'utf8'); const oc = src.slice(src.indexOf('function openCard'), src.indexOf('function conceal')); assert(!/impostors/.test(oc), 'openCard must not branch on role'); assert(/sfx\('reveal'\); vib\(12\)/.test(oc)); });
 t('every hint is a real clue (2+ words) in English and Bulgarian', () => { const bad = []; DATA.categories.forEach(c => c.words.forEach(w => { if (w[2].trim().split(/\s+/).length < 2) bad.push(w[1]); if (window.FAKEIT_BG[w[0]][1].trim().split(/\s+/).length < 2) bad.push('BG ' + w[1]); })); assert.deepStrictEqual(bad, []); });
+t('fair rotation: last round\'s impostor is skipped while others are free', () => { for (let i = 0; i < 300; i++) { const r = E.createRound({ players: players(4), categories: cats, selected: allIds, used: {}, avoid: [2] }).round; assert(r.impostors[0] !== 2); } });
+t('fair rotation never blocks a round (everyone avoided -> still valid)', () => { const r = E.createRound({ players: players(4), categories: cats, selected: allIds, used: {}, impostorCount: 2, avoid: [0, 1, 2] }).round; assert.strictEqual(r.impostors.length, 1); const r2 = E.createRound({ players: players(6), categories: cats, selected: allIds, used: {}, impostorCount: 2, avoid: [0, 1, 2, 3, 4, 5] }).round; assert.strictEqual(new Set(r2.impostors).size, 2); });
+t('category presets only name real categories', () => { const src = require('fs').readFileSync(__dirname + '/../src/www/js/app.js', 'utf8'); const blk = src.slice(src.indexOf('var PRESETS'), src.indexOf('var FIRST')); const ids = new Set(DATA.categories.map(c => c.id)); const used = blk.match(/'[a-z-]+'/g).map(x => x.slice(1, -1)); const bad = used.filter(x => !ids.has(x)); assert.deepStrictEqual(bad, []); });
+t('no obscure leftovers: removed words stay removed', () => { const all = new Set(); DATA.categories.forEach(c => c.words.forEach(w => all.add(w[1]))); ['Kohlrabi', 'Theremin', 'Pachycephalosaurus', 'Quasar', 'Magna Carta', 'Weimaraner', 'Larisa Latynina', 'Ignazhden'].forEach(w => assert(!all.has(w), w)); });
 console.log('\n' + pass + ' passed, ' + fail + ' failed'); if (fail) { console.log(failures); process.exit(1); }

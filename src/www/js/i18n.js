@@ -43,7 +43,25 @@ window.I18N = {
     h7t: 'Undercover mode', h7: 'Turn it on in Settings: the impostor gets a similar word and doesn\'t know it. Find who is different.',
     h8t: 'Bulgarian words', h8: 'Settings → Word language switches the words to Bulgarian. Don\'t know a word? Tap the explain button on your card.',
     h9t: 'Your own words', h9: 'Make packs with your own words in Categories: inside jokes, names, anything.',
-    explain: 'Explain in Bulgarian', hintBg: 'Hint in Bulgarian', meaning: 'Meaning (BG)', endVote: 'End voting now', dismiss: 'Close', locked: 'Locked', yourTurn: 'Your turn', sImpHint: '1 impostor in this party', noName: 'Add all names to continue'
+    explain: 'Explain in Bulgarian', hintBg: 'Hint in Bulgarian', meaning: 'Meaning (BG)', endVote: 'End voting now', dismiss: 'Close', locked: 'Locked', yourTurn: 'Your turn', sImpHint: '1 impostor in this party', noName: 'Add all names to continue',
+    // v3.2
+    qstart: 'Quick start', lastParty: 'Last party', roundN: 'Round {n}', askQ: 'Stuck? Get a question', tapMe: 'Tap me!',
+    mLines: 'Pass the phone. Trust no one.|I am totally not the impostor.|Act natural. Like me.|Pizza? Pizza. Definitely pizza.|Ask smart questions, give vague answers.|The quiet one is always suspicious.|Do not say the word, genius!|Tap me again. I dare you.|Best with 4+ friends and snacks.|Blame whoever talks the least.|My moustache is 100% real.|Bluff like your snacks depend on it.',
+    qLines: 'Would you find it at home?|Can you eat it?|Is it bigger than a fridge?|Would your grandma know it?|Can you buy it in a shop?|Would you take it on holiday?|Is it loud?|Have you seen it this week?|Do kids love it?|Would you post it on Instagram?|Is it expensive?|Can you hold it in one hand?|Is it older than you?|Would you give it as a gift?|Is it more summer or winter?|Does it smell?|Is it soft or hard?|Everyone: say ONE word about it!|Everyone: how does it make you feel?|Everyone: rate it from 1 to 10!|Everyone: where would you find it?|Everyone: who would love it?',
+    share: 'Share result', copied: 'Copied!', shareTxt: '{imp} faked it! The word was "{w}". Played on Fake It.',
+    shuffleOrder: 'Shuffle order', clearNames: 'Clear names', clearQ: 'Clear all names?', shuffled: 'Order shuffled',
+    presets: 'Quick picks', pEveryday: 'Everyday', pParty: 'Party & pop', pKids: 'Kids', pBg: 'Bulgarian', pAll: 'Everything',
+    wordsNew: '{n} words · {f} new',
+    secGame: 'Game', secTime: 'Timers', secFeel: 'Sound & feel', secLang: 'Language', secLook: 'Look', secData: 'Data', secAbout: 'About',
+    sFair: 'Fair impostor rotation', sFairSub: 'Last round\'s impostor won\'t get it again right away',
+    sSize: 'Text size', sizeN: 'Normal', sizeL: 'Large', auto: 'Auto',
+    resetWords: 'Reset word history', resetWordsSub: 'All words count as new again', wordsReset: 'Word history cleared',
+    about: 'Fake It {v} · works fully offline · no ads, no accounts, no tracking',
+    pressBack: 'Press back again to exit', rotate: 'Turn your phone upright',
+    sharp: 'Spotted the faker', noSharp: 'Nobody spotted the faker', leader: 'Leader',
+    seenAll: 'Everyone has seen their card', newBadge: 'NEW', saved: 'Saved',
+    lockFor: 'Vote {n}', h10t: 'Good clues', h10: 'Say something true but vague: for Pizza try "I had it Friday", not "cheesy and Italian". Too obvious helps the impostor.', h11t: 'Bluffing tips', h11: 'Impostor? Wait, listen, then copy the vibe of the others. Ask a question back if you are stuck.',
+    winRate: 'Civilian win rate', impRate: 'Impostor win rate', hEasySub: 'Hint + first letter and length of the word', hNormalSub: 'A short clue that fits a few words', hHardSub: 'Only the category, no clue', tapClock: 'Tap the clock to pause'
   },
   bg: {
     play: 'ИГРАЙ', cont: 'Продължи играта', how: 'Как се играе', cats: 'Категории', settings: 'Настройки', stats: 'Статистика',
@@ -88,6 +106,24 @@ window.I18N = {
     h7t: 'Под прикритие', h7: 'Включи го от Настройки: самозванецът получава близка дума и не знае, че е различен. Открийте кой е.',
     h8t: 'Български думи', h8: 'Настройки → Език на думите пуска думите на български. Не знаеш някоя дума? Натисни „Какво означава?“ на картата.',
     h9t: 'Твои думи', h9: 'В Категории можеш да създадеш пакет с ваши думи: вътрешни шеги, имена, каквото решите.',
-    explain: 'Какво означава?', hintBg: 'Намекът на български', meaning: 'Значение', endVote: 'Приключи гласуването', dismiss: 'Затвори', locked: 'Заключено', yourTurn: 'Твой ред', sImpHint: '1 самозванец в играта', noName: 'Добави всички имена, за да продължиш'
+    explain: 'Какво означава?', hintBg: 'Намекът на български', meaning: 'Значение', endVote: 'Приключи гласуването', dismiss: 'Затвори', locked: 'Заключено', yourTurn: 'Твой ред', sImpHint: '1 самозванец в играта', noName: 'Добави всички имена, за да продължиш',
+    // v3.2
+    qstart: 'Бърз старт', lastParty: 'Последно', roundN: 'Рунд {n}', askQ: 'Блокирахте? Вземи въпрос', tapMe: 'Пипни ме!',
+    mLines: 'Подай телефона. Не вярвай на никого.|Аз определено не съм самозванецът.|Дръж се естествено. Като мен.|Пица? Пица. Със сигурност пица.|Питай умно, отговаряй мъгляво.|Тихият винаги е подозрителен.|Не казвай думата, гений!|Пипни ме пак. Хайде де.|Най-добре с 4+ приятели и чипс.|Обвини този, който говори най-малко.|Мустакът ми е 100% истински.|Блъфирай все едно чипсът ти зависи от това.',
+    qLines: 'Има ли го вкъщи?|Яде ли се?|По-голямо ли е от хладилник?|Баба ти знае ли какво е?|Купува ли се от магазин?|Би ли го взел на почивка?|Шумно ли е?|Виждал ли си го тази седмица?|Децата обичат ли го?|Би ли го качил в Instagram?|Скъпо ли е?|Държи ли се в една ръка?|По-старо ли е от теб?|Би ли го подарил?|Повече лятно ли е или зимно?|Мирише ли?|Меко ли е или твърдо?|Всички: кажете ПО ЕДНА дума за него!|Всички: какво ви кара да чувствате?|Всички: оценка от 1 до 10!|Всички: къде ще го намерите?|Всички: кой би го харесал?',
+    share: 'Сподели резултата', copied: 'Копирано!', shareTxt: '{imp} блъфираше! Думата беше „{w}“. Играхме Fake It.',
+    shuffleOrder: 'Разбъркай реда', clearNames: 'Изчисти имената', clearQ: 'Да изчистя ли всички имена?', shuffled: 'Редът е разбъркан',
+    presets: 'Бърз избор', pEveryday: 'Всекидневни', pParty: 'Купон и поп', pKids: 'За деца', pBg: 'Български', pAll: 'Всичко',
+    wordsNew: '{n} думи · {f} нови',
+    secGame: 'Игра', secTime: 'Таймери', secFeel: 'Звук и усещане', secLang: 'Език', secLook: 'Изглед', secData: 'Данни', secAbout: 'За играта',
+    sFair: 'Честно редуване на самозванеца', sFairSub: 'Самозванецът от миналия рунд няма да е пак веднага',
+    sSize: 'Размер на текста', sizeN: 'Нормален', sizeL: 'Голям', auto: 'Авто',
+    resetWords: 'Нулирай изиграните думи', resetWordsSub: 'Всички думи стават нови отново', wordsReset: 'Изиграните думи са нулирани',
+    about: 'Fake It {v} · работи изцяло офлайн · без реклами, без акаунти, без проследяване',
+    pressBack: 'Натисни назад още веднъж за изход', rotate: 'Обърни телефона изправен',
+    sharp: 'Хванаха блъфьора', noSharp: 'Никой не хвана блъфьора', leader: 'Водач',
+    seenAll: 'Всички видяха картите си', newBadge: 'НОВО', saved: 'Запазено',
+    lockFor: 'Гласувай за {n}', h10t: 'Добри подсказки', h10: 'Кажи нещо вярно, но мъгляво: за Пица „ядох в петък“, а не „италианска със сирене“. Прекалено ясното помага на самозванеца.', h11t: 'Как да блъфираш', h11: 'Самозванец си? Изчакай, слушай и копирай настроението на другите. Ако заседнеш, задай въпрос обратно.',
+    winRate: 'Победи на гражданите (%)', impRate: 'Победи на самозванците (%)', hEasySub: 'Намек + първа буква и дължина на думата', hNormalSub: 'Кратък намек, който пасва на няколко думи', hHardSub: 'Само категорията, без намек', tapClock: 'Пипни часовника за пауза'
   }
 };
