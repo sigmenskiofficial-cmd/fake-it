@@ -15,10 +15,11 @@
     everyday: ['food', 'drinks', 'animals', 'places', 'jobs', 'sports', 'transport', 'gadgets', 'clothes', 'furniture', 'kitchen', 'school', 'everyday-objects', 'fast-food', 'fruits', 'vegetables', 'desserts', 'party', 'shops', 'beach', 'winter', 'relationships', 'emotions', 'body-health', 'holidays', 'travel', 'weather', 'countries', 'cities', 'brands', 'office', 'childhood'],
     party: ['movies', 'tv-shows', 'music', 'music-artists', 'celebrities', 'video-games', 'social-media', 'internet-culture', 'superheroes', 'cartoons', 'anime', 'sports-stars', 'football', 'party', 'brands', 'fast-food', 'relationships'],
     kids: ['animals', 'fruits', 'vegetables', 'desserts', 'cartoons', 'childhood', 'farm', 'sea-life', 'birds', 'dinosaurs', 'fantasy', 'school', 'everyday-objects', 'weather', 'space', 'bugs', 'beach', 'winter', 'holidays'],
-    bg: ['bulgaria', 'bg-food', 'bg-traditions', 'cities']
+    bg: ['bulgaria', 'bg-food', 'bg-traditions', 'cities'],
+    nerd: ['science', 'history', 'mythology', 'space', 'dinosaurs', 'car-brands', 'dog-breeds', 'landmarks', 'instruments', 'flowers-plants', 'board-games', 'technology', 'detective']
   };
   var FIRST = !load(LS, null);
-  var P = Object.assign({ lang: 'en', theme: 'dark', talkMs: 120000, voteMs: 120000, hint: 'normal', final: true, guessMs: 10000, imp: 1, starter: true, sound: true, haptic: true, motion: false, awake: true, track: true, selected: null, fav: [], names: ['', '', ''], av: [], used: {}, stats: E.emptyStats(), wlang: null, mode: 'classic', custom: [], board: {}, fair: true, size: 'n', impKnow: false, elim: false, blindCat: true, twistFreq: 'normal', roundsGoal: 0, setups: [] }, load(LS, {}));
+  var P = Object.assign({ lang: 'en', theme: 'dark', talkMs: 120000, voteMs: 120000, hint: 'normal', final: true, guessMs: 10000, imp: 1, starter: true, sound: true, haptic: true, motion: false, awake: true, track: true, selected: null, fav: [], names: ['', '', ''], av: [], used: {}, stats: E.emptyStats(), wlang: null, mode: 'classic', custom: [], board: {}, fair: true, size: 'n', impKnow: false, elim: false, blindCat: true, twistFreq: 'normal', roundsGoal: 0, setups: [], groups: [] }, load(LS, {}));
   if (!P.selected) { P.selected = PRESETS.everyday.slice(); FIRST = true; } // new players start with everyday words everyone knows
   if (FIRST) P.known = CATS.map(function (c) { return c.id; });
   var known = Array.isArray(P.known) ? P.known : CATS.map(function (c) { return c.id; }).filter(function (id) { return ['bg-food', 'bg-traditions', 'bugs', 'farm', 'beach', 'winter', 'camping', 'office', 'childhood', 'spooky', 'detective'].indexOf(id) < 0; });
@@ -273,6 +274,7 @@
       '<div class="n" aria-live="polite">' + n + '<small>' + t('players') + '</small></div><button class="ib" data-a="inc" aria-label="' + t('inc') + '"' + (n >= 22 ? ' disabled style="opacity:.4"' : '') + '>' + ico('plus') + '</button></div>' +
       '<div class="chips" style="margin-bottom:10px">' + [3, 4, 5, 6, 8, 10, 12, 16, 22].map(function (k) { return '<button class="chip' + (k === n ? ' on' : '') + '" data-a="setn" data-n="' + k + '">' + k + '</button>'; }).join('') + '</div>' +
       '<div class="crow" style="margin-bottom:8px"><button class="btn sm" data-a="pshuf">' + ico('shuf') + t('shuffleOrder') + '</button><button class="btn sm" data-a="pclearq">' + ico('x') + t('clearNames') + '</button></div>' +
+      '<div class="chips pre groups">' + (P.groups || []).map(function (g, i) { return '<span class="chip setup"><button data-a="loadgroup" data-i="' + i + '">' + ico('users') + ' ' + esc(g.name) + '</button><button class="x" data-a="delgroupq" data-i="' + i + '" aria-label="' + t('del') + '">' + ico('x') + '</button></span>'; }).join('') + '<button class="chip" data-a="savegroup">' + ico('plus') + t('saveGroup') + '</button></div>' +
       (E.maxImpostors(n) > 1 ? '<div class="limp"><span>' + t('sImp') + '</span>' + segs('imp', (function () { var a = []; for (var k = 1; k <= Math.min(3, E.maxImpostors(n)); k++) a.push(k); return a; })(), String) + '</div>' : '') +
       modePill() + '<button class="pill" data-a="to-categories" style="text-align:left">' + t('cats') + '<span>' + t('catsSel', { n: P.selected.length, m: allCats('en').length }) + ' ' + ico('chev') + '</span></button>' +
       '<div class="scroll" id="plist">' + rowsHtml() + '</div><div class="foot"><div class="hint" id="lhint">' + lobbyHint() + '</div><button class="btn g big" data-a="startgame">' + t('start') + '</button></div></div>';
@@ -309,7 +311,7 @@
   }
   function catCount() { var w = 0, all = allCats('en'); all.forEach(function (c) { if (P.selected.indexOf(c.id) >= 0) w += c.words.length; }); return t('catsSel', { n: P.selected.length, m: all.length }) + ' · ' + t('words', { n: w }); }
   function presetOn(k) { var ids = k === 'all' ? allCats('en').map(function (c) { return c.id; }) : PRESETS[k]; return ids.length === P.selected.length && ids.every(function (id) { return P.selected.indexOf(id) >= 0; }); }
-  function presetRow() { return '<div class="chips pre" role="group" aria-label="' + t('presets') + '">' + [['everyday', 'pEveryday'], ['party', 'pParty'], ['kids', 'pKids'], ['bg', 'pBg'], ['all', 'pAll']].map(function (x) { return '<button class="chip' + (presetOn(x[0]) ? ' on' : '') + '" data-a="preset" data-p="' + x[0] + '">' + t(x[1]) + '</button>'; }).join('') + '</div>'; }
+  function presetRow() { return '<div class="chips pre" role="group" aria-label="' + t('presets') + '">' + [['everyday', 'pEveryday'], ['party', 'pParty'], ['kids', 'pKids'], ['bg', 'pBg'], ['nerd', 'pNerd'], ['all', 'pAll']].map(function (x) { return '<button class="chip' + (presetOn(x[0]) ? ' on' : '') + '" data-a="preset" data-p="' + x[0] + '">' + t(x[1]) + '</button>'; }).join('') + '</div>'; }
   VIEW.categories = function () {
     return '<div class="scr">' + top(t('cats'), 'back') + '<div id="prerow">' + presetRow() + '</div>' + '<input class="search" id="q" type="search" placeholder="' + t('search') + '" value="' + esc(q) + '" aria-label="' + t('search') + '"><div class="crow"><button class="btn sm" style="flex:1" data-a="call">' + t('selAll') + '</button><button class="btn sm" style="flex:1" data-a="cnone">' + t('deselAll') + '</button></div>' +
       '<div class="crow"><button class="btn sm y" style="flex:1" data-a="cmix">' + t('shuffleAll') + '</button><button class="btn sm' + (favOnly ? ' b' : '') + '" style="flex:1" data-a="cfav">' + ico('star') + t('favOnly') + '</button></div>' +
@@ -384,7 +386,7 @@
       '<div class="set"><h4>' + t('packName') + '</h4><input class="pin" id="pkname" maxlength="24" autocomplete="off" value="' + esc(PK.name) + '" placeholder="' + t('packNamePh') + '" aria-label="' + t('packName') + '"></div>' +
       '<div class="set"><h4>' + t('packWords') + '</h4><textarea class="ta" id="pktext" rows="9" placeholder="' + t('packPh') + '" aria-label="' + t('packWords') + '">' + esc(PK.text) + '</textarea><div class="sub">' + t('packHelp') + '</div></div>' +
       '<div class="perr" id="pkerr" role="alert"></div></div>' +
-      '<div class="foot"><div class="hint" id="pkcount"></div><button class="btn g" data-a="savepack">' + ico('check') + t('save') + '</button>' + (PK.id ? '<button class="btn" data-a="delpackq">' + ico('trash') + t('del') + '</button>' : '') + '</div></div>';
+      '<div class="foot"><div class="hint" id="pkcount"></div><button class="btn g" data-a="savepack">' + ico('check') + t('save') + '</button>' + (PK.id ? '<button class="btn" data-a="exportpack">' + ico('share') + t('exportPack') + '</button><button class="btn" data-a="delpackq">' + ico('trash') + t('del') + '</button>' : '') + '</div></div>';
   };
   POST.pack = function () {
     var n = document.getElementById('pkname'), tx = document.getElementById('pktext');
@@ -731,9 +733,10 @@
     resetq: function () { modal = { title: t('resetQ'), text: t('resetSub'), ok: t('confirm'), no: t('cancel'), kind: 'reset' }; render(true); },
     leaveq: leaveModal, mno: function () { modal = null; render(true); },
     mok: function () {
-      var k = modal.kind; modal = null;
+      var k = modal.kind, mi = modal.i; modal = null;
       if (k === 'leave') toHome();
       else if (k === 'reset') { P.stats = E.emptyStats(); savePrefs(); render(true); }
+      else if (k === 'group') { (P.groups || []).splice(mi, 1); savePrefs(); render(true); }
       else if (k === 'clear') { P.names = P.names.map(function () { return ''; }); touched = {}; tried = false; savePrefs(); render(true); }
       else if (k === 'words') { P.used = {}; savePrefs(); render(true); toast(t('wordsReset')); }
       else if (k === 'board') { P.board = {}; if (G) G.roundPts = null; savePrefs(); persist(); render(true); }
@@ -767,6 +770,12 @@
     editparty: function () { clearSession(); G = null; go('lobby', true); },
     chcats: function () { clearSession(); G = null; go('categories', true); catFrom = 'lobby'; },
     tomenu: toHome,
+    savegroup: function () { var nm = P.names.map(function (x) { return x.trim(); }).filter(Boolean); if (nm.length < 3) { toast(t('noName')); return; } P.groups = (P.groups || []).filter(function (g) { return g.names.join('|') !== nm.join('|'); }); if (P.groups.length >= 8) P.groups.shift(); P.groups.push({ name: nm.slice(0, 2).join(', ') + (nm.length > 2 ? ' +' + (nm.length - 2) : ''), names: nm }); savePrefs(); render(true); toast(t('saved')); },
+    loadgroup: function (el) { var g = (P.groups || [])[+el.dataset.i]; if (!g) return; P.names = g.names.slice(); P.av = P.names.map(function (_, i) { return P.av[i] || 0; }); touched = {}; tried = false; savePrefs(); render(true); },
+    delgroupq: function (el) { var i = +el.dataset.i, g = (P.groups || [])[i]; if (!g) return; modal = { title: t('delGroupQ'), text: g.names.join(', '), ok: t('del'), no: t('cancel'), kind: 'group', i: i }; render(true); },
+    exportpack: function () { var p = P.custom.filter(function (x) { return x.id === PK.id; })[0]; if (!p) return; var txt = p.name + '\n' + p.words.map(function (w) { return w[2] ? w[1] + ' - ' + w[2] : w[1]; }).join('\n');
+      try { if (navigator.share) { navigator.share({ title: p.name, text: txt }).catch(function () { }); return; } } catch (e) { }
+      try { navigator.clipboard.writeText(txt).then(function () { toast(t('copied')); }, function () { toast(t('copyFail')); }); } catch (e) { toast(t('copyFail')); } },
     'to-modes': function () { modeFrom = phase; go('modes'); },
     pickmode: function (el) { var m = el.dataset.m; if (!E.modeAllowed(m, P.names.length)) { toast(t('needN', { n: E.MODES[m] })); return; } P.mode = m; savePrefs(); sfx('pop'); render(true); },
     modesdone: function () { go(modeFrom === 'modes' ? 'home' : modeFrom, true); },

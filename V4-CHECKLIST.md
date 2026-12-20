@@ -17,20 +17,30 @@ Checkpoint before V4: git tag `v3.2-checkpoint`.
 - [x] Regression tests: Ratatouille, the brief's leak list, combinations fit 3+ words, no critical leaks
 - [ ] 30 words still have no usable tag (see docs/hint-build.md) and fall back to the category only
 - [ ] Multiple *curated* hints per word beyond 3 tags; a Bulgarian review of the tags by a native speaker
-- [ ] Casual Bulgarian UI copy pass (импостър, "Дай телефона на…"), plurals
-- [ ] Familiarity setting (everyone knows / casual / pop culture / specialist / mixed)
+- [x] Casual Bulgarian UI copy pass (импостър, "Дай телефона на…"); counts are always 3+, so one plural form fits
+- [x] Familiarity via category picks: Everyday / Party & pop / Kids / Bulgarian / Specialist / Everything (default Everyday)
 
 ## Phase 3: randomization, state, voting
-- [ ] No same word in consecutive rounds after a bag reset; first speaker anti-repeat
-- [ ] Fair-role switch exists (3.2), plus an unbiased mode when it's off
-- [ ] Per-mode vote resolution (no-impostor vote, multi-impostor)
+- [x] No same word in consecutive rounds after a bag reset; last category avoided; first speaker anti-repeat
+- [x] Fair-role switch (3.2), unbiased when off
+- [x] Per-mode vote resolution (nobody/everyone votes, elimination, double agent bonus)
 
-## Phase 4: visual redesign (charcoal + purple tokens)
-## Phase 5–6: modes (Blind, Double Trouble, Mystery Twist, Wrong Question, Chaos Party, Sudden Death, Custom presets)
+## Phase 4: visual redesign
+- [x] Charcoal + purple design system, pill buttons, spring press, Play pulse, no grid
+## Phase 5–6: modes
+- [x] Blind, Undercover (126 curated pairs), Double Trouble (+know each other, +elimination), Mystery Twist (10 twists, frequency), Wrong Question (60 EN/BG pairs), Chaos Party, Sudden Death, Custom setups
 ## Phase 7: motion, audio, haptics
-## Phase 8: rounds per session, titles, saved groups, custom pack import/export
-## Phase 9: simulations (100k rounds), UI tests per mode
-## Phase 10: APK `FakeIt-V4-Chaos-Edition.apk`, signing
+- [x] Identical public sound/vibration for every role (tested); Speed trap alarm + buzz; reduce motion covers new animations
+- [ ] Background music (none exists, so there's no music toggle)
+## Phase 8: session
+- [x] Rounds per party (3/5/10/∞) + final standings and titles; saved setups; saved groups (confirm delete); pack export
+- [ ] Free-text final guess; typed answers in Wrong Question; importing packs from files
+## Phase 9: testing
+- [x] 100,000-round simulation, 0 failures; e2e_v4 per mode; 93 unit tests
+- [ ] Android emulator / device tests (not available here)
+## Phase 10: release
+- [x] Actions publishes FakeIt-V4-Chaos-Edition.apk (debug-signed)
+- [ ] Stable signing key (needs the owner's OK to add a repo secret)
 
 ## Known limits
 - The APK is debug-signed with a key GitHub creates fresh for each build, so it can't install over 3.x. Uninstall the old app first.

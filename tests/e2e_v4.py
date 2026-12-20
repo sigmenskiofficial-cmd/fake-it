@@ -146,6 +146,22 @@ with sync_playwright() as p:
     ok('BG: no "самозванец" anywhere on screen', 'самозван' not in faces[imp].lower())
     b.close()
 
+    # ---------- saved groups, specialist preset ----------
+    b, pg = fresh(p, "['Ana','Bo','Cvet','Dido']")
+    ev(pg, "FakeItApp.go('lobby')"); pg.wait_for_timeout(150)
+    pg.click('[data-a=savegroup]'); pg.wait_for_timeout(100)
+    ok('lobby: group saved', ev(pg, "FakeItApp.P.groups.length") == 1)
+    ev(pg, "FakeItApp.P.names=['X','Y','Z']"); ev(pg, "FakeItApp.go('home',true);FakeItApp.go('lobby')"); pg.wait_for_timeout(100)
+    pg.click('[data-a=loadgroup]'); pg.wait_for_timeout(100)
+    ok('lobby: loading a group restores the names', ev(pg, "FakeItApp.P.names.join(',')") == 'Ana,Bo,Cvet,Dido')
+    pg.click('[data-a=delgroupq]'); pg.wait_for_timeout(100)
+    ok('lobby: deleting a group asks first', ev(pg, "!!document.querySelector('.modal')") and ev(pg, "FakeItApp.P.groups.length") == 1)
+    pg.click('[data-a=mok]'); pg.wait_for_timeout(100)
+    ok('lobby: group deleted after confirming', ev(pg, "FakeItApp.P.groups.length") == 0)
+    ev(pg, "FakeItApp.go('categories')"); pg.wait_for_timeout(100); pg.click('[data-a=preset][data-p=nerd]'); pg.wait_for_timeout(80)
+    ok('categories: Specialist pick', 'science' in ev(pg, "FakeItApp.P.selected") and 'food' not in ev(pg, "FakeItApp.P.selected"))
+    b.close()
+
 fails = [n for n, c in res if not c]
 print('\n%d checks, %d failed' % (len(res), len(fails))); print('JS errors:', errs)
 if fails or errs: raise SystemExit(1)

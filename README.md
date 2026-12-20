@@ -1,3 +1,6 @@
+# What's new in V4 Chaos Edition
+Hints that never give the answer away (4 difficulties), 8 game modes (Mystery Twist, Wrong Question, Double Trouble, Chaos Party…), a new charcoal + purple look and casual Bulgarian. Details, test results and limits: [docs/V4-REPORT.md](docs/V4-REPORT.md).
+
 # What's new in 3.2
 More casual words, a new home screen, a mascot with 8 new moods and 100 improvements in total: see [IMPROVEMENTS.md](IMPROVEMENTS.md).
 
