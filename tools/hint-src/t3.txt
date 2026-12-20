@@ -1,0 +1,616 @@
+#fruits
+Apple: everyday, crunchy, school snack
+Banana: yellow, sweet, monkeys
+Orange: juice, winter, peel
+Strawberry: red, summer, sweet
+Watermelon: summer, juicy, big
+Grapes: small, wine, sweet
+Pineapple: tropical, spiky, sweet
+Mango: tropical, sweet, juicy
+Cherry: red, summer, small
+Peach: summer, soft, juicy
+Pear: everyday, juicy, green
+Plum: summer, jam, purple
+Kiwi: green, sour, small
+Lemon: sour, yellow, tea
+Lime: sour, green, drinks
+Coconut: tropical, hard, beach
+Papaya: tropical, orange, soft
+Pomegranate: red, seeds, juice
+Fig: sweet, soft, Mediterranean
+Apricot: summer, jam, orange
+Blueberry: small, purple, healthy
+Raspberry: red, small, jam
+Blackberry: small, purple, forest
+Melon: summer, juicy, big
+Grapefruit: sour, breakfast, juice
+Avocado: green, healthy, toast
+Dragon fruit: exotic, colorful, Instagram
+Lychee: exotic, sweet, small
+Passion fruit: exotic, sour, seeds
+Tangerine: winter, peel, small
+Cranberry: red, sour, juice
+Date: sweet, desert, dried
+Guava: tropical, exotic, juice
+Persimmon: autumn, orange, soft
+Nectarine: summer, juicy, smooth
+Mulberry: summer, trees, purple
+Quince: autumn, grandma, jam
+Clementine: winter, peel, sweet
+Honeydew: summer, green, juicy
+Sour cherry: sour, summer, jam
+Raisins: dried, sweet, small
+#vegetables
+Carrot: orange, crunchy, rabbits
+Potato: everyday, fries, soil
+Tomato: red, salad, summer
+Cucumber: green, salad, summer
+Onion: tears, everyday, smell
+Garlic: smell, vampires, cooking
+Broccoli: green, healthy, kids hate it
+Cauliflower: white, healthy, oven
+Spinach: green, healthy, leaves
+Lettuce: green, salad, leaves
+Cabbage: winter, salad, pickled
+Pepper: colorful, grill, summer
+Eggplant: purple, grill, Balkans
+Zucchini: green, summer, grill
+Pumpkin: autumn, orange, Halloween
+Corn: yellow, summer, popcorn
+Peas: green, small, frozen
+Beans: soup, protein, Balkans
+Mushroom: forest, autumn, pizza
+Celery: green, crunchy, soup
+Radish: red, crunchy, spring
+Beetroot: purple, salad, earthy
+Turnip: soil, winter, old school
+Leek: green, soup, winter
+Asparagus: green, fancy, spring
+Artichoke: fancy, Mediterranean, weird
+Kale: healthy, trendy, leaves
+Sweet potato: orange, oven, healthy
+Brussels sprouts: green, kids hate it, small
+Chili: spicy, red, hot
+Olive: Mediterranean, salty, small
+Ginger: spicy, tea, healthy
+Okra: green, Balkans, stew
+Squash: autumn, oven, orange
+Arugula: leaves, salad, fancy
+Chickpeas: protein, hummus, healthy
+Lentils: soup, protein, healthy
+Green onion: spring, green, salad
+Pickle: sour, jars, winter
+Dill: herbs, green, tarator
+Parsley: herbs, green, cooking
+#desserts
+Cupcake: frosting, birthday, cute
+Brownie: chocolate, sweet, square
+Cookie: crunchy, snack, milk
+Macaron: fancy, colorful, French
+Eclair: cream, French, bakery
+Cake: birthday, celebration, slices
+Pie: oven, fruit, slices
+Apple pie: oven, fruit, grandma
+Tart: fruit, fancy, bakery
+Pudding: creamy, kids, spoon
+Creme brulee: fancy, French, creamy
+Mousse: creamy, chocolate, fancy
+Gelato: cold, summer, Italian
+Sorbet: cold, fruit, summer
+Popsicle: cold, summer, kids
+Churros: fried, street food, sugar
+Donut: fried, sugar, snack
+Waffle: breakfast, crunchy, toppings
+Crepe: thin, toppings, street food
+Fudge: chocolate, sweet, chewy
+Truffle: chocolate, fancy, gifts
+Marshmallow: soft, campfire, sugar
+Cotton candy: fair, sugar, kids
+Caramel apple: fair, fruit, sticky
+Halva: Balkans, sweet, nuts
+Turkish delight: Balkans, gifts, sugar
+Profiterole: cream, chocolate, French
+Strudel: fruit, oven, grandma
+Banana split: cold, fruit, toppings
+S'mores: campfire, chocolate, sticky
+Rice pudding: creamy, grandma, spoon
+Gingerbread: Christmas, spices, cookies
+Carrot cake: slices, spices, cream
+Red velvet: fancy, slices, cream
+Lava cake: chocolate, hot, restaurant
+Sundae: cold, toppings, summer
+Ice cream cone: cold, summer, kids
+Tiramisu: Italian, coffee, creamy
+Chocolate bar: chocolate, snack, wrapper
+Gummy bears: chewy, kids, colorful
+Biscuit cake: Balkans, no oven, slices
+Chocolate cake: chocolate, birthday, slices
+#clothes
+T-shirt: summer, everyday, cotton
+Jeans: everyday, blue, classic
+Dress: party, elegant, summer
+Jacket: autumn, outdoors, zipper
+Coat: winter, warm, long
+Scarf: winter, neck, warm
+Gloves: winter, hands, warm
+Hat: head, sun, style
+Cap: head, sport, sun
+Socks: feet, everyday, pairs
+Sneakers: feet, sport, everyday
+Boots: feet, winter, leather
+Sandals: feet, summer, beach
+Heels: feet, party, elegant
+Suit: work, elegant, weddings
+Tie: work, neck, elegant
+Bow tie: elegant, neck, weddings
+Shorts: summer, legs, casual
+Leggings: sport, legs, comfy
+Sweater: winter, warm, wool
+Cardigan: autumn, buttons, grandma
+Pajamas: bedtime, comfy, home
+Bikini: beach, summer, swimming
+Swim trunks: beach, summer, swimming
+Raincoat: rain, outdoors, waterproof
+Belt: waist, leather, everyday
+Watch: wrist, time, accessories
+Sunglasses: summer, eyes, style
+Backpack: school, travel, shoulders
+Handbag: accessories, style, fashion
+Umbrella: rain, outdoors, accessories
+Uniform: work, school, rules
+Apron: kitchen, cooking, work
+Overalls: work, retro, farm
+Tracksuit: sport, comfy, casual
+Blazer: work, elegant, buttons
+Vest: layers, buttons, elegant
+Tuxedo: elegant, weddings, fancy
+Flip-flops: summer, beach, feet
+Beanie: winter, head, warm
+Bathrobe: bathroom, comfy, home
+Jersey: sport, team, fans
+Hoodie: comfy, casual, teenagers
+Crop top: summer, teenagers, style
+Slippers: home, feet, comfy
+Sweatpants: comfy, home, casual
+Bucket hat: summer, head, trendy
+#furniture
+Sofa: living room, comfy, guests
+Bed: bedroom, sleep, comfy
+Chair: everyday, sitting, kitchen
+Table: kitchen, family, meals
+Desk: work, school, computer
+Wardrobe: bedroom, clothes, big
+Nightstand: bedroom, small, lamp
+Dresser: bedroom, drawers, clothes
+Armchair: living room, comfy, reading
+Stool: sitting, small, kitchen
+Bench: outdoors, sitting, park
+Coffee table: living room, small, magazines
+TV stand: living room, TV, small
+Mirror: wall, bathroom, reflection
+Lamp: light, night, reading
+Rug: floor, soft, living room
+Curtains: windows, privacy, fabric
+Cushion: soft, sofa, decoration
+Blanket: warm, sofa, winter
+Bunk bed: kids, sleep, sharing
+Crib: babies, sleep, small
+Hammock: outdoors, relax, summer
+Recliner: living room, lazy, comfy
+Cabinet: storage, kitchen, doors
+Shelf: wall, storage, books
+Bean bag: comfy, teenagers, soft
+Rocking chair: grandma, relax, porch
+Chandelier: light, fancy, ceiling
+Fireplace: warm, winter, cozy
+Radiator: warm, winter, wall
+Mattress: sleep, bedroom, soft
+Pillow: sleep, soft, bedroom
+Duvet: sleep, warm, winter
+Barstool: kitchen, tall, sitting
+Shoe rack: hallway, storage, small
+Coat rack: hallway, guests, storage
+Dining chair: family, meals, sitting
+Bookcase: books, storage, wall
+Corner sofa: living room, big, guests
+Drying rack: laundry, balcony, home
+#kitchen
+Fork: eating, metal, cutlery
+Knife: cutting, metal, cutlery
+Spoon: eating, soup, cutlery
+Plate: eating, dishes, round
+Bowl: soup, cereal, dishes
+Mug: coffee, mornings, hot drinks
+Pot: soup, stove, big
+Pan: stove, frying, breakfast
+Oven: baking, hot, dinner
+Stove: cooking, hot, everyday
+Fridge: cold, food, everyday
+Freezer: cold, ice, storage
+Kettle: tea, hot water, quick
+Toaster: breakfast, bread, quick
+Blender: smoothies, noise, electric
+Mixer: baking, noise, electric
+Whisk: baking, eggs, mixing
+Spatula: frying, flipping, cooking
+Ladle: soup, serving, big
+Grater: cheese, cutting, metal
+Peeler: vegetables, cutting, small
+Rolling pin: baking, dough, wood
+Cutting board: cutting, wood, vegetables
+Tongs: grill, grabbing, metal
+Can opener: metal, old school, opening
+Oven mitts: hot, baking, hands
+Dishwasher: dishes, electric, cleaning
+Sink: dishes, water, cleaning
+Sponge: dishes, cleaning, soft
+Trash can: smell, cleaning, everyday
+Salt shaker: table, seasoning, small
+Teapot: tea, grandma, pouring
+Coffee maker: coffee, mornings, electric
+Air fryer: trendy, electric, crispy
+Pressure cooker: fast, hot, loud
+Rice cooker: rice, electric, Asia
+Wok: Asia, frying, stove
+Baking tray: baking, oven, metal
+Lunchbox: school, food, carrying
+Thermos: hot drinks, travel, carrying
+Chopsticks: Asia, eating, pairs
+Pizza cutter: cutting, round, slices
+Juicer: fruit, mornings, electric
+Glass: drinking, dishes, fragile
+Napkin: table, cleaning, paper
+Fridge magnet: souvenirs, door, decoration
+Microwave: quick, electric, leftovers
+Paper towel: cleaning, paper, spills
+#tools
+Hammer: hitting, repair, metal
+Screwdriver: twisting, repair, small
+Wrench: twisting, metal, cars
+Pliers: grabbing, metal, wires
+Saw: cutting, wood, noise
+Drill: noise, holes, electric
+Tape measure: measuring, yellow, building
+Level: measuring, straight, building
+Chisel: wood, carving, sharp
+Axe: wood, sharp, outdoors
+Shovel: digging, garden, outdoors
+Rake: garden, leaves, outdoors
+Ladder: climbing, tall, danger
+Paintbrush: painting, walls, colors
+Sandpaper: wood, smooth, rough
+Screw: small, metal, twisting
+Nail: small, metal, hitting
+Bolt: metal, cars, twisting
+Glue gun: crafts, hot, sticky
+Crowbar: metal, opening, heavy
+Wheelbarrow: garden, carrying, outdoors
+Garden hose: garden, water, summer
+Lawn mower: garden, noise, summer
+Chainsaw: noise, wood, danger
+Allen key: furniture, small, twisting
+Toolbox: storage, repair, garage
+Workbench: garage, wood, building
+Plunger: bathroom, gross, emergency
+Pickaxe: digging, heavy, mining
+Sledgehammer: heavy, hitting, building
+Car jack: cars, emergency, heavy
+Tweezers: small, beauty, grabbing
+Scissors: cutting, paper, sharp
+Utility knife: cutting, sharp, boxes
+Duct tape: sticky, repair, silver
+Super glue: sticky, repair, fingers
+Zip ties: plastic, cables, quick fix
+Paint roller: painting, walls, quick
+WD-40: spray, squeaks, garage
+Swiss army knife: pocket, camping, sharp
+#school
+Pencil: writing, wood, desk
+Pen: writing, ink, desk
+Eraser: mistakes, small, desk
+Ruler: measuring, math, desk
+Notebook: writing, paper, homework
+Textbook: heavy, reading, lessons
+Blackboard: teacher, chalk, classroom
+Whiteboard: teacher, markers, classroom
+Homework: evenings, stress, lessons
+Exam: stress, grades, silence
+Recess: break, playground, freedom
+Cafeteria: lunch, food, crowds
+School bell: noise, break, time
+Locker: hallway, storage, secrets
+Principal: rules, trouble, office
+Sharpener: pencils, desk, small
+Compass: math, sharp, circles
+Glue stick: crafts, sticky, kids
+Crayons: kids, colors, drawing
+Highlighter: colors, reading, studying
+Stapler: paper, office, desk
+Globe: geography, round, maps
+Gym class: sport, sweat, teacher
+Science lab: experiments, chemistry, goggles
+Chemistry: experiments, formulas, lessons
+Physics: formulas, lessons, hard
+Math: numbers, hard, lessons
+History: lessons, dates, old
+Geography: maps, lessons, countries
+Biology: lessons, body, nature
+Literature: books, lessons, reading
+Art class: colors, drawing, creativity
+Music class: singing, lessons, instruments
+Diploma: graduation, paper, pride
+Report card: grades, parents, stress
+Field trip: bus, fun, outdoors
+Folder: paper, storage, organized
+Cheat sheet: secrets, exam, risk
+School bag: heavy, carrying, books
+Pop quiz: surprise, stress, grades
+Skipping class: freedom, trouble, secrets
+Bad grade: parents, stress, trouble
+Summer break: freedom, summer, holidays
+Pencil case: storage, desk, colors
+#nature
+Mountain: hiking, high, rocks
+River: water, flowing, fish
+Lake: water, calm, swimming
+Ocean: water, big, waves
+Forest: trees, hiking, quiet
+Desert: hot, sand, dry
+Waterfall: water, loud, hiking
+Volcano: hot, danger, rocks
+Cave: dark, rocks, echo
+Glacier: cold, ice, slow
+Island: water, holidays, small
+Canyon: rocks, deep, desert
+Meadow: grass, flowers, calm
+Jungle: trees, animals, hot
+Swamp: water, mud, smell
+Cliff: high, rocks, danger
+Valley: low, green, mountains
+Rainforest: trees, rain, animals
+Coral reef: water, colorful, fish
+Hot spring: water, hot, relax
+Rainbow: colors, rain, sky
+Sunrise: mornings, sky, colors
+Sunset: evenings, sky, romance
+Moon: night, sky, round
+Stars: night, sky, wishes
+Cloud: sky, white, soft
+Tree: green, shade, wood
+Flower: colors, spring, smell
+Grass: green, soft, summer
+Leaf: green, autumn, trees
+Moss: green, soft, forest
+Pebble: small, rocks, beach
+Boulder: big, rocks, heavy
+Sand dune: sand, desert, wind
+Oasis: water, desert, relief
+Pond: water, small, frogs
+Stream: water, small, flowing
+Branch: trees, wood, birds
+Seed: small, growing, spring
+Bird nest: birds, trees, eggs
+Beach: sand, summer, waves
+Hill: grass, walks, small
+Mud: dirty, rain, kids
+#weather
+Rain: water, grey, umbrella
+Snow: winter, white, cold
+Thunder: loud, storm, scary
+Lightning: storm, bright, danger
+Fog: grey, mysterious, mornings
+Hail: ice, danger, cars
+Wind: air, cold, trees
+Storm: danger, dark, loud
+Hurricane: danger, wind, news
+Tornado: danger, wind, spinning
+Blizzard: snow, danger, cold
+Heatwave: hot, summer, sweat
+Drought: hot, dry, farmers
+Flood: water, danger, news
+Drizzle: water, light, grey
+Frost: cold, mornings, ice
+Dew: mornings, grass, water
+Humidity: sweat, summer, air
+Breeze: wind, light, summer
+Cloudy: grey, sky, mood
+Sunny: summer, bright, mood
+Thermometer: numbers, hot, cold
+Forecast: news, phone, planning
+Snowman: winter, kids, carrot
+Puddle: rain, kids, splash
+Icicle: winter, ice, sharp
+Avalanche: snow, danger, mountains
+Typhoon: danger, Asia, wind
+Wind chill: cold, wind, numbers
+Freezing: cold, winter, shivering
+Smog: city, grey, air
+Sandstorm: sand, desert, wind
+Sunburn: summer, red, pain
+Rainbow: colors, rain, sky
+Umbrella: rain, carrying, grey
+Raincoat: rain, waterproof, yellow
+Snowflake: winter, white, unique
+Rainy day: grey, indoors, mood
+Sweating: hot, summer, gross
+Weather app: phone, planning, numbers
+#space
+Sun: hot, bright, star
+Moon: night, round, tides
+Mercury: small, hot, planet
+Venus: hot, bright, planet
+Earth: home, blue, planet
+Mars: red, robots, planet
+Jupiter: giant, storms, planet
+Saturn: rings, giant, planet
+Uranus: cold, giant, jokes
+Neptune: cold, blue, far away
+Pluto: small, cold, far away
+Galaxy: stars, huge, spiral
+Milky Way: stars, huge, night sky
+Black hole: mystery, danger, gravity
+Comet: tail, fast, rare
+Asteroid: rocks, danger, dinosaurs
+Meteor: fast, night sky, wishes
+Supernova: explosion, bright, star
+Constellation: night sky, stars, shapes
+Orion: night sky, stars, hunter
+Big Dipper: night sky, stars, shapes
+Telescope: looking, night sky, science
+Space station: astronauts, science, orbit
+Satellite dish: signal, roof, TV
+UFO: aliens, mystery, night sky
+Mars rover: robots, science, wheels
+Spacesuit: astronauts, white, helmet
+Eclipse: rare, shadow, dark
+Orbit: circles, gravity, satellites
+Big Bang: beginning, science, explosion
+Solar system: planets, science, sun
+Zero gravity: floating, astronauts, weird
+Launch pad: rockets, countdown, fire
+Apollo: history, astronauts, NASA
+Aurora: colors, night sky, cold
+Astronaut: helmet, floating, heroes
+Alien: mystery, green, movies
+Rocket: countdown, fire, speed
+Shooting star: wishes, night sky, fast
+Full moon: night sky, round, werewolves
+#instruments
+Guitar: strings, campfire, bands
+Piano: keys, classic, lessons
+Drums: loud, rhythm, bands
+Violin: strings, classic, orchestra
+Cello: strings, big, orchestra
+Flute: wind, orchestra, gentle
+Trumpet: loud, wind, jazz
+Saxophone: jazz, wind, smooth
+Clarinet: wind, orchestra, jazz
+Harp: strings, angels, gentle
+Accordion: folk, weddings, squeeze
+Ukulele: strings, small, beach
+Banjo: strings, country, twangy
+Harmonica: small, pocket, blues
+Xylophone: kids, colorful, hitting
+Tambourine: shaking, rhythm, jingle
+Triangle: small, hitting, ding
+Bagpipe: folk, loud, wind
+Trombone: loud, wind, sliding
+Tuba: loud, big, brass
+Bass guitar: strings, bands, deep
+Synthesizer: electronic, keys, eighties
+Church organ: church, loud, keys
+Gaida: folk, Balkans, wind
+Kaval: folk, Balkans, wind
+Tambura: folk, Balkans, strings
+Mandolin: strings, folk, small
+Maracas: shaking, rhythm, party
+Bongos: rhythm, hands, beach
+Cymbals: loud, crash, drums
+Castanets: rhythm, Spain, clicking
+Recorder: school, wind, kids
+Kazoo: funny, kids, buzzing
+Pan flute: wind, folk, gentle
+Electric guitar: loud, bands, rock
+DJ decks: party, electronic, club
+Beatbox: mouth, rhythm, street
+Whistle: loud, sport, mouth
+Bell: ringing, church, loud
+Acoustic guitar: strings, campfire, gentle
+#cities
+Paris: romance, fashion, Europe
+London: rain, Europe, royalty
+New York: skyscrapers, America, busy
+Tokyo: Asia, tech, busy
+Rome: history, Europe, food
+Sofia: capital, Balkans, mountains
+Plovdiv: history, Balkans, old town
+Varna: sea, summer, Balkans
+Burgas: sea, summer, Balkans
+Berlin: Europe, history, nightlife
+Madrid: football, Europe, sun
+Barcelona: football, beaches, Europe
+Lisbon: Europe, sea, hills
+Athens: history, sun, neighbors
+Istanbul: neighbors, bazaars, history
+Cairo: desert, history, Africa
+Dubai: luxury, desert, skyscrapers
+Moscow: cold, history, big
+Vienna: Europe, music, elegant
+Prague: Europe, old town, beer
+Budapest: Europe, river, baths
+Amsterdam: bikes, canals, Europe
+Venice: canals, romance, tourists
+Milan: fashion, football, Europe
+Sydney: beaches, far away, sun
+Los Angeles: movies, America, sun
+Las Vegas: casinos, desert, nightlife
+Chicago: America, wind, skyscrapers
+Rio de Janeiro: beaches, carnival, football
+Mexico City: America, food, busy
+Toronto: cold, America, skyscrapers
+Bangkok: Asia, food, busy
+Singapore: Asia, clean, skyscrapers
+Hong Kong: Asia, skyscrapers, busy
+Seoul: Asia, tech, music
+Beijing: Asia, history, big
+Jerusalem: history, religion, old town
+Copenhagen: Europe, bikes, design
+Stockholm: Europe, cold, design
+Oslo: Europe, cold, fjords
+Dublin: Europe, rain, pubs
+Edinburgh: Europe, castles, rain
+Brussels: Europe, chocolate, politics
+Zurich: Europe, expensive, banks
+Cape Town: Africa, mountains, sea
+Buenos Aires: America, football, dancing
+Miami: beaches, America, sun
+Thessaloniki: sea, neighbors, summer
+Ruse: river, Balkans, old town
+Stara Zagora: Balkans, history, calm
+#landmarks
+Eiffel Tower: tourists, tall, romance
+Statue of Liberty: tourists, America, symbol
+Big Ben: tourists, clock, Europe
+Colosseum: history, ancient, Europe
+Pyramids of Giza: ancient, desert, history
+Taj Mahal: love, Asia, white
+Great Wall: Asia, long, history
+Machu Picchu: mountains, ancient, America
+Christ the Redeemer: mountains, America, symbol
+Sagrada Familia: church, Europe, unfinished
+Leaning Tower of Pisa: funny photos, tourists, Europe
+Stonehenge: ancient, mystery, Europe
+Acropolis: ancient, history, hill
+Mount Everest: mountains, cold, danger
+Niagara Falls: water, loud, America
+Grand Canyon: rocks, America, deep
+Golden Gate Bridge: America, red, sea
+Sydney Opera House: music, sea, far away
+Burj Khalifa: tall, desert, luxury
+Empire State Building: tall, America, movies
+Times Square: lights, America, crowds
+Brandenburg Gate: Europe, history, symbol
+Red Square: history, cold, symbol
+Buckingham Palace: royalty, Europe, guards
+Tower Bridge: river, Europe, tourists
+London Eye: views, tourists, Europe
+Louvre: art, Europe, crowds
+Notre-Dame: church, Europe, history
+Versailles: royalty, gardens, luxury
+Alcatraz: prison, island, America
+Mount Rushmore: America, rocks, symbol
+Hollywood Sign: movies, America, hills
+Rila Monastery: Balkans, mountains, religion
+Alexander Nevsky Cathedral: Balkans, church, capital
+Belogradchik Rocks: Balkans, rocks, nature
+Hagia Sophia: history, religion, neighbors
+Blue Mosque: religion, neighbors, tourists
+Meteora: mountains, religion, rocks
+Santorini: islands, sea, white
+Easter Island: mystery, islands, ancient
+Great Barrier Reef: sea, colorful, far away
+Mount Fuji: mountains, Asia, symbol
+Disneyland: kids, magic, queues
+Central Park: America, green, walks
+Plovdiv Ancient Theatre: ancient, Balkans, stage
+Tsarevets: Balkans, history, fortress

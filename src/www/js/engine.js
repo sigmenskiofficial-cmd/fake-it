@@ -80,13 +80,50 @@
     return { cat: cat, entry: entry, bagReset: reset };
   }
 
-  // hint shown to the impostor. level: 'easy' | 'normal' | 'hard'
-  function hintFor(entry, cat, level) {
-    if (!entry[2]) level = 'hard'; // custom words may have no hint: impostor gets the category only
-    var letters = entry[1].replace(/[^A-Za-zЀ-ӿ]/g, '');
-    if (level === 'easy') return { level: level, text: entry[2], first: entry[1].charAt(0).toUpperCase(), letters: letters.length };
-    if (level === 'hard') return { level: level, text: null, category: cat.id };
-    return { level: 'normal', text: entry[2] };
+  /* ---------- hint engine (v4) ----------
+   * Curated words carry broad association tags (window.FAKEIT_HINTS, built + audited by tools/hint-audit.js).
+   * A tag is only usable when 3+ words of the same category share it, so a hint never points at one answer.
+   * level: easy   = two tags whose combination still fits 3+ words (else the most pointed single tag), category shown
+   *        normal = one tag (prefers tags shared by 8+ words, avoids the tag used last time), category shown
+   *        hard   = the most ambiguous tag only, category hidden
+   *        expert = nothing at all (blind impostor)
+   * Custom words have no tags: their own hint text is used (category shown on easy/normal). */
+  var LEVELS = ['easy', 'normal', 'hard', 'expert'];
+  var tagCache = {};
+  function tagCounts(cat, H) {
+    var ck = cat.id + ':' + cat.words.length;
+    if (tagCache[ck]) return tagCache[ck];
+    var cnt = {};
+    cat.words.forEach(function (w) { ((H && H.words[w[0]]) || []).forEach(function (k) { cnt[k] = (cnt[k] || 0) + 1; }); });
+    return (tagCache[ck] = cnt);
+  }
+  function hintFor(entry, cat, level, o) {
+    o = o || {}; var rng = o.rng || Math.random, H = o.hints, recent = o.recent || {};
+    if (LEVELS.indexOf(level) < 0) level = 'normal';
+    if (level === 'expert') return { level: level, tags: [], text: null, showCat: false };
+    var tags = (H && H.words[entry[0]]) || [];
+    if (!tags.length) { // custom word or untagged entry: its own hint, or the category only
+      if (!entry[2] || level === 'hard') return { level: entry[2] ? level : 'hard', tags: [], text: entry[2] && level === 'hard' ? entry[2] : null, showCat: level !== 'hard' };
+      return { level: level, tags: [], text: entry[2], showCat: true };
+    }
+    var cnt = tagCounts(cat, H), last = recent[entry[0]];
+    var scored = shuffle(tags.slice(), rng).map(function (k) { return { k: k, n: cnt[k] || 0 }; }).filter(function (x) { return x.n >= 3; });
+    if (!scored.length) return { level: level, tags: [], text: null, showCat: level !== 'hard' };
+    if (level === 'hard') { scored.sort(function (a, b) { return b.n - a.n; }); return { level: level, tags: [scored[0].k], text: null, showCat: false }; }
+    var fresh = scored.filter(function (x) { return x.k !== last; }); if (fresh.length) scored = fresh;
+    if (level === 'easy' && tags.length > 1) {
+      var best = null; // pick the pair that still fits the most words (never a combo that only fits this one)
+      for (var i = 0; i < tags.length; i++) for (var j = i + 1; j < tags.length; j++) {
+        var a = tags[i], b = tags[j], both = 0;
+        if ((cnt[a] || 0) < 3 || (cnt[b] || 0) < 3) continue;
+        cat.words.forEach(function (w) { var t = (H.words[w[0]] || []); if (t.indexOf(a) >= 0 && t.indexOf(b) >= 0) both++; });
+        if (both >= 3 && (!best || both > best.n || (both === best.n && rng() < .5))) best = { n: both, t: [a, b] };
+      }
+      if (best) return { level: 'easy', tags: best.t, text: null, showCat: true, fits: best.n };
+    }
+    if (level === 'easy') { scored.sort(function (a, b) { return a.n - b.n; }); return { level: 'easy', tags: [scored[0].k], text: null, showCat: true, fits: scored[0].n }; } // most pointed tag that still fits 3+ words
+    var good = scored.filter(function (x) { return x.n >= 8; }), pick = (good.length ? good : scored)[0];
+    return { level: 'normal', tags: [pick.k], text: null, showCat: true, fits: pick.n };
   }
 
   function buildChoices(categories, cat, entry, rng, count, exclude) {
@@ -136,7 +173,7 @@
     if (!decoy) mode = 'classic';
     var round = {
       players: o.players.slice(), catId: pick.cat.id, wordId: pick.entry[0], word: pick.entry[1],
-      hint: hintFor(pick.entry, pick.cat, o.hintLevel || 'normal'), impostors: impostors,
+      hint: hintFor(pick.entry, pick.cat, o.hintLevel || 'normal', { rng: rng, hints: o.hints, recent: o.recentHints }), impostors: impostors,
       starter: o.randomStarter === false ? 0 : Math.floor(rng() * n),
       mode: mode, decoyId: decoy ? decoy[0] : null, decoy: decoy ? decoy[1] : null
     };
@@ -263,7 +300,7 @@
   return {
     LIMITS: LIMITS, norm: norm, nameKey: nameKey, shuffle: shuffle, seeded: seeded, clamp: clamp, fmt: fmt,
     validateNames: validateNames, resizeNames: resizeNames, maxImpostors: maxImpostors, validateData: validateData,
-    pickWord: pickWord, hintFor: hintFor, buildChoices: buildChoices, pickDecoy: pickDecoy, createRound: createRound, parsePack: parsePack, scoreRound: scoreRound,
+    pickWord: pickWord, hintFor: hintFor, tagCounts: tagCounts, HINT_LEVELS: LEVELS, buildChoices: buildChoices, pickDecoy: pickDecoy, createRound: createRound, parsePack: parsePack, scoreRound: scoreRound,
     Clock: Clock, validateVote: validateVote, tally: tally, resolve: resolve, FLOW: FLOW, canGo: canGo,
     emptyStats: emptyStats, applyResult: applyResult, awards: awards
   };

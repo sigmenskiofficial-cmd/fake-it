@@ -10,7 +10,7 @@ window.I18N = {
     none: 'Nothing found', passTo: 'Pass the phone to', swipe: 'Swipe up to see your role', tapReveal: 'Tap to reveal', hideNext: 'Hide & Pass',
     youCrew: 'THE WORD IS', category: 'Category', objCrew: 'Find the impostor. Give clues without saying the word.',
     youImp: 'YOU ARE THE IMPOSTOR', hintLbl: 'Your hint', objImp: 'Blend in. Don\'t get caught.', impHard: 'Something from {c}',
-    startsWith: 'Starts with {l} · {n} letters', ready: 'Everyone is ready', readySub: 'Phone goes to the middle of the table.',
+    ready: 'Everyone is ready', readySub: 'Phone goes to the middle of the table.',
     startTalk: 'Start Discussion', starter: 'Starts talking', pause: 'Pause', resume: 'Resume', paused: 'PAUSED', add30: '+30s', add1m: '+1 min',
     maxTime: 'Max 7:00', toVote: 'Start Voting', timeUp: 'TIME TO VOTE', leave: 'Leave this round?', leaveSub: 'Progress in this round will be lost.', stay: 'Stay', leaveBtn: 'Leave',
     voteIm: 'I\'m {n}', voteTitle: 'Secret vote', voteSub: 'Pass the phone to', castFor: '{n}, who is the impostor?', lock: 'Lock in vote', abstain: 'Skip vote',
@@ -61,7 +61,7 @@ window.I18N = {
     sharp: 'Spotted the faker', noSharp: 'Nobody spotted the faker', leader: 'Leader',
     seenAll: 'Everyone has seen their card', newBadge: 'NEW', saved: 'Saved',
     lockFor: 'Vote {n}', h10t: 'Good clues', h10: 'Say something true but vague: for Pizza try "I had it Friday", not "cheesy and Italian". Too obvious helps the impostor.', h11t: 'Bluffing tips', h11: 'Impostor? Wait, listen, then copy the vibe of the others. Ask a question back if you are stuck.',
-    winRate: 'Civilian win rate', impRate: 'Impostor win rate', hEasySub: 'Hint + first letter and length of the word', hNormalSub: 'A short clue that fits a few words', hHardSub: 'Only the category, no clue', tapClock: 'Tap the clock to pause'
+    winRate: 'Civilian win rate', impRate: 'Impostor win rate', hEasySub: 'Two clues + the category', hNormalSub: 'One clue + the category', hHardSub: 'One vague clue, no category', hExpertSub: 'No clue, no category: pure bluff', expert: 'Expert', impBlind: 'No hint. Listen and bluff!', tapClock: 'Tap the clock to pause'
   },
   bg: {
     play: 'ИГРАЙ', cont: 'Продължи играта', how: 'Как се играе', cats: 'Категории', settings: 'Настройки', stats: 'Статистика',
@@ -73,7 +73,7 @@ window.I18N = {
     none: 'Няма резултати', passTo: 'Подай телефона на', swipe: 'Плъзни нагоре, за да видиш ролята си', tapReveal: 'Докосни за показване', hideNext: 'Скрий и подай',
     youCrew: 'ДУМАТА Е', category: 'Категория', objCrew: 'Намери самозванеца. Давай насоки, без да казваш думата.',
     youImp: 'ТИ СИ САМОЗВАНЕЦЪТ', hintLbl: 'Твоят намек', objImp: 'Слей се с другите. Не те хващай.', impHard: 'Нещо от {c}',
-    startsWith: 'Започва с {l} · {n} букви', ready: 'Всички са готови', readySub: 'Телефонът отива в средата на масата.',
+    ready: 'Всички са готови', readySub: 'Телефонът отива в средата на масата.',
     startTalk: 'Започни дискусията', starter: 'Говори пръв', pause: 'Пауза', resume: 'Продължи', paused: 'ПАУЗА', add30: '+30с', add1m: '+1 мин',
     maxTime: 'Максимум 7:00', toVote: 'Започни гласуването', timeUp: 'ВРЕМЕ ЗА ГЛАСУВАНЕ', leave: 'Напускане на играта?', leaveSub: 'Напредъкът в този рунд ще се загуби.', stay: 'Остани', leaveBtn: 'Напусни',
     voteIm: 'Аз съм {n}', voteTitle: 'Тайно гласуване', voteSub: 'Подай телефона на', castFor: '{n}, кой е самозванецът?', lock: 'Потвърди вота', abstain: 'Пропусни вота',
@@ -124,6 +124,6 @@ window.I18N = {
     sharp: 'Хванаха блъфьора', noSharp: 'Никой не хвана блъфьора', leader: 'Водач',
     seenAll: 'Всички видяха картите си', newBadge: 'НОВО', saved: 'Запазено',
     lockFor: 'Гласувай за {n}', h10t: 'Добри подсказки', h10: 'Кажи нещо вярно, но мъгляво: за Пица „ядох в петък“, а не „италианска със сирене“. Прекалено ясното помага на самозванеца.', h11t: 'Как да блъфираш', h11: 'Самозванец си? Изчакай, слушай и копирай настроението на другите. Ако заседнеш, задай въпрос обратно.',
-    winRate: 'Победи на гражданите (%)', impRate: 'Победи на самозванците (%)', hEasySub: 'Намек + първа буква и дължина на думата', hNormalSub: 'Кратък намек, който пасва на няколко думи', hHardSub: 'Само категорията, без намек', tapClock: 'Пипни часовника за пауза'
+    winRate: 'Победи на гражданите (%)', impRate: 'Победи на самозванците (%)', hEasySub: 'Два намека + категорията', hNormalSub: 'Един намек + категорията', hHardSub: 'Един мъгляв намек, без категория', hExpertSub: 'Без намек и без категория: чист блъф', expert: 'Експерт', impBlind: 'Нямаш намек. Слушай и блъфирай!', tapClock: 'Пипни часовника за пауза'
   }
 };

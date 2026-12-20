@@ -49,11 +49,46 @@ t('bag only resets selected categories (others keep memory)', () => {
   for (let i = 0; i <= total; i++) E.createRound({ players: players(3), categories: cats, selected: sel, used });
   assert(used['travel.passport'] === 1);
 });
-t('hints: normal/easy/hard shapes; hint never contains word', () => {
-  const e = cats[0].words[0];
-  assert.strictEqual(E.hintFor(e, cats[0], 'normal').text, e[2]);
-  const ez = E.hintFor(e, cats[0], 'easy'); assert(ez.first && ez.letters > 0);
-  const hd = E.hintFor(e, cats[0], 'hard'); assert.strictEqual(hd.text, null); assert.strictEqual(hd.category, cats[0].id);
+require('../src/www/js/hints.js'); const HN = window.FAKEIT_HINTS;
+const catOfId = id => DATA.categories.find(c => c.id === id), entry = (c, w) => catOfId(c).words.find(x => x[1] === w);
+t('hints: 4 levels give different information', () => {
+  const c = catOfId('movies'), e = entry('movies', 'Titanic'), rng = E.seeded(3);
+  const ez = E.hintFor(e, c, 'easy', { hints: HN, rng }), no = E.hintFor(e, c, 'normal', { hints: HN, rng }), hd = E.hintFor(e, c, 'hard', { hints: HN, rng }), ex = E.hintFor(e, c, 'expert', { hints: HN, rng });
+  assert(ez.tags.length >= 1 && ez.showCat && ez.fits <= no.fits, JSON.stringify([ez, no]));
+  assert.strictEqual(no.tags.length, 1); assert(no.showCat);
+  assert.strictEqual(hd.tags.length, 1); assert(!hd.showCat);
+  assert.deepStrictEqual([ex.tags.length, ex.showCat, ex.text], [0, false, null]);
+});
+t('regression: Ratatouille never gets "Cooking rat" or any rat/chef/cook clue', () => {
+  const c = catOfId('cartoons'), e = entry('cartoons', 'Ratatouille');
+  for (const lv of E.HINT_LEVELS) for (let i = 0; i < 50; i++) {
+    const h = E.hintFor(e, c, lv, { hints: HN, rng: E.seeded(i) });
+    const txt = h.tags.map(k => HN.vocab[k].join(' ')).join(' ').toLowerCase() + ' ' + (h.text || '');
+    assert(!/rat|chef|cook|плъх|готв|рататуй/.test(txt), lv + ': ' + txt);
+  }
+});
+t('every shipped hint tag fits 3+ words of its category (never one answer)', () => {
+  DATA.categories.forEach(c => { const cnt = E.tagCounts(c, HN); c.words.forEach(w => (HN.words[w[0]] || []).forEach(k => assert(cnt[k] >= 3, c.id + ' ' + w[1] + ' ' + k))); });
+});
+t('easy combinations of two tags still fit 3+ words', () => {
+  let checked = 0; DATA.categories.forEach(c => c.words.forEach(w => { const h = E.hintFor(w, c, 'easy', { hints: HN, rng: E.seeded(1) }); if (h.tags.length === 2) { checked++; assert(h.fits >= 3, w[1]); } }));
+  assert(checked > 500, checked);
+});
+t('no shipped hint contains its answer, alias or Bulgarian word (critical leak check)', () => {
+  const { audit } = require('../tools/hint-audit.js'); const crit = audit().rows.filter(r => r.sev === 'critical'); assert.deepStrictEqual(crit.map(r => r.word + '->' + r.en), []);
+});
+t('famous leak examples from the brief are not used as hints', () => {
+  const bad = { Shrek: /ogre|великан/, 'Spider-Man': /web|мреж/, Minecraft: /block|блок/, Titanic: /sink|потъ/, 'Harry Potter': /scar|wizard|белег|магьосн/, Naruto: /fox|лисиц/, Discord: /voice|глас/, Mario: /plumber|водопрово/ };
+  DATA.categories.forEach(c => c.words.forEach(w => { if (bad[w[1]]) (HN.words[w[0]] || []).forEach(k => assert(!bad[w[1]].test(HN.vocab[k].join(' ').toLowerCase()), w[1] + ' ' + k)); }));
+});
+t('normal hints avoid repeating the last tag for that word', () => {
+  const c = catOfId('food'), e = entry('food', 'Pizza'); const first = E.hintFor(e, c, 'normal', { hints: HN, rng: E.seeded(5) }).tags[0];
+  if ((HN.words[e[0]] || []).length > 1) for (let i = 0; i < 30; i++) assert.notStrictEqual(E.hintFor(e, c, 'normal', { hints: HN, rng: E.seeded(i), recent: { [e[0]]: first } }).tags[0], first);
+});
+t('custom words keep their own hint; no hint -> category only', () => {
+  const cc = { id: 'my', words: [['my.a', 'Gosho', 'our classmate'], ['my.b', 'Pesho', '']] };
+  assert.strictEqual(E.hintFor(cc.words[0], cc, 'normal', { hints: HN }).text, 'our classmate');
+  const nb = E.hintFor(cc.words[1], cc, 'normal', { hints: HN }); assert.strictEqual(nb.text, null); assert.strictEqual(nb.tags.length, 0);
 });
 t('final-guess choices: 4, unique, include the word, same category, shuffled', () => {
   const rng = E.seeded(11); let pos = [0, 0, 0, 0];

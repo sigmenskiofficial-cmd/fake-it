@@ -1,0 +1,345 @@
+#shops
+Gift shop+: weekend, colors
+Sports store+: fashion, weekend
+#party
+New Year's Eve+: night, friends
+Hangover+: night, friends
+#drinks
+Energy drink+: cold, sweet
+Tomato juice+: healthy, cold
+#jobs
+Teacher+: rules, creativity
+Lifeguard+: uniform, danger
+Coach+: rules, uniform
+#places
+Fire station+: city, noise
+Gym+: city, noise
+Restaurant+: city, night
+Nightclub+: city, crowds
+Bowling alley+: night, noise
+#transport
+Cable car+: sky, slow
+#gadgets
+Smartwatch+: screen, travel
+Flashlight+: home, travel
+Projector+: screen, home
+Fitness tracker+: screen, travel
+Walkie-talkie+: travel, noise
+Metal detector+: travel, noise
+Binoculars+: travel, photos
+GPS+: travel, screen
+LED lights+: home, gaming
+#movies
+Avatar+: action, adventure
+Jurassic Park+: action, adventure
+Rocky+: classic, action
+The Hunger Games+: action, love
+#music
+Reggae+: dancing, singing
+Vinyl+: dancing, classic
+Ballad+: singing, voice
+#video-games
+FIFA+: online, team
+Fall Guys+: online, friends
+Rocket League+: online, team
+Animal Crossing+: Nintendo, creativity
+Stardew Valley+: creativity, phone
+Resident Evil+: shooting, classic
+Geometry Dash+: phone, retro
+#fruits
+Apple+: juice, red
+#vegetables
+Potato+: winter, soup
+Onion+: salad, soup
+Garlic+: healthy, winter
+#desserts
+Gingerbread+: kids, sugar
+#clothes
+Backpack+: everyday, sport
+#furniture
+Desk+: storage, sitting
+Lamp+: bedroom, small
+Curtains+: living room, bedroom
+Hammock+: comfy, sleep
+Rocking chair+: sitting, comfy
+Chandelier+: living room, kitchen
+Drying rack+: small, storage
+#kitchen
+Freezer+: electric, metal
+Cutting board+: kitchen, eating
+Salt shaker+: eating, metal
+Teapot+: hot, dishes
+Lunchbox+: eating, plastic
+Thermos+: hot, metal
+Fridge magnet+: metal, small
+#tools
+Ladder+: metal, building
+Paintbrush+: repair, building
+Garden hose+: garden, outdoors
+Plunger+: repair, small
+Zip ties+: repair, small
+Paint roller+: repair, building
+#school
+Cafeteria+: lessons, stress
+School bell+: lessons, desk
+Compass+: desk, lessons
+Glue stick+: desk, paper
+Globe+: lessons, desk
+Science lab+: lessons, stress
+Field trip+: lessons
+School bag+: paper, desk
+#nature
+Glacier+: water, rocks
+Meadow+: green, sky
+#weather
+Thunder+: danger, rain
+Rainbow+: water, summer
+Raincoat+: rain, grey
+#space
+Moon+: night sky, cold
+Asteroid+: science, stars
+Satellite dish+: science, planet
+Eclipse+: night sky, science
+Orbit+: planet, science
+Launch pad+: science, astronauts
+Astronaut+: science, astronauts
+Rocket+: science, astronauts
+#instruments
+DJ decks+: loud, rhythm
+#cities
+Venice+: Europe, history
+#landmarks
+Mount Everest+: Asia, rocks
+Versailles+: Europe, history
+Disneyland+: America, tourists
+#hobbies
+Baking+: creativity, calm
+Gaming+: internet, creativity
+Magic tricks+: patience, creativity
+Thrifting+: fashion, patience
+
+Watching anime+: art, internet
+#holidays
+Halloween+: party
+Oktoberfest+: party
+Black Friday+: gifts, winter
+#birds
+Pigeon+: small, sky
+Pelican+: lakes, loud
+Magpie+: forest, loud
+Dove+: sky, small
+#board-games
+Jenga+: classic, funny
+Rummikub+: classic, simple
+#fantasy
+Dwarf+: legends, battles
+Troll+: beasts, spooky
+Giant+: legends, beasts
+Magic wand+: power, legends
+#football
+Goalkeeper+: rules, drama
+Football boots+: skills, stars
+#tv-shows
+Wednesday+: dark, family
+Loki+: drama, sci-fi
+#anime
+Your Name+: magic, classic
+#social-media
+Trending+: posting, videos
+Algorithm+: videos, posting
+Notification+: messages, apps
+#internet-culture
+Binge-watch+: videos, classic
+Cancel culture+: annoying, slang
+Podcast+: videos, slang
+ASMR+: videos, kids
+Wholesome+: slang, kids
+Doomscrolling+: videos, annoying
+Screenshot+: annoying, games
+Error 404+: annoying, classic
+#travel
+Road trip+: summer, waiting
+Time zone+: airplane, waiting
+Tourist trap+: summer
+
+Tourist+: sea, summer
+Hotel breakfast+: summer
+#everyday-objects
+Glasses+: small, pockets
+TV remote+: small
+
+Flashlight+: small, pockets
+Light bulb+: small, desk
+Doorbell+: small
+#fast-food
+Fish and chips+: chains, sides
+Food delivery+: quick, chains
+#relationships
+Boss+: drama, feelings
+Cuddle+: love, feelings
+Green flag+: love, feelings
+#random
+Time machine+: kids, secrets
+Robot+: kids, toys
+Magic carpet+: kids, sky
+Circus tent+: kids, night
+Scarecrow+: old, night
+Jigsaw puzzle+: kids, toys
+Labyrinth+: secrets, old
+Bubble wrap+: kids
+#technology
+Smartwatch+: phone, battery
+Webcam+: computers, internet
+Microphone+: computers, phone
+Drone+: battery, future
+Barcode+: phone, computers
+Bitcoin+: internet, security
+Calculator+: battery
+Printer+: computers, internet
+Scanner+: computers, screen
+#superheroes
+Spider-Man+: classic, funny
+Thor+: power, strong
+Doctor Strange+: power, flying
+Wolverine+: strong, classic
+Professor X+: power, classic
+Kryptonite+: power, classic
+#bulgaria
+Danube+: history
+Rakia+: tradition
+
+#history
+Medieval+: war, leaders
+Renaissance+: medieval, inventions
+World War I+: tragedy, leaders
+Cold War+: war, America
+Berlin Wall+: war, tragedy
+Ottoman Empire+: war, leaders
+Ancient Greece+: ancient, war
+Cavemen+: ancient, inventions
+#science
+Fossil+: history, biology
+Echo+: physics, science
+Compass+: physics, history
+Lab coat+: scientists, chemistry
+Robot+: energy
+#mythology
+Baba Yaga+: monsters, creatures
+#dinosaurs
+Meteor+: huge, science
+Dino egg+: museums
+Prehistoric+: huge, science
+Swamp+: plant eaters
+Extinct+: science, museums
+Dinosaur toy+: museums
+Baby dino+: plant eaters, museums
+Caveman+: digging, science
+#dog-breeds
+Bulldog+: strong, small
+Greyhound+: energetic, friendly
+Stray+: friendly, energetic
+#flowers-plants
+Greenhouse+: green, houseplants
+#bakery
+Rye bread+: breakfast, baking
+Sliced bread+: breakfast, soft
+Pizza slice+: snack, bread
+#cartoons
+Scooby-Doo+: funny, animals
+Pikachu+: animals, kids
+Garfield+: funny, animals
+Ratatouille+: friendship, family
+WALL-E+: adventure, friendship
+#sports-stars
+Conor McGregor+: legends
+Khabib+: legends
+#emotions
+Boredom+: bad, faces
+Nostalgia+: good, sad
+Frustration+: bad, red face
+Curiosity+: good, nervous
+Confusion+: faces, bad
+Giggle+: good, faces
+Hangry+: bad, red face
+Sleepy+: faces, bad
+#body-health
+Skin+: face, healthy
+Fingerprint+: hands, inside
+Yoga+: healthy, gym
+Sneeze+: face, healthy
+#bg-food
+Tripe soup+: meat, winter
+#bg-traditions
+Babinden+: family, village
+Unification+: autumn
+June 2 sirens+: spring
+#bugs
+Ladybug+: summer, slow
+Grasshopper+: summer
+Termite+: annoying, scary
+Louse+: annoying, bites
+Stink bug+: annoying, slow
+Anthill+: summer, slow
+Spider web+: scary, night
+#farm
+Pigsty+: animals
+Sheepdog+: animals, cute
+Horseshoe+: animals
+Well+: summer, fields
+Vineyard+: summer, fields
+Watering can+: summer, mornings
+Bull+: animals, cows
+Rubber boots+: fields, mornings
+Beekeeper+: summer, animals
+Village+: animals, fields
+#beach
+Surfboard+: water, summer
+Sunstroke+: summer, skin
+#winter
+Snowball fight+: snow, kids
+Snowflake+: snow, cold
+Ice rink+: cold, kids
+Sauna+: warm, mountains
+Ski instructor+: mountains, snow
+Shoveling snow+: snow, roads
+Snow day+: snow, kids
+Hand warmer+: warm, cold
+Ice skates+: ice, cold
+#camping
+Tent pegs+: gear, sleeping
+Scout+: forest, fire
+Wild camping+: sleeping, mountains
+Insect bite+: forest, night
+Rope bridge+: mountains, walking
+#office
+Paper jam+: paper, awkward
+Monday+: colleagues
+Intern+: career, colleagues
+Working from home+: freedom, desks
+Receptionist+: desks, colleagues
+Briefcase+: paper, career
+Brainstorming+: colleagues, desks
+
+#childhood
+Tamagotchi+: toys, games
+Kindergarten+: games, playground
+Nap time+: babies, games
+Sticker album+: games, toys
+Pokemon cards+: games, toys
+Bedtime story+: babies, toys
+Training wheels+: outdoors, toys
+Cartoons+: games, toys
+Bubble gum+: games, outdoors
+#spooky
+Flying broom+: Halloween, night
+Slenderman+: scary, monsters
+Midnight+: scary, old houses
+Escape room+: mystery, scary
+#detective
+Bodyguard+: money
+Pickpocket+: crime, police
+Plot twist+: secrets, classic
+Stakeout+: police, detectives
+Case closed+: detectives, police
+Police siren+: crime
+Secret+: questions

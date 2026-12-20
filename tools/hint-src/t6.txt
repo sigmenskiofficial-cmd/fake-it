@@ -1,0 +1,469 @@
+#science
+Atom: tiny, physics, everything
+Molecule: tiny, chemistry, everything
+Gravity: physics, falling, Newton
+Magnet: physics, metal, attraction
+Electricity: energy, danger, wires
+Lightning: energy, sky, danger
+Microscope: lab, tiny, looking
+Telescope: space, looking, night
+Test tube: lab, chemistry, glass
+Periodic table: chemistry, school, elements
+Oxygen: air, breathing, elements
+Hydrogen: elements, light, water
+Carbon: elements, everything, life
+Photosynthesis: plants, sun, biology
+Evolution: biology, change, animals
+DNA: biology, life, genes
+Cell: biology, tiny, life
+Bacteria: tiny, biology, health
+Virus: tiny, health, danger
+Fossil: ancient, rocks, dinosaurs
+Volcano: earth, danger, heat
+Earthquake: earth, danger, shaking
+Tsunami: earth, danger, water
+Black hole: space, mystery, gravity
+Big Bang: space, beginning, mystery
+Solar system: space, planets, school
+Eclipse: space, sky, rare
+Rainbow: light, sky, colors
+Sound wave: physics, invisible, ears
+Echo: sound, caves, repeat
+Friction: physics, heat, rubbing
+Thermometer: temperature, numbers, health
+Compass: directions, magnet, travel
+Battery: energy, power, small
+Laser: light, tech, beams
+Radiation: danger, invisible, energy
+Nuclear: energy, danger, power
+Newton: scientists, physics, history
+Darwin: scientists, biology, history
+Marie Curie: scientists, chemistry, history
+Tesla: scientists, electricity, history
+Galileo: scientists, space, history
+Experiment: lab, testing, school
+Lab coat: lab, white, clothes
+Safety goggles: lab, eyes, protection
+Slime: kids, gooey, chemistry
+Robot: tech, future, machines
+#mythology
+Zeus: gods, Greece, thunder
+Poseidon: gods, Greece, sea
+Hades: gods, Greece, death
+Athena: gods, Greece, wisdom
+Apollo: gods, Greece, sun
+Artemis: gods, Greece, hunting
+Aphrodite: gods, Greece, love
+Hermes: gods, Greece, speed
+Dionysus: gods, Greece, party
+Hercules: heroes, Greece, strength
+Achilles: heroes, Greece, war
+Odysseus: heroes, Greece, journey
+Medusa: monsters, Greece, stone
+Minotaur: monsters, Greece, maze
+Cyclops: monsters, Greece, giants
+Pegasus: creatures, flying, horses
+Centaur: creatures, Greece, horses
+Sphinx: creatures, Egypt, riddles
+Phoenix: creatures, fire, flying
+Dragon: creatures, fire, flying
+Unicorn: creatures, magic, horses
+Mermaid: creatures, sea, singing
+Kraken: monsters, sea, giants
+Hydra: monsters, Greece, heads
+Cerberus: monsters, death, dogs
+Odin: gods, north, wisdom
+Thor: gods, north, thunder
+Loki: gods, north, tricks
+Valhalla: places, north, warriors
+Ragnarok: north, war, end of the world
+Anubis: gods, Egypt, death
+Ra: gods, Egypt, sun
+Atlantis: places, sea, lost
+Pandora: Greece, curiosity, trouble
+Prometheus: Greece, fire, punishment
+Icarus: Greece, flying, mistakes
+Troy: places, war, Greece
+Olympus: places, gods, mountains
+Titan: giants, gods, power
+Griffin: creatures, flying, lions
+Werewolf: monsters, night, moon
+Vampire: monsters, night, blood
+Banshee: monsters, screaming, death
+Leprechaun: creatures, luck, gold
+Baba Yaga: witches, forest, scary
+Underworld: places, death, dark
+Trojan Horse: tricks, war, Greece
+Thunderbolt: weapons, sky, gods
+#dinosaurs
+T. rex: predators, big, famous
+Triceratops: plant eaters, horns, famous
+Velociraptor: predators, fast, smart
+Stegosaurus: plant eaters, spikes, slow
+Brachiosaurus: plant eaters, tall, huge
+Diplodocus: plant eaters, long, huge
+Ankylosaurus: plant eaters, armor, slow
+Spinosaurus: predators, water, huge
+Pterodactyl: flying, sky, predators
+Megalodon: sea, predators, huge
+Mammoth: ice age, fur, huge
+Saber-toothed tiger: ice age, predators, teeth
+Fossil: rocks, digging, museums
+Amber: rocks, trapped, old
+Jurassic Park: movies, danger, islands
+Meteor: sky, extinction, fire
+Ice Age: cold, ice age, movies
+Dino egg: babies, nests, hatching
+Mosasaurus: sea, predators, huge
+Paleontologist: digging, science, jobs
+Excavation: digging, science, bones
+Prehistoric: old, ancient, before people
+Herbivore: plant eaters, calm, food
+Carnivore: predators, meat, food
+Footprint: tracks, rocks, mystery
+Skeleton: bones, museums, science
+Claw: predators, sharp, hands
+Roar: loud, predators, scary
+Swamp: water, mud, plants
+Extinct: gone, extinction, sad
+Jurassic World: movies, danger, parks
+Dino museum: museums, bones, kids
+Dinosaur toy: kids, plastic, toys
+Baby dino: babies, cute, hatching
+Volcano: fire, danger, lava
+Caveman: people, ancient, clubs
+Bones: digging, museums, science
+Long neck: tall, plant eaters, huge
+Sharp teeth: predators, scary, meat
+Big tail: huge, swinging, heavy
+#dog-breeds
+Labrador: friendly, family, popular
+Golden Retriever: friendly, family, fluffy
+German Shepherd: police, smart, loyal
+Bulldog: lazy, wrinkly, stubborn
+French Bulldog: small, trendy, ears
+Poodle: fancy, curly, smart
+Beagle: hunting, nose, friendly
+Rottweiler: guard, strong, scary
+Dachshund: small, long, funny
+Husky: cold, eyes, energetic
+Chihuahua: tiny, loud, handbag
+Pug: small, wrinkly, funny
+Boxer: energetic, strong, playful
+Doberman: guard, scary, fast
+Great Dane: huge, gentle, tall
+Corgi: small, royalty, short legs
+Shih Tzu: small, fluffy, fancy
+Border Collie: smart, farm, energetic
+Dalmatian: spots, movies, energetic
+Saint Bernard: huge, mountains, rescue
+Pomeranian: tiny, fluffy, loud
+Maltese: tiny, white, fluffy
+Greyhound: fast, skinny, racing
+Akita: loyal, Japan, big
+Shiba Inu: Japan, memes, small
+Samoyed: fluffy, white, cold
+Cocker Spaniel: ears, friendly, family
+Australian Shepherd: farm, smart, energetic
+Basset Hound: ears, lazy, nose
+Mastiff: huge, guard, calm
+Pit bull: strong, controversy, loyal
+Jack Russell: small, energetic, hunting
+Yorkshire Terrier: tiny, fancy, handbag
+Collie: farm, loyal, movies
+Malamute: cold, fluffy, strong
+Karakachan: Balkans, mountains, guard
+Bichon Frise: white, fluffy, fancy
+Schnauzer: beard, smart, small
+Chow Chow: fluffy, stubborn, tongue
+Lab puppy: cute, babies, family
+Stray: streets, mixed, freedom
+#flowers-plants
+Rose: love, gifts, thorns
+Tulip: spring, gifts, colors
+Sunflower: summer, yellow, fields
+Daisy: simple, white, fields
+Lily: white, smell, elegant
+Orchid: fancy, gifts, houseplants
+Lavender: purple, smell, calm
+Poppy: red, fields, summer
+Daffodil: spring, yellow, gardens
+Carnation: gifts, holidays, colors
+Violet: spring, purple, small
+Jasmine: smell, white, night
+Lotus: water, Asia, calm
+Cactus: desert, spiky, houseplants
+Fern: forest, green, leaves
+Bamboo: Asia, tall, pandas
+Moss: forest, soft, green
+Ivy: walls, green, climbing
+Basil: herbs, kitchen, smell
+Mint: herbs, fresh, tea
+Rosemary: herbs, kitchen, smell
+Oregano: herbs, kitchen, pizza
+Dandelion: fields, wishes, yellow
+Snowdrop: spring, white, small
+Lilac: spring, purple, smell
+Peony: spring, pink, fancy
+Aloe vera: healthy, houseplants, skin
+Succulent: houseplants, trendy, small
+Bonsai: Asia, tiny, patience
+Oak: trees, strong, old
+Pine: trees, Christmas, forest
+Birch: trees, white, forest
+Willow: trees, water, sad
+Maple: trees, autumn, leaves
+Palm: trees, tropical, beach
+Cypress: trees, tall, Mediterranean
+Chamomile: tea, calm, fields
+Clover: luck, green, fields
+Edelweiss: mountains, white, rare
+Magnolia: spring, fancy, trees
+Cherry blossom: spring, pink, Asia
+Venus flytrap: weird, insects, houseplants
+Greenhouse: glass, growing, gardens
+Houseplant: home, green, windows
+Flower pot: home, soil, windows
+Bouquet: gifts, love, colors
+Christmas tree: Christmas, lights, home
+#bakery
+Baguette: bread, France, long
+Croissant: breakfast, France, buttery
+Sourdough: bread, trendy, slow
+Bagel: breakfast, round, bread
+Pretzel: salty, twisted, snack
+Focaccia: bread, Italy, olive oil
+Pita: bread, flat, Balkans
+Naan: bread, flat, Asia
+Tortilla: flat, Mexico, wraps
+Toast: breakfast, bread, quick
+Rye bread: bread, dark, healthy
+Muffin: sweet, breakfast, coffee
+Donut: sweet, fried, glaze
+Eclair: sweet, cream, French
+Cinnamon roll: sweet, spices, coffee
+Strudel: sweet, fruit, grandma
+Baklava: sweet, Balkans, syrup
+Profiterole: sweet, cream, chocolate
+Waffle: breakfast, sweet, crunchy
+Pancake: breakfast, sweet, weekend
+Crepe: sweet, thin, street food
+Cookie: sweet, crunchy, snack
+Biscuit: snack, crunchy, tea
+Cracker: salty, crunchy, snack
+Breadstick: salty, crunchy, restaurant
+Bun: bread, soft, round
+Roll: bread, soft, small
+Dough: baking, soft, kitchen
+Flour: baking, white, kitchen
+Oven: baking, hot, kitchen
+Baker: early mornings, jobs, baking
+Rolling pin: baking, kitchen, wood
+Whisk: baking, kitchen, mixing
+Sprinkles: colorful, sweet, decoration
+Icing: sweet, decoration, cakes
+Cream cheese: spreads, breakfast, soft
+Jam: spreads, sweet, fruit
+Honey: spreads, sweet, bees
+Butter: spreads, breakfast, yellow
+Chocolate croissant: breakfast, sweet, France
+Mekitsa: breakfast, fried, Balkans
+Kozunak: Easter, sweet, Balkans
+Banitsa: breakfast, cheese, Balkans
+Kifla: soft, sweet, Balkans
+Sliced bread: bread, toast, everyday
+Pizza slice: cheese, quick, street food
+#cartoons
+Mickey Mouse: classic, Disney, animals
+Donald Duck: classic, Disney, angry
+Bugs Bunny: classic, tricks, animals
+Tom: classic, chase, cats
+Jerry: classic, chase, small
+Scooby-Doo: mystery, dogs, snacks
+Pikachu: Japan, cute, electric
+Spongebob: ocean, funny, yellow
+Patrick: ocean, funny, friendship
+Homer Simpson: family, funny, lazy
+Bart Simpson: family, trouble, kids
+Popeye: classic, strong, sailors
+Pink Panther: classic, quiet, music
+Garfield: lazy, cats, food
+Snoopy: classic, dogs, comics
+Shrek: friendship, unexpected, acceptance
+Donkey: friendship, funny, talkative
+Woody: toys, friendship, cowboys
+Buzz Lightyear: toys, space, friendship
+Nemo: ocean, family, small
+Dory: ocean, funny, forgetful
+Simba: animals, family, kings
+Elsa: winter, sisters, magic
+Olaf: winter, funny, friendship
+Moana: ocean, adventure, courage
+Mulan: courage, family, war
+Aladdin: magic, adventure, love
+Genie: magic, funny, wishes
+Bambi: forest, animals, sad
+Dumbo: animals, flying, circus
+Winnie the Pooh: friendship, forest, honey
+Tigger: friendship, forest, energetic
+Minions: funny, yellow, chaos
+Gru: villains, family, funny
+Kung Fu Panda: animals, training, funny
+Madagascar: animals, zoo, adventure
+Ice Age: animals, winter, friendship
+Cars: speed, friendship, roads
+Ratatouille: ambition, talent, Paris
+WALL-E: robots, love, future
+Up: adventure, old age, balloons
+Coco: music, family, colorful
+Finding Nemo: ocean, family, adventure
+Frozen: winter, sisters, singing
+Peppa Pig: kids, family, animals
+Ben 10: aliens, kids, power
+Dexter's Lab: science, kids, siblings
+Powerpuff Girls: sisters, heroes, kids
+Johnny Bravo: funny, classic, confidence
+Stitch: aliens, chaos, family
+#sports-stars
+Michael Jordan: basketball, legends, America
+LeBron James: basketball, America, kings
+Stephen Curry: basketball, America, shooting
+Kobe Bryant: basketball, legends, America
+Roger Federer: tennis, legends, elegance
+Rafael Nadal: tennis, legends, Spain
+Novak Djokovic: tennis, legends, Balkans
+Serena Williams: tennis, legends, America
+Usain Bolt: running, speed, legends
+Muhammad Ali: boxing, legends, America
+Mike Tyson: boxing, legends, scary
+Conor McGregor: fighting, trash talk, Ireland
+Lewis Hamilton: racing, Britain, champions
+Michael Schumacher: racing, legends, Germany
+Ayrton Senna: racing, legends, Brazil
+Valentino Rossi: motorbikes, legends, Italy
+Tiger Woods: golf, legends, America
+Michael Phelps: swimming, legends, America
+Simone Biles: gymnastics, legends, America
+Diego Maradona: football, legends, Argentina
+Pele: football, legends, Brazil
+Zinedine Zidane: football, legends, France
+David Beckham: football, Britain, fashion
+Dimitar Berbatov: football, Balkans, elegance
+Hristo Stoichkov: football, Balkans, legends
+Grigor Dimitrov: tennis, Balkans, elegance
+Stefka Kostadinova: jumping, Balkans, legends
+Shaquille O'Neal: basketball, huge, funny
+Kylian Mbappe: football, France, speed
+Luka Modric: football, Balkans, midfield
+Zlatan: football, confidence, Sweden
+Floyd Mayweather: boxing, rich, undefeated
+Mo Salah: football, Egypt, England
+Kevin De Bruyne: football, midfield, England
+Ronaldinho: football, Brazil, smiles
+Gianluigi Buffon: football, Italy, goalkeepers
+Max Verstappen: racing, champions, young
+Lando Norris: racing, Britain, young
+Jannik Sinner: tennis, Italy, young
+Carlos Alcaraz: tennis, Spain, young
+Neymar Jr: football, Brazil, tricks
+Erling Haaland: football, goals, strong
+Cristiano Ronaldo: football, legends, goals
+Lionel Messi: football, legends, Argentina
+Khabib: fighting, undefeated, Russia
+Lamine Yamal: football, Spain, young
+#emotions
+Joy: happy, smiles, good
+Sadness: tears, down, alone
+Anger: shouting, red face, fights
+Fear: scary, dark, heartbeat
+Surprise: sudden, gasps, unexpected
+Disgust: gross, faces, smell
+Love: hearts, warm, people
+Jealousy: others, bad, relationships
+Pride: achievements, good, confidence
+Shame: hiding, bad, red face
+Guilt: mistakes, bad, conscience
+Anxiety: worry, heartbeat, nervous
+Boredom: nothing to do, yawning, slow
+Excitement: energy, waiting, happy
+Loneliness: alone, quiet, sad
+Hope: future, good, waiting
+Nostalgia: past, memories, warm
+Embarrassment: red face, awkward, hiding
+Frustration: annoying, stuck, angry
+Relief: finally, breathing, good
+Curiosity: questions, new, kids
+Gratitude: thanks, good, people
+Confusion: questions, lost, brain
+Disappointment: down, expectations, bad
+Envy: others, bad, wanting
+Panic: sudden, heartbeat, scary
+Regret: past, mistakes, bad
+Trust: people, safe, relationships
+Stress: work, exams, nervous
+Calm: quiet, breathing, peaceful
+Grief: tears, loss, sad
+Courage: brave, scary, heroes
+Shyness: quiet, red face, nervous
+Rage: shouting, red face, fights
+Giggle: laughing, small, kids
+Sob: tears, loud, sad
+Gasp: sudden, mouth, surprised
+Sigh: breathing, tired, annoyed
+Scream: loud, scary, mouth
+Smile: faces, happy, mouth
+Frown: faces, sad, eyebrows
+Hangry: food, angry, funny
+Butterflies: stomach, nervous, love
+Cringe: awkward, faces, embarrassing
+Sleepy: tired, yawning, bed
+#body-health
+Heart: organs, chest, love
+Brain: organs, head, thinking
+Lungs: organs, chest, breathing
+Stomach: organs, food, belly
+Liver: organs, drinks, inside
+Kidney: organs, inside, pairs
+Skeleton: bones, inside, Halloween
+Skull: bones, head, pirates
+Spine: bones, back, posture
+Rib: bones, chest, inside
+Muscle: gym, strength, arms
+Skin: outside, sun, soft
+Hair: head, haircut, styles
+Nail: fingers, manicure, small
+Tooth: mouth, dentist, smile
+Tongue: mouth, taste, talking
+Nose: face, smell, sneezing
+Eye: face, seeing, colors
+Ear: face, hearing, earrings
+Elbow: arms, joints, bending
+Knee: legs, joints, falling
+Ankle: legs, joints, injuries
+Shoulder: arms, joints, carrying
+Thumb: hands, fingers, phone
+Fist: hands, fighting, closed
+Palm: hands, lines, open
+Heel: feet, shoes, back
+Toe: feet, small, shoes
+Chin: face, beard, bottom
+Eyebrow: face, hair, expressions
+Eyelash: face, hair, eyes
+Fingerprint: fingers, unique, police
+Blood: inside, red, injuries
+Vitamin: healthy, pills, food
+Protein: healthy, gym, food
+Sleep: bed, night, healthy
+Exercise: gym, sweat, healthy
+Yoga: calm, stretching, mornings
+Jogging: running, mornings, healthy
+Push-up: gym, arms, floor
+Sit-up: gym, belly, floor
+Massage: relax, back, hands
+Sneeze: nose, sudden, sick
+Hiccup: sudden, funny, annoying
+Yawn: tired, mouth, contagious
+Belly button: belly, small, funny
+Armpit: arms, smell, sweat
+Butt: sitting, funny, back
+Freckles: face, sun, dots

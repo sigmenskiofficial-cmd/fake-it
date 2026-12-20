@@ -1,0 +1,455 @@
+#jobs
+Doctor: health, uniform, respect
+Teacher: school, kids, patience
+Chef: food, kitchen, stress
+Pilot: travel, uniform, sky
+Firefighter: danger, uniform, heroes
+Farmer: outdoors, animals, early mornings
+Police officer: uniform, danger, rules
+Astronaut: sky, danger, science
+Dentist: health, fear, appointment
+Plumber: repair, home, tools
+Barista: coffee, mornings, customers
+Lawyer: rules, suits, arguments
+Mechanic: cars, repair, tools
+Photographer: art, photos, events
+DJ: music, night, events
+Electrician: repair, danger, tools
+Singer: music, stage, fame
+Architect: design, buildings, creativity
+Nurse: health, night shifts, care
+Surgeon: health, stress, hospital
+Vet: animals, health, care
+Pharmacist: health, customers, pills
+Paramedic: health, danger, night shifts
+Judge: rules, respect, arguments
+Accountant: money, office, numbers
+Banker: money, suits, office
+Programmer: computers, office, coffee
+Designer: art, computers, creativity
+Journalist: news, questions, deadlines
+Actor: fame, stage, movies
+Director: movies, creativity, stress
+Musician: music, stage, creativity
+Painter: art, creativity, colors
+Writer: creativity, deadlines, books
+Librarian: books, quiet, school
+Baker: food, early mornings, kitchen
+Butcher: food, knives, shop
+Waiter: customers, restaurant, tips
+Bartender: night, drinks, tips
+Cashier: customers, money, shop
+Driver: travel, roads, early mornings
+Captain: sea, uniform, respect
+Sailor: sea, travel, uniform
+Soldier: uniform, danger, rules
+Scientist: science, lab, questions
+Engineer: buildings, numbers, design
+Carpenter: tools, wood, repair
+Builder: buildings, tools, outdoors
+Gardener: outdoors, plants, tools
+Cleaner: early mornings, home, office
+Security guard: night shifts, uniform, rules
+Detective: questions, secrets, danger
+Lifeguard: summer, water, heroes
+Coach: sport, kids, shouting
+Referee: sport, rules, shouting
+Tailor: clothes, design, shop
+Hairdresser: beauty, customers, chat
+Florist: plants, love, shop
+Postman: early mornings, walking, uniform
+Fisherman: sea, patience, early mornings
+Miner: danger, underground, tools
+Tour guide: travel, talking, tourists
+Translator: languages, books, travel
+Influencer: phone, fame, photos
+Streamer: computers, fame, night
+#sports
+Football: ball, team, stadium
+Basketball: ball, team, tall
+Tennis: ball, racket, summer
+Swimming: water, summer, solo
+Boxing: fighting, gloves, solo
+Volleyball: ball, team, beach
+Golf: ball, rich, calm
+Skiing: winter, mountains, speed
+Cycling: outdoors, speed, legs
+Chess: brain, calm, solo
+Surfing: water, summer, balance
+Skateboarding: tricks, street, balance
+Rugby: ball, team, rough
+Archery: aim, calm, solo
+Table tennis: ball, racket, quick
+Bowling: ball, friends, evenings
+Gymnastics: balance, tricks, Olympics
+Karate: fighting, kids, discipline
+Baseball: ball, team, America
+Hockey: winter, team, rough
+Cricket: ball, team, slow
+Badminton: racket, quick, backyard
+Squash: racket, quick, indoors
+Handball: ball, team, school
+Sailing: water, wind, summer
+Kayaking: water, outdoors, paddles
+Judo: fighting, discipline, Olympics
+Taekwondo: fighting, kids, discipline
+Wrestling: fighting, rough, Olympics
+Weightlifting: strength, gym, Olympics
+CrossFit: strength, gym, trendy
+Marathon: running, legs, patience
+Sprint: running, speed, Olympics
+Long jump: Olympics, legs, school
+High jump: Olympics, legs, school
+Snowboarding: winter, mountains, tricks
+Ice skating: winter, balance, couples
+Rock climbing: strength, outdoors, fear
+Parkour: tricks, street, danger
+Cheerleading: team, school, shouting
+American football: ball, team, America
+Darts: aim, bar, evenings
+Snooker: calm, bar, aim
+Billiards: bar, evenings, aim
+Paintball: friends, team, outdoors
+Esports: computers, team, gaming
+Formula 1: speed, cars, rich
+Gym: strength, mirrors, routine
+MMA: fighting, rough, cage
+Kickboxing: fighting, gloves, discipline
+Horse riding: animals, balance, outdoors
+Mini golf: friends, summer, calm
+Hiking: outdoors, mountains, legs
+Yoga: calm, balance, mornings
+Fishing: patience, water, calm
+#places
+Beach: summer, sun, water
+Library: quiet, books, school
+Airport: travel, queues, waiting
+Zoo: animals, kids, weekend
+Cinema: movies, dark, popcorn
+Museum: history, quiet, tourists
+Hospital: health, waiting, night
+Castle: history, tourists, old
+Farm: animals, outdoors, village
+Park: outdoors, walks, weekend
+Hotel: travel, sleep, holidays
+Stadium: sport, crowds, shouting
+Train station: travel, waiting, crowds
+Aquarium: animals, water, kids
+Playground: kids, outdoors, noise
+Lighthouse: sea, night, lonely
+Campsite: outdoors, summer, tents
+Theme park: kids, rides, queues
+Bridge: water, city, crossing
+Tunnel: dark, roads, crossing
+Tower: tall, view, city
+Church: religion, quiet, weddings
+Mosque: religion, quiet, tourists
+Temple: religion, tourists, old
+Market: food, crowds, shopping
+Square: city, crowds, meeting
+Fountain: water, city, coins
+Cemetery: quiet, sad, old
+School: kids, rules, bells
+University: students, exams, city
+Office: work, computers, coffee
+Factory: work, noise, machines
+Bank: money, queues, rules
+Post office: queues, letters, waiting
+Police station: rules, trouble, uniforms
+Fire station: heroes, uniforms, danger
+Town hall: rules, documents, city
+Prison: rules, trouble, locked
+Clinic: health, waiting, appointments
+Gym: sport, mirrors, sweat
+Spa: calm, water, relax
+Restaurant: food, dinner, date
+Cafe: coffee, chat, mornings
+Bar: drinks, night, friends
+Nightclub: night, music, dancing
+Casino: money, night, luck
+Bowling alley: friends, games, evenings
+Arcade: games, kids, noise
+Skate park: tricks, teenagers, outdoors
+Ski resort: winter, mountains, holidays
+Harbor: sea, boats, travel
+Subway station: city, crowds, underground
+Parking lot: cars, city, waiting
+Rooftop: view, night, city
+Basement: dark, home, underground
+Attic: home, old, dust
+Garage: cars, home, tools
+Balcony: home, view, coffee
+Backyard: home, outdoors, summer
+Treehouse: kids, secrets, outdoors
+Cabin: forest, quiet, holidays
+Bathroom: home, mornings, water
+Bedroom: home, sleep, private
+Elevator: buildings, awkward, waiting
+Bus stop: waiting, city, rain
+Kindergarten: kids, noise, mornings
+#transport
+Bicycle: two wheels, outdoors, legs
+Helicopter: sky, noise, rescue
+Submarine: water, underwater, secrets
+Train: rails, travel, slow
+Bus: city, everyday, crowds
+Taxi: city, night, money
+Scooter: two wheels, city, quick
+Hot air balloon: sky, slow, romance
+Cruise ship: sea, holidays, luxury
+Motorbike: two wheels, speed, danger
+Tram: rails, city, everyday
+Airplane: sky, travel, holidays
+Rocket: space, speed, danger
+Ferry: sea, travel, slow
+Tractor: farm, slow, village
+Ambulance: rescue, emergency, sirens
+Cable car: mountains, view, winter
+Truck: big, roads, work
+Metro: underground, city, crowds
+Trolleybus: city, everyday, old
+Minivan: family, roads, holidays
+Limousine: luxury, celebration, long
+Pickup truck: work, roads, big
+Jeep: outdoors, roads, adventure
+Convertible: summer, luxury, wind
+Sports car: speed, luxury, noise
+Race car: speed, noise, competition
+Go-kart: fun, speed, kids
+Monster truck: big, noise, show
+Fire truck: emergency, sirens, rescue
+Police car: emergency, sirens, rules
+Garbage truck: early mornings, city, work
+Bulldozer: work, big, building site
+Excavator: work, building site, digging
+Crane: work, tall, building site
+Forklift: work, warehouse, small
+Segway: tourists, balance, city
+Hoverboard: balance, kids, trendy
+Rollerblades: balance, summer, legs
+Unicycle: balance, circus, funny
+Tuk-tuk: tourists, Asia, noise
+Gondola: water, romance, tourists
+Canoe: water, paddles, outdoors
+Kayak: water, paddles, adventure
+Sailboat: sea, wind, summer
+Yacht: sea, luxury, summer
+Speedboat: sea, speed, summer
+Jet ski: sea, speed, summer
+Lifeboat: sea, rescue, emergency
+Parachute: sky, danger, adventure
+Space shuttle: space, science, history
+Bullet train: rails, speed, Asia
+Steam train: rails, history, slow
+Sled: winter, kids, snow
+Horse carriage: history, romance, slow
+Car: roads, everyday, family
+Electric scooter: city, quick, trendy
+Skateboard: tricks, teenagers, balance
+Camper van: holidays, road trip, freedom
+Private jet: luxury, sky, rich
+Night bus: night, city, tired
+#gadgets
+Smartphone: everyday, pocket, screen
+Headphones: music, ears, travel
+Laptop: work, screen, school
+Camera: photos, travel, memories
+Smartwatch: wrist, health, notifications
+Drone: sky, photos, flying
+Game console: gaming, couch, screen
+Power bank: travel, battery, pocket
+Microwave: kitchen, quick, food
+Vacuum cleaner: cleaning, noise, home
+TV remote: couch, lost, buttons
+Hairdryer: bathroom, noise, mornings
+Calculator: school, numbers, buttons
+Flashlight: dark, night, emergency
+Speaker: music, party, noise
+Tablet: screen, kids, couch
+Alarm clock: mornings, noise, sleep
+Toaster: kitchen, breakfast, quick
+Smart speaker: voice, music, home
+E-reader: books, travel, quiet
+VR headset: gaming, weird, screen
+GoPro: adventure, photos, sport
+Webcam: video calls, work, screen
+Mouse: computer, desk, click
+Router: internet, home, blinking lights
+USB stick: computer, files, small
+Hard drive: computer, files, backup
+Monitor: computer, desk, screen
+Projector: movies, dark, wall
+Smart TV: couch, movies, screen
+Earbuds: music, ears, pocket
+Fitness tracker: wrist, health, sport
+Electric toothbrush: bathroom, mornings, buzzing
+Electric razor: bathroom, mornings, buzzing
+Hair straightener: bathroom, beauty, hot
+Phone charger: battery, cables, everyday
+Selfie stick: photos, tourists, travel
+Tripod: photos, video, stand
+Walkie-talkie: talking, kids, outdoors
+Robot vacuum: cleaning, home, lazy
+Fan: summer, wind, home
+Air conditioner: summer, cold, home
+Electric kettle: kitchen, tea, quick
+Coffee machine: kitchen, mornings, coffee
+Instant camera: photos, retro, memories
+Metal detector: beach, treasure, beeping
+Binoculars: far away, nature, birds
+Doorbell camera: home, video, security
+GPS: road trip, directions, car
+Smart lock: home, security, phone
+Game controller: gaming, buttons, couch
+Gaming chair: gaming, desk, comfy
+Microphone: voice, music, streaming
+Phone case: protection, colors, everyday
+Ring light: photos, streaming, beauty
+LED lights: colors, room, night
+Gaming PC: gaming, desk, lights
+#movies
+Titanic: love, ocean, tragedy
+Avatar: nature, aliens, blue
+Inception: dreams, mind-bending, action
+Jaws: ocean, fear, summer
+Frozen: winter, sisters, singing
+Shrek: friendship, funny, swamp
+The Lion King: family, animals, Africa
+Finding Nemo: ocean, family, animals
+Harry Potter: magic, school, friendship
+Star Wars: space, family, battles
+The Matrix: mind-bending, action, computers
+Gladiator: history, revenge, battles
+Joker: crime, sad, villains
+Batman: heroes, night, crime
+Spider-Man: heroes, school, responsibility
+Iron Man: heroes, tech, rich
+Avengers: heroes, team, battles
+Jurassic Park: danger, science, island
+Back to the Future: time, friendship, cars
+Forrest Gump: life story, running, sad
+Home Alone: Christmas, kids, funny
+The Godfather: crime, family, classic
+Pulp Fiction: crime, classic, talking
+Interstellar: space, time, family
+Up: adventure, old age, sad
+Coco: family, music, colorful
+Moana: ocean, adventure, singing
+Cars: speed, friendship, colorful
+Minions: funny, yellow, villains
+Rocky: sport, underdog, training
+Terminator: future, robots, action
+Alien: space, fear, monsters
+Ghostbusters: funny, ghosts, team
+Mission Impossible: action, spies, stunts
+James Bond: spies, action, classic
+Pirates of the Caribbean: ocean, adventure, funny
+The Hunger Games: survival, future, competition
+Twilight: love, vampires, teenagers
+Mean Girls: school, teenagers, funny
+Grease: school, singing, classic
+Mamma Mia: singing, summer, island
+Madagascar: animals, funny, adventure
+Kung Fu Panda: animals, training, funny
+Ice Age: animals, winter, friendship
+Aladdin: magic, love, adventure
+Beauty and the Beast: love, magic, classic
+Cinderella: love, magic, classic
+Barbie: pink, funny, dolls
+Fast and Furious: cars, family, action
+Toy Story: toys, friendship, kids
+Despicable Me: villains, yellow, family
+Deadpool: heroes, funny, violent
+Inside Out: feelings, kids, colorful
+#music
+Rock: guitars, loud, bands
+Pop: radio, catchy, dancing
+Jazz: calm, old, instruments
+Hip hop: rhymes, street, beats
+Techno: club, beats, night
+Opera: classic, voice, fancy
+Reggae: chill, sun, islands
+Country: America, guitars, cowboys
+Metal: loud, guitars, angry
+Classical: calm, instruments, old
+Folk: tradition, village, instruments
+Disco: dancing, retro, lights
+Punk: loud, rebels, angry
+Chalga: party, Balkans, dancing
+Concert: crowds, stage, tickets
+Festival: summer, crowds, camping
+Playlist: phone, mood, songs
+Vinyl: retro, collecting, round
+Radio: car, everyday, voice
+Lyrics: words, singing, memory
+Chorus: catchy, singing, repeat
+Melody: catchy, notes, memory
+Rhythm: beats, dancing, feeling
+Bass: beats, loud, club
+Remix: club, beats, new
+Duet: singing, two people, stage
+Choir: singing, church, team
+DJ set: club, night, beats
+Autotune: voice, studio, robots
+Album: songs, collection, artists
+Single: songs, radio, new
+Backstage: secrets, artists, stage
+Microphone: voice, stage, singing
+Lullaby: kids, calm, night
+Anthem: sport, pride, singing
+Ballad: love, sad, slow
+Rap battle: rhymes, competition, insults
+Boy band: teenagers, dancing, fans
+Open mic: stage, nervous, bar
+Music video: screen, dancing, artists
+Karaoke: singing, friends, embarrassing
+Concert ticket: crowds, money, waiting
+Rapper: rhymes, street, fame
+Pop star: fame, fans, stage
+Trap: beats, street, bass
+#video-games
+Minecraft: creativity, freedom, patience
+Fortnite: battles, teenagers, dancing
+Tetris: puzzle, classic, speed
+Pac-Man: retro, classic, arcade
+Mario: retro, Nintendo, jumping
+Zelda: adventure, Nintendo, puzzle
+Pokemon: collecting, Nintendo, kids
+GTA: crime, cars, freedom
+FIFA: football, competition, couch
+Call of Duty: shooting, war, online
+League of Legends: online, team, rage
+Roblox: kids, creativity, online
+Among Us: friends, lies, space
+Fall Guys: funny, colorful, chaos
+Overwatch: heroes, team, shooting
+Counter-Strike: shooting, team, online
+Valorant: shooting, team, online
+Rocket League: cars, football, competition
+The Sims: life, creativity, home
+Skyrim: adventure, dragons, freedom
+Elden Ring: hard, adventure, dark
+Red Dead Redemption: cowboys, freedom, story
+God of War: battles, story, family
+Sonic: speed, retro, classic
+Donkey Kong: retro, arcade, jumping
+Street Fighter: fighting, arcade, classic
+Mortal Kombat: fighting, violent, classic
+Animal Crossing: calm, cute, island
+Stardew Valley: calm, farm, cute
+Terraria: digging, adventure, creativity
+Candy Crush: phone, puzzle, colorful
+Angry Birds: phone, funny, classic
+Subway Surfers: phone, running, kids
+Clash of Clans: phone, strategy, battles
+Temple Run: phone, running, adventure
+Doom: shooting, retro, monsters
+Cyberpunk: future, city, story
+Assassin's Creed: history, stealth, adventure
+Resident Evil: fear, monsters, survival
+Super Smash Bros: fighting, Nintendo, friends
+Mario Kart: racing, Nintendo, friends
+Genshin Impact: anime, adventure, phone
+Brawl Stars: phone, team, battles
+Clash Royale: phone, strategy, cards
+Geometry Dash: rage, music, hard

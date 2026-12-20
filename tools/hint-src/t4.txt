@@ -1,0 +1,496 @@
+#hobbies
+Painting: art, colors, calm
+Drawing: art, paper, calm
+Photography: art, memories, travel
+Knitting: grandma, calm, crafts
+Sewing: crafts, clothes, patience
+Gardening: outdoors, plants, calm
+Cooking: food, kitchen, creativity
+Baking: food, kitchen, sweet
+Reading: books, calm, quiet
+Writing: creativity, quiet, words
+Journaling: secrets, words, calm
+Gaming: screens, friends, competition
+Chess: brain, competition, calm
+Puzzles: brain, patience, calm
+Fishing: outdoors, patience, water
+Hiking: outdoors, mountains, sport
+Camping: outdoors, nature, friends
+Cycling: outdoors, sport, speed
+Running: sport, outdoors, health
+Yoga: calm, health, mornings
+Meditation: calm, mind, quiet
+Dancing: music, sport, party
+Singing: music, voice, shower
+Guitar playing: music, campfire, practice
+Pottery: art, crafts, patience
+Origami: paper, crafts, patience
+Collecting: patience, treasure, shelves
+Stargazing: night, calm, sky
+Skateboarding: tricks, outdoors, teenagers
+Climbing: sport, strength, fear
+Podcasting: talking, internet, microphone
+Vlogging: internet, camera, fame
+Blogging: internet, words, creativity
+Coding: computers, brain, creativity
+Archery: sport, focus, outdoors
+Magic tricks: secrets, practice, party
+Thrifting: shopping, treasure, cheap
+Gym: sport, strength, health
+Shopping: money, weekend, fashion
+Making TikToks: internet, phone, fame
+Lego: building, creativity, kids
+Watching anime: screens, Japan, binge
+Skiing: winter, mountains, sport
+#holidays
+Christmas: winter, family, gifts
+New Year: midnight, party, fireworks
+Easter: spring, family, eggs
+Halloween: costumes, scary, kids
+Thanksgiving: America, family, food
+Valentine's Day: love, couples, gifts
+Mother's Day: family, flowers, gifts
+Father's Day: family, gifts, America
+Eid: religion, family, food
+Ramadan: religion, food, night
+Carnival: costumes, parades, music
+Independence Day: national, fireworks, history
+St. Patrick's Day: green, parades, drinks
+Day of the Dead: Mexico, colorful, family
+Oktoberfest: drinks, Germany, autumn
+May Day: spring, work, day off
+Baba Marta: spring, Balkans, tradition
+Liberation Day: national, history, Balkans
+Name day: Balkans, guests, tradition
+Black Friday: shopping, cheap, crowds
+April Fools: jokes, spring, funny
+Pride: parades, colorful, love
+Lunar New Year: Asia, fireworks, red
+Epiphany: winter, religion, water
+Women's Day: spring, flowers, gifts
+Children's Day: kids, summer, gifts
+Spring break: spring, students, party
+Christmas Eve: winter, family, dinner
+Easter Monday: spring, day off, family
+Birthday: cake, gifts, party
+Summer holidays: summer, freedom, sea
+Winter break: winter, school, freedom
+Last bell: school, emotional, summer
+Student Day: students, party, December
+St. George's Day: spring, lamb, Balkans
+St. Nicholas Day: winter, fish, Balkans
+Christmas tree: winter, lights, decoration
+Easter eggs: spring, colors, tradition
+New Year's countdown: midnight, crowds, fireworks
+Weekend: freedom, sleep, day off
+#sea-life
+Whale: huge, deep sea, singing
+Dolphin: smart, friendly, jumping
+Shark: dangerous, teeth, fear
+Octopus: smart, weird, arms
+Squid: weird, ink, deep sea
+Jellyfish: sting, beach, weird
+Starfish: beach, shapes, rocks
+Seahorse: small, cute, weird
+Crab: beach, claws, sideways
+Lobster: claws, restaurant, red
+Shrimp: small, restaurant, pink
+Clownfish: colorful, small, coral
+Sea turtle: old, slow, beach
+Manta ray: flat, huge, gliding
+Stingray: flat, dangerous, sand
+Eel: long, slippery, weird
+Swordfish: fast, pointy, deep sea
+Tuna: food, cans, fast
+Salmon: food, pink, rivers
+Cod: food, cold sea, fish and chips
+Pufferfish: weird, dangerous, cute
+Seal: cute, cold sea, rocks
+Sea lion: cute, loud, rocks
+Orca: dangerous, black and white, smart
+Narwhal: cold sea, weird, unicorn
+Coral: colorful, reef, rocks
+Sea urchin: spiky, rocks, ouch
+Oyster: restaurant, shells, luxury
+Clam: shells, sand, beach
+Mussel: shells, restaurant, rocks
+Piranha: teeth, rivers, dangerous
+Hermit crab: shells, small, beach
+Sea otter: cute, floating, cold sea
+Mackerel: food, grill, Balkans
+Sea snake: dangerous, long, warm sea
+Blue whale: huge, deep sea, calm
+Great white: dangerous, teeth, movies
+Goldfish: pets, small, bowl
+Sprat: food, small, Balkans
+Sea bass: food, restaurant, grill
+#birds
+Eagle: sky, strong, symbol
+Owl: night, wise, forest
+Parrot: colorful, talking, pets
+Penguin: cold, waddle, cute
+Flamingo: pink, legs, lakes
+Peacock: colorful, proud, feathers
+Swan: lakes, elegant, white
+Duck: lakes, bread, funny
+Goose: farm, loud, angry
+Chicken: farm, eggs, food
+Rooster: farm, mornings, loud
+Turkey: farm, food, holidays
+Pigeon: city, everywhere, grey
+Sparrow: city, small, everywhere
+Crow: black, clever, spooky
+Raven: black, spooky, clever
+Seagull: beach, loud, thief
+Hummingbird: tiny, fast, flowers
+Toucan: colorful, jungle, beak
+Woodpecker: forest, noise, trees
+Ostrich: big, fast, desert
+Kiwi: small, far away, night
+Falcon: fast, sky, hunter
+Hawk: sky, hunter, sharp eyes
+Vulture: desert, spooky, waiting
+Stork: spring, babies, village
+Heron: lakes, legs, patient
+Pelican: beach, big beak, fish
+Cuckoo: forest, clocks, spring
+Robin: small, garden, red
+Canary: yellow, singing, pets
+Nightingale: singing, night, poems
+Swallow: spring, fast, sky
+Magpie: thief, shiny, black and white
+Cockatoo: pets, loud, feathers
+Budgie: pets, small, colorful
+Finch: small, singing, garden
+Pheasant: forest, colorful, hunting
+Dove: peace, white, weddings
+Crane: elegant, legs, lakes
+Duckling: cute, small, lakes
+Chick: cute, small, yellow
+#board-games
+Chess: strategy, brain, classic
+Checkers: classic, simple, grandpa
+Monopoly: money, long, arguments
+Scrabble: words, brain, letters
+Risk: strategy, long, arguments
+Clue: mystery, detective, guessing
+Catan: strategy, trading, friends
+Uno: cards, colorful, arguments
+Poker: cards, money, bluffing
+Backgammon: Balkans, dice, cafe
+Ludo: dice, kids, classic
+Dominoes: simple, grandpa, tiles
+Jenga: tower, nervous, wood
+Twister: funny, bodies, colors
+Trivial Pursuit: questions, brain, team
+Pictionary: drawing, team, guessing
+Taboo: words, team, guessing
+Charades: acting, team, guessing
+Battleship: guessing, two players, classic
+Connect Four: simple, two players, kids
+Mastermind: guessing, colors, logic
+Operation: funny, kids, nervous
+Snakes and Ladders: dice, kids, luck
+Dixit: drawings, guessing, creativity
+Codenames: words, team, guessing
+Ticket to Ride: trains, strategy, maps
+Go: strategy, Asia, classic
+Bingo: numbers, luck, grandma
+Tic-tac-toe: simple, paper, kids
+Hangman: words, paper, guessing
+Rummikub: tiles, numbers, family
+Guess Who: guessing, faces, kids
+Belote: cards, Balkans, team
+Santase: cards, Balkans, two players
+Tavla: dice, Balkans, cafe
+Exploding Kittens: cards, funny, cats
+Never Have I Ever: secrets, party, funny
+Mafia: lying, roles, party
+Who am I: guessing, party, funny
+Rock paper scissors: hands, simple, luck
+Truth or dare: secrets, party, embarrassing
+#car-brands
+Ferrari: fast, luxury, Italy
+Lamborghini: fast, luxury, Italy
+Porsche: fast, luxury, Germany
+BMW: Germany, luxury, everyday
+Mercedes: Germany, luxury, taxis
+Audi: Germany, everyday, luxury
+Volkswagen: Germany, everyday, family
+Ford: America, everyday, classic
+Chevrolet: America, classic, big
+Tesla: electric, tech, America
+Toyota: Japan, reliable, everyday
+Honda: Japan, reliable, everyday
+Nissan: Japan, everyday, family
+Mazda: Japan, sporty, everyday
+Subaru: Japan, rally, outdoors
+Mitsubishi: Japan, rally, jeeps
+Hyundai: Korea, everyday, cheap
+Kia: Korea, everyday, cheap
+Volvo: safe, family, Sweden
+Jaguar: luxury, Britain, classic
+Land Rover: Britain, outdoors, big
+Mini: small, Britain, cute
+Rolls-Royce: luxury, Britain, expensive
+Bentley: luxury, Britain, expensive
+Aston Martin: luxury, Britain, spies
+McLaren: fast, Britain, racing
+Bugatti: fast, expensive, rare
+Maserati: luxury, Italy, fast
+Alfa Romeo: Italy, sporty, classic
+Fiat: Italy, small, cheap
+Peugeot: France, everyday, family
+Renault: France, everyday, cheap
+Citroen: France, comfy, weird
+Skoda: everyday, family, cheap
+Dacia: cheap, everyday, Balkans
+Opel: Germany, everyday, cheap
+Seat: Spain, everyday, sporty
+Cupra: Spain, sporty, new
+Jeep: outdoors, America, big
+Dodge: America, muscle, loud
+Cadillac: America, luxury, big
+Lexus: Japan, luxury, comfy
+Suzuki: Japan, small, cheap
+Lada: retro, cheap, Russia
+#fantasy
+Dragon: fire, flying, danger
+Wizard: magic, old, beard
+Elf: forest, ears, magic
+Dwarf: mountains, short, mining
+Orc: ugly, battles, villains
+Goblin: small, sneaky, villains
+Troll: ugly, bridges, big
+Unicorn: magic, cute, rainbow
+Mermaid: sea, beautiful, magic
+Fairy: tiny, magic, wings
+Witch: magic, potions, spooky
+Vampire: night, spooky, blood
+Werewolf: night, full moon, spooky
+Zombie: spooky, slow, hungry
+Ghost: spooky, invisible, night
+Giant: huge, strong, clumsy
+Phoenix: fire, wings, rebirth
+Griffin: wings, beasts, legends
+Centaur: beasts, legends, forest
+Minotaur: beasts, maze, legends
+Pegasus: wings, flying, legends
+Sorcerer: magic, villains, power
+Knight: heroes, battles, armor
+Castle: royalty, towers, stone
+Dungeon: dark, prison, stone
+Treasure chest: gold, secrets, pirates
+Sword: battles, sharp, heroes
+Shield: battles, protection, heroes
+Crown: royalty, gold, power
+Potion: magic, bottles, witches
+Spellbook: magic, secrets, old
+Magic wand: magic, tricks, wizards
+Crystal ball: magic, future, witches
+Cauldron: witches, potions, spooky
+Portal: travel, magic, mystery
+Quest: adventure, heroes, journey
+Ring: magic, power, secrets
+Kraken: sea, huge, beasts
+Hydra: beasts, heads, legends
+Cyclops: beasts, giant, legends
+Medusa: beasts, snakes, stone
+Genie: magic, wishes, bottles
+Leprechaun: gold, luck, tiny
+Gnome: garden, tiny, beard
+Siren: sea, singing, danger
+Fairy tale: kids, magic, bedtime
+Superpower: heroes, power, special
+Magic carpet: flying, magic, travel
+#football
+Cristiano Ronaldo: stars, goals, celebrations
+Messi: stars, goals, legends
+Neymar: stars, tricks, drama
+Mbappe: stars, speed, young
+Haaland: stars, goals, strong
+Real Madrid: clubs, Spain, trophies
+FC Barcelona: clubs, Spain, trophies
+Manchester United: clubs, England, history
+Liverpool: clubs, England, fans
+Chelsea: clubs, England, London
+Arsenal: clubs, England, London
+Bayern Munich: clubs, Germany, trophies
+Juventus: clubs, Italy, stripes
+AC Milan: clubs, Italy, history
+Levski Sofia: clubs, Balkans, blue
+CSKA Sofia: clubs, Balkans, red
+Ludogorets: clubs, Balkans, champions
+Penalty: drama, goals, nervous
+Offside: rules, arguments, referee
+Goalkeeper: gloves, saves, positions
+Corner kick: set pieces, goals, headers
+Free kick: set pieces, goals, wall
+Hat-trick: goals, stars, rare
+Red card: rules, drama, referee
+Yellow card: rules, warning, referee
+VAR: rules, arguments, screens
+World Cup: trophies, countries, every four years
+Champions League: trophies, clubs, anthem
+Derby: rivals, fans, drama
+Dribble: skills, tricks, feet
+Header: skills, goals, set pieces
+Slide tackle: rough, skills, grass
+Throw-in: rules, hands, sidelines
+Ballon d'Or: trophies, stars, awards
+Bicycle kick: skills, goals, rare
+Wembley: stadiums, England, history
+Fan chants: fans, singing, loud
+Own goal: drama, mistakes, funny
+Extra time: drama, nervous, tired
+Penalty shootout: drama, nervous, goals
+Substitute: bench, rules, positions
+Goal: celebrations, nets, scores
+Football boots: gear, feet, grass
+Referee: rules, whistle, arguments
+Goal celebration: celebrations, fans, dancing
+#tv-shows
+Friends: comedy, friendship, coffee
+The Office: comedy, work, awkward
+Breaking Bad: crime, drama, family
+Game of Thrones: fantasy, war, royalty
+Stranger Things: sci-fi, eighties, kids
+Money Heist: crime, Spain, masks
+Squid Game: survival, games, money
+The Simpsons: cartoons, family, comedy
+Family Guy: cartoons, family, adult humor
+South Park: cartoons, kids, adult humor
+SpongeBob: cartoons, ocean, kids
+Peppa Pig: cartoons, kids, family
+Paw Patrol: cartoons, kids, dogs
+Bluey: cartoons, kids, dogs
+Rick and Morty: cartoons, sci-fi, adult humor
+The Mandalorian: sci-fi, space, westerns
+The Witcher: fantasy, monsters, magic
+Wednesday: school, spooky, teenagers
+Peaky Blinders: crime, history, family
+Sherlock: detectives, Britain, mystery
+The Crown: royalty, history, Britain
+Black Mirror: sci-fi, tech, dark
+Dexter: crime, dark, secrets
+House: hospital, drama, sarcasm
+Grey's Anatomy: hospital, drama, love
+Big Brother: reality, house, drama
+MasterChef: reality, cooking, competition
+The Voice: reality, singing, competition
+Survivor: reality, island, competition
+Love Island: reality, love, drama
+Mr. Bean: comedy, Britain, classic
+Tom and Jerry: cartoons, classic, chase
+Looney Tunes: cartoons, classic, chase
+The Walking Dead: survival, zombies, drama
+Vikings: history, war, drama
+Prison Break: crime, escape, brothers
+Narcos: crime, drugs, history
+Bridgerton: romance, history, royalty
+Euphoria: teenagers, drama, dark
+The Last of Us: survival, zombies, games
+House of the Dragon: fantasy, war, royalty
+Loki: heroes, magic, time
+Suits: work, law, drama
+The Boys: heroes, dark, violent
+Arcane: games, sisters, animated
+Brooklyn Nine-Nine: comedy, police, friendship
+How I Met Your Mother: comedy, friendship, love
+The Big Bang Theory: comedy, science, friendship
+#anime
+Naruto: ninjas, friendship, growth
+One Piece: pirates, adventure, friendship
+Dragon Ball: fighting, power, classic
+Attack on Titan: dark, war, giants
+Death Note: dark, mind games, crime
+My Hero Academia: heroes, school, power
+Demon Slayer: demons, swords, family
+Jujutsu Kaisen: demons, school, fighting
+Bleach: swords, spirits, fighting
+Fullmetal Alchemist: magic, brothers, war
+Sailor Moon: magical girls, classic, friendship
+Studio Ghibli: calm, magic, nature
+Spirited Away: magic, ghosts, growth
+My Neighbor Totoro: calm, nature, kids
+Your Name: romance, time, sad
+Hunter x Hunter: adventure, friendship, power
+Tokyo Ghoul: dark, monsters, city
+One Punch Man: comedy, heroes, power
+Evangelion: robots, dark, classic
+Sword Art Online: games, romance, adventure
+Fairy Tail: magic, friendship, guilds
+Black Clover: magic, rivals, growth
+Haikyuu: sport, team, school
+Slam Dunk: sport, classic, school
+Doraemon: kids, gadgets, classic
+Detective Conan: mystery, kids, classic
+Chainsaw Man: dark, demons, violent
+Spy x Family: family, comedy, secrets
+Berserk: dark, swords, violent
+Akira: classic, city, motorbikes
+Yu-Gi-Oh: cards, games, classic
+Digimon: monsters, kids, classic
+Blue Lock: sport, rivals, competition
+Frieren: magic, adventure, time
+Solo Leveling: power, growth, monsters
+Dandadan: comedy, ghosts, aliens
+Pokemon: monsters, kids, adventure
+Goku: fighting, power, heroes
+Luffy: pirates, heroes, friendship
+Sasuke: ninjas, rivals, revenge
+#celebrities
+Taylor Swift: music, fans, America
+Beyonce: music, queen, America
+Elon Musk: rich, tech, controversy
+Leonardo DiCaprio: actors, Hollywood, awards
+Brad Pitt: actors, Hollywood, handsome
+Tom Cruise: actors, stunts, Hollywood
+Dwayne Johnson: actors, strong, wrestling
+Will Smith: actors, music, controversy
+Kim Kardashian: reality TV, fashion, fame
+Justin Bieber: music, fans, Canada
+Rihanna: music, fashion, beauty
+Ed Sheeran: music, guitar, Britain
+Adele: music, voice, Britain
+Billie Eilish: music, young, whisper
+Drake: music, rap, Canada
+Eminem: music, rap, classic
+Michael Jackson: music, dancing, legends
+Madonna: music, legends, eighties
+Lady Gaga: music, fashion, weird
+Shakira: music, dancing, football
+Johnny Depp: actors, pirates, controversy
+Keanu Reeves: actors, action, nice
+Margot Robbie: actors, Hollywood, pink
+Ryan Reynolds: actors, funny, Canada
+Zendaya: actors, young, fashion
+Tom Holland: actors, young, Britain
+Robert Downey Jr.: actors, heroes, Hollywood
+Scarlett Johansson: actors, heroes, Hollywood
+Emma Watson: actors, Britain, magic
+Daniel Radcliffe: actors, Britain, magic
+Arnold Schwarzenegger: actors, strong, politics
+Jackie Chan: actors, stunts, funny
+Bruce Lee: actors, fighting, legends
+Charlie Chaplin: actors, silent, classic
+Albert Einstein: science, genius, history
+Stephen Hawking: science, genius, space
+Steve Jobs: tech, genius, rich
+Bill Gates: tech, rich, computers
+Mark Zuckerberg: tech, rich, social media
+Jeff Bezos: tech, rich, shopping
+MrBeast: YouTube, money, challenges
+PewDiePie: YouTube, gaming, classic
+Kylie Jenner: reality TV, beauty, rich
+Gordon Ramsay: cooking, shouting, Britain
+Oprah Winfrey: TV, rich, interviews
+Mozart: music, genius, history
+Picasso: art, genius, history
+Leonardo da Vinci: art, genius, history
+Walt Disney: cartoons, history, kids
+Elvis Presley: music, legends, dancing
+The Beatles: music, legends, Britain
+Freddie Mercury: music, legends, voice
+Bob Marley: music, legends, chill
+IShowSpeed: YouTube, loud, football

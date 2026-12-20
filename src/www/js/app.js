@@ -323,7 +323,7 @@
     return '<div class="scr">' + top(t('settings'), 'back') + '<div class="scroll">' +
       sec('secGame') +
       '<div class="set"><h4>' + t('sMode') + '</h4>' + segs('mode', ['classic', 'undercover'], function (v) { return t(v === 'classic' ? 'mClassic' : 'mUnder'); }) + '<div class="sub">' + t(P.mode === 'undercover' ? 'mUnderSub' : 'mClassicSub') + '</div></div>' +
-      '<div class="set"><h4>' + t('sHint') + '</h4>' + segs('hint', ['easy', 'normal', 'hard'], function (v) { return t(v); }) + '<div class="sub">' + (P.mode === 'undercover' ? t('hintUnder') : t({ easy: 'hEasySub', normal: 'hNormalSub', hard: 'hHardSub' }[P.hint] || 'hNormalSub')) + '</div></div>' +
+      '<div class="set"><h4>' + t('sHint') + '</h4>' + segs('hint', E.HINT_LEVELS, function (v) { return t(v); }) + '<div class="sub">' + (P.mode === 'undercover' ? t('hintUnder') : t({ easy: 'hEasySub', normal: 'hNormalSub', hard: 'hHardSub', expert: 'hExpertSub' }[P.hint] || 'hNormalSub')) + '</div></div>' +
       '<div class="set"><h4>' + t('sImp') + '</h4>' + segs('imp', imps, String) + '<div class="sub">' + t('playersN', { n: P.names.length }) + '</div></div>' +
       tog('fair', t('sFair'), t('sFairSub')) + tog('final', t('sFinal')) + tog('starter', t('sStarter')) +
       sec('secTime') +
@@ -390,8 +390,9 @@
   /* ---------- starting a round ---------- */
   function newRound(prev) {
     var players = P.names.map(function (s) { return s.trim().replace(/\s+/g, ' '); });
-    var wl = wordLang(), r = E.createRound({ players: players, categories: allCats(wl), selected: P.selected, used: P.used, impostorCount: P.imp, hintLevel: P.hint, randomStarter: P.starter, mode: P.mode, avoid: P.fair && prev ? prev.impostors : null });
+    var wl = wordLang(), r = E.createRound({ players: players, categories: allCats(wl), selected: P.selected, used: P.used, impostorCount: P.imp, hintLevel: P.hint, hints: HN, recentHints: P.recentHints || {}, randomStarter: P.starter, mode: P.mode, avoid: P.fair && prev ? prev.impostors : null });
     r.round.wl = wl;
+    if (r.round.hint.tags && r.round.hint.tags.length) { P.recentHints = P.recentHints || {}; P.recentHints[r.round.wordId] = r.round.hint.tags[0]; var rk = Object.keys(P.recentHints); if (rk.length > 400) rk.slice(0, rk.length - 400).forEach(function (k) { delete P.recentHints[k]; }); }
     G = { players: players, round: r.round, ri: 0, ballots: players.map(function () { return null; }), vi: 0, clock: null, vclock: null, guess: null, statsApplied: false, tally: null, outcome: null, boardApplied: false, roundPts: null, roundNo: prev ? (prev.roundNo || 1) + 1 : 1 };
     savePrefs(); return true;
   }
@@ -410,9 +411,22 @@
     var txt = esc(b[0]) + (wl === 'bg' && ENW[id] ? '<br><small>' + t('inEnglish') + ': ' + esc(ENW[id]) + '</small>' : '');
     return '<button class="xbtn" data-a="explain" aria-expanded="false">' + t(wl === 'bg' ? 'explainW' : 'explain') + '</button><div class="xbox" hidden>' + txt + '</div>';
   }
-  function explainHint(id, wl) { // impostor only ever gets the hint translated, never the word
-    var b = bgInfo(id); if (!b || wl === 'bg') return '';
-    return '<button class="xbtn" data-a="explain" aria-expanded="false">' + t('explain') + '</button><div class="xbox" hidden>' + t('hintBg') + ': ' + esc(b[1]) + '</div>';
+  var HN = window.FAKEIT_HINTS || { vocab: {}, words: {}, alias: {} };
+  function tagLabel(k, lang) { var v = HN.vocab[k]; if (!v) return k; var s = v[(lang || P.lang) === 'bg' ? 1 : 0]; return s.charAt(0).toUpperCase() + s.slice(1); }
+  function hintHTML(h, cat) { // what the impostor sees (same text later in the results)
+    if (h.tags && h.tags.length) return h.tags.map(function (k) { return esc(tagLabel(k)); }).join(' <span class="hplus">+</span> ');
+    if (h.text) return esc(h.text);
+    return h.showCat ? t('impHard', { c: esc(catName(cat)) }) : t('impBlind');
+  }
+  function explainHint(h) { // the impostor only ever gets the hint itself, in the other language
+    if (!h.tags || !h.tags.length) return '';
+    var other = P.lang === 'bg' ? 'en' : 'bg';
+    return '<button class="xbtn" data-a="explain" aria-expanded="false">' + t('explain') + '</button><div class="xbox" hidden>' + (other === 'bg' ? t('hintBg') : 'English') + ': ' + h.tags.map(function (k) { return esc(tagLabel(k, other)); }).join(' + ') + '</div>';
+  }
+  function normHint(h) { // sessions saved by 3.x stored {level, text}
+    if (!h) return { level: 'normal', tags: [], text: null, showCat: true };
+    if (h.tags) return h;
+    return { level: h.level, tags: [], text: h.text || null, showCat: h.level !== 'hard' };
   }
   function faceHtml() {
     var r = G.round, isImp = r.impostors.indexOf(G.ri) >= 0, cat = catOf(r.catId, r.wl), under = r.mode === 'undercover';
@@ -420,8 +434,8 @@
       var word = isImp ? r.decoy : r.word, wid = isImp ? r.decoyId : r.wordId, L = word.length, sz = L > 14 ? 'xs' : L > 9 ? 'sm' : '';
       return '<div class="face crew">' + mascot('#fff', 'happy') + '<div class="lbl">' + t('youCrew') + '</div><div class="big ' + sz + '">' + esc(word) + '</div><div class="cat">' + t('category') + ': ' + esc(catName(cat)) + '</div><div class="obj">' + t(under ? 'objUnder' : 'objCrew') + '</div>' + explainWord(wid, r.wl) + '</div>';
     }
-    var h = r.hint, ht = h.level === 'hard' ? t('impHard', { c: esc(catName(cat)) }) : esc(h.text) + (h.level === 'easy' ? '<br><small style="font-size:.5em;opacity:.85">' + t('startsWith', { l: esc(h.first), n: h.letters }) + '</small>' : '');
-    return '<div class="face imp">' + mascot('#fff', 'sneak') + '<div class="lbl k">' + t('youImp') + '</div><div class="lbl" style="opacity:.8;margin-top:2px">' + t('hintLbl') + '</div><div class="big xs">' + ht + '</div>' + (h.level === 'hard' ? '' : '<div class="cat">' + t('category') + ': ' + esc(catName(cat)) + '</div>') + '<div class="obj">' + t('objImp') + '</div>' + (h.level === 'hard' ? '' : explainHint(r.wordId, r.wl)) + '</div>';
+    var h = normHint(r.hint), ht = hintHTML(h, cat);
+    return '<div class="face imp">' + mascot('#fff', 'sneak') + '<div class="lbl k">' + t('youImp') + '</div><div class="lbl" style="opacity:.8;margin-top:2px">' + t('hintLbl') + '</div><div class="big xs">' + ht + '</div>' + (h.showCat ? '<div class="cat">' + t('category') + ': ' + esc(catName(cat)) + '</div>' : '') + '<div class="obj">' + t('objImp') + '</div>' + explainHint(h) + '</div>';
   }
   VIEW.reveal = function () {
     rev = { shown: false, drag: null };
@@ -587,7 +601,7 @@
     var r = G.round, o = G.outcome, cat = catOf(r.catId, r.wl), civ = o.winner === 'civilians';
     var why = { caught: 'rCaught', 'caught-wrong-guess': 'rCaughtWrong', 'final-guess': 'rFinal', 'wrong-accusation': 'rWrong', tie: 'rTie', 'no-votes': 'rNone' }[o.reason];
     var imps = r.impostors.map(function (i) { return esc(G.players[i]); }).join(', ');
-    var hintTxt = r.hint.level === 'hard' ? t('impHard', { c: esc(catName(cat)) }) : esc(r.hint.text);
+    var hintTxt = hintHTML(normHint(r.hint), cat);
     var max = Math.max(1, Math.max.apply(null, G.tally.counts));
     var bars = G.players.map(function (p, i) { return { p: p, i: i, c: G.tally.counts[i] }; }).sort(function (a, b) { return b.c - a.c; }).map(function (x) { return '<div class="vb' + (r.impostors.indexOf(x.i) >= 0 ? ' imp' : '') + '"><span class="nm">' + esc(x.p) + '</span><span class="tr"><i style="width:' + (x.c / max * 100) + '%"></i></span><span class="c">' + x.c + '</span></div>'; }).join('');
     return '<div class="scr" id="res"><div class="scroll" style="padding-bottom:8px"><div class="stg reshead" data-s="0"><div class="avs">' + r.impostors.map(function (i) { return avatar(i, G.players[i]); }).join('') + '</div><small>' + (G.roundNo > 1 ? '<span class="rn">' + t('roundN', { n: G.roundNo }) + '</span> ' : '') + (r.impostors.length > 1 ? t('impWere') : t('impWas')) + '</small><div class="big2">' + imps + '</div></div>' +

@@ -1,0 +1,579 @@
+#music-artists
+Michael Jackson: legends, dancing, pop
+Elvis Presley: legends, retro, America
+The Beatles: legends, bands, Britain
+Queen: legends, bands, stadiums
+AC/DC: rock, bands, loud
+Nirvana: rock, bands, nineties
+Metallica: rock, bands, loud
+Rolling Stones: legends, bands, rock
+ABBA: retro, bands, dancing
+Madonna: legends, pop, eighties
+David Bowie: legends, weird, rock
+Eminem: rap, America, fast
+Jay-Z: rap, America, rich
+Kanye West: rap, controversy, fashion
+Beyonce: pop, queen, America
+Rihanna: pop, fashion, islands
+Shakira: pop, dancing, Latin
+Britney Spears: pop, nineties, drama
+Lady Gaga: pop, weird, fashion
+Adele: ballads, voice, Britain
+Coldplay: bands, stadiums, Britain
+Imagine Dragons: bands, rock, stadiums
+Linkin Park: rock, bands, angry
+Bruno Mars: pop, dancing, retro
+The Weeknd: pop, night, retro
+Ariana Grande: pop, voice, young
+Dua Lipa: pop, dancing, Britain
+Harry Styles: pop, fashion, Britain
+Billie Eilish: pop, young, dark
+Post Malone: rap, tattoos, chill
+Sia: pop, voice, wigs
+Maroon 5: bands, pop, radio
+Daft Punk: electronic, masks, dancing
+Avicii: electronic, festivals, Sweden
+David Guetta: electronic, festivals, France
+Calvin Harris: electronic, festivals, Britain
+Lana Del Rey: ballads, sad, retro
+Mozart: classical, genius, history
+Beethoven: classical, genius, history
+Chopin: classical, piano, history
+Whitney Houston: ballads, voice, legends
+Celine Dion: ballads, voice, movies
+Travis Scott: rap, America, festivals
+Bad Bunny: Latin, rap, young
+Sabrina Carpenter: pop, young, America
+Azis: Balkans, controversy, pop
+Pitbull: Latin, party, rap
+#bg-food
+Banitsa: breakfast, cheese, dough
+Kebapche: grill, meat, beer
+Kyufte: grill, meat, beer
+Shopska salad: summer, vegetables, cheese
+Tarator: summer, cold, soup
+Moussaka: oven, potatoes, family
+Sarmi: winter, family, rolled
+Lyutenitsa: jars, peppers, autumn
+Ayran: drinks, cold, yogurt
+Boza: drinks, breakfast, sweet
+Gyuvech: oven, pots, winter
+Kavarma: pots, meat, winter
+Patatnik: potatoes, mountains, oven
+Sirene: cheese, white, everyday
+Kashkaval: cheese, yellow, everyday
+Lukanka: meat, salty, snacks
+Sudzhuk: meat, salty, snacks
+Pastarma: meat, salty, snacks
+Mekitsa: breakfast, fried, dough
+Princess toast: breakfast, oven, bread
+Kozunak: Easter, sweet, dough
+Tikvenik: autumn, sweet, dough
+Halva: sweet, nuts, snacks
+Rakia: drinks, strong, celebrations
+Mish-mash: summer, eggs, peppers
+Chushki byurek: peppers, fried, summer
+Bean soup: soup, family, winter
+Tripe soup: soup, late night, hangover
+Breaded cheese: cheese, fried, restaurant
+Parlenka: bread, grill, restaurant
+Tulumbichki: sweet, fried, syrup
+Garash cake: sweet, chocolate, celebrations
+Biscuit cake: sweet, no oven, family
+Popara: breakfast, bread, grandma
+Sauerkraut: winter, jars, sour
+Turshia: winter, jars, sour
+Kyopolou: spreads, eggplant, autumn
+Shopski-style pot: oven, cheese, pots
+Roast lamb: celebrations, oven, spring
+Rice pudding: sweet, milk, grandma
+Sharena sol: spices, everyday, bread
+Shishche: grill, meat, summer
+Nadenitsa: grill, meat, sausages
+Kompot: drinks, jars, grandma
+Zelnik: dough, greens, oven
+Kadaif: sweet, syrup, nuts
+Pacha: soup, winter, grandma
+Duner: late night, meat, street food
+Fries with sirene: cheese, fried, everyday
+Pancakes: sweet, breakfast, kids
+#bg-traditions
+Martenitsa: spring, red and white, luck
+Survakane: New Year, kids, luck
+Survachka: New Year, kids, decoration
+Koledari: Christmas, singing, village
+Lazaruvane: spring, girls, singing
+Tsvetnitsa: spring, flowers, church
+Egg tapping: Easter, competition, family
+Red egg: Easter, family, luck
+Trifon Zarezan: wine, winter, village
+Babinden: babies, women, January
+Fortune slips: New Year, luck, banitsa
+Sirni Zagovezni: forgiveness, fire, spring
+Pravo horo: dancing, circles, weddings
+Ratchenitsa: dancing, fast, weddings
+Folk costume: clothes, colorful, village
+May 24: letters, school, flowers
+Unification: history, day off, national
+June 2 sirens: history, silence, heroes
+Rose Festival: flowers, summer, parades
+Kum and kuma: weddings, family, respect
+Wedding bread: weddings, bread, family
+Grape harvest: wine, autumn, village
+Rakia cauldron: autumn, village, strong drinks
+Zimnina: jars, autumn, grandma
+Lyutenitsa day: jars, autumn, family
+Water splash: luck, travel, grandma
+Sit before leaving: luck, travel, superstition
+First stork: spring, luck, birds
+Treating everyone: celebrations, work, sweets
+Odd number of flowers: flowers, superstition, gifts
+Kukeri masks: winter, masks, noise
+Fire dancing: fire, summer, village
+Easter greeting: Easter, words, church
+Hand kissing: respect, grandparents, holidays
+Bread and salt: guests, welcome, respect
+Kurban: food, village, sharing
+Proshtapulnik: babies, birthday, luck
+Name day: celebrations, guests, calendar
+Christmas Eve dinner: Christmas, family, food
+Nazdrave: drinks, celebrations, words
+Lucky coin in banitsa: New Year, luck, banitsa
+Epiphany cross dive: winter, water, church
+Bulgarian wedding: weddings, dancing, family
+Lunch at grandma's: grandma, food, family
+Pu-pu for luck: superstition, luck, words
+#bugs
+Ant: small, teamwork, summer
+Wasp: sting, summer, annoying
+Hornet: sting, scary, big
+Bumblebee: fluffy, flowers, buzzing
+Honeybee: flowers, sweet, buzzing
+Butterfly: wings, colorful, flowers
+Moth: night, lamps, wings
+Ladybug: luck, spots, cute
+Grasshopper: jumping, green, fields
+Cricket: night, sound, fields
+Cicada: summer, loud, trees
+Mosquito: night, bites, annoying
+Housefly: annoying, buzzing, kitchen
+Fruit fly: annoying, kitchen, tiny
+Dragonfly: wings, water, fast
+Firefly: night, lights, summer
+Cockroach: gross, kitchen, scary
+Termite: wood, houses, eating
+Flea: pets, bites, tiny
+Tick: forest, bites, scary
+Louse: hair, school, itchy
+Bedbug: bites, hotels, gross
+Stink bug: smell, autumn, home
+Praying mantis: green, weird, hunter
+Stick insect: hiding, weird, long
+Caterpillar: slow, leaves, change
+Cocoon: change, waiting, silk
+Silkworm: silk, leaves, change
+Earthworm: soil, rain, garden
+Snail: slow, garden, shell
+Slug: slow, slimy, garden
+Centipede: legs, scary, fast
+Millipede: legs, slow, weird
+Tarantula: hairy, scary, big
+Black widow: dangerous, scary, webs
+Anthill: small, teamwork, soil
+Beehive: buzzing, sweet, homes
+Honeycomb: sweet, homes, wax
+Spider web: corners, sticky, traps
+Swarm: lots, buzzing, scary
+Queen bee: royalty, buzzing, important
+Stinger: pain, sharp, summer
+Horsefly: bites, summer, annoying
+Leech: water, gross, bites
+#farm
+Barn: buildings, animals, hay
+Haystack: hay, fields, summer
+Hay bale: hay, fields, square
+Pitchfork: tools, hay, sharp
+Combine harvester: machines, fields, summer
+Stable: horses, buildings, hay
+Chicken coop: chickens, buildings, eggs
+Pigsty: pigs, mud, smell
+Sheepdog: dogs, sheep, smart
+Milking: cows, mornings, milk
+Cowbell: cows, noise, mountains
+Saddle: horses, riding, leather
+Horseshoe: horses, luck, metal
+Well: water, village, deep
+Orchard: fruit, trees, summer
+Vineyard: grapes, wine, hills
+Wheat field: fields, bread, summer
+Harvest: fields, autumn, work
+Seeds: planting, spring, small
+Watering can: garden, water, plants
+Manure: smell, fields, gross
+Hen: chickens, eggs, mornings
+Chick: babies, chickens, cute
+Piglet: babies, pigs, cute
+Lamb: babies, sheep, spring
+Calf: babies, cows, cute
+Foal: babies, horses, cute
+Bull: strong, angry, horns
+Cart: horses, wood, village
+Rubber boots: mud, rain, feet
+Egg basket: eggs, mornings, chickens
+Fresh milk: milk, cows, mornings
+Sheep shearing: sheep, wool, spring
+Beekeeper: bees, honey, jobs
+Trailer: machines, carrying, roads
+Corn cob: fields, summer, yellow
+Rooster crow: mornings, loud, chickens
+Village: grandma, quiet, houses
+Vegetable garden: planting, grandma, summer
+Fence: wood, borders, animals
+Mud: dirty, rain, pigs
+Sunflower field: fields, yellow, summer
+Tractor: machines, fields, loud
+Cow: milk, animals, grass
+Goat: animals, mountains, stubborn
+Scarecrow: fields, birds, spooky
+#beach
+Swimsuit: swimming, clothes, summer
+Beach towel: lying down, colorful, sand
+Beach umbrella: shade, sun, sand
+Sunbed: lying down, sun, relax
+Seashell: sand, collecting, souvenirs
+Surfboard: waves, sport, cool
+Swim ring: kids, water, floating
+Air mattress: floating, water, lazy
+Suntan: sun, skin, summer
+Beach volleyball: sport, sand, team
+Snorkel: underwater, fish, breathing
+Flippers: underwater, feet, swimming
+Pier: sea, walking, sunset
+Cooler bag: cold, drinks, carrying
+Beach bar: drinks, music, sand
+Water gun: kids, water, games
+Frisbee: games, sand, throwing
+Pedalo: water, legs, slow
+Banana boat: water, speed, screaming
+Waves: water, sea, wind
+Tide: water, moon, sand
+Bucket and spade: kids, sand, digging
+Straw hat: shade, sun, style
+Beach ball: games, kids, colorful
+Swimming pool: water, hotels, swimming
+All-inclusive: hotels, food, lazy
+Summer camp: kids, friends, summer
+Beach corn: food, sand, summer
+After-sun: skin, sun, cream
+Jellyfish sting: pain, water, sea
+Sand in shoes: sand, annoying, feet
+Lifeguard tower: safety, sea, tall
+Night swim: night, water, romance
+Sunbathing: sun, lying down, skin
+Seaside resort: hotels, tourists, summer
+Sea view: hotels, windows, relax
+Diving board: jumping, pools, water
+Aqua park: slides, water, kids
+Sunstroke: sun, sick, heat
+Ice cubes: cold, drinks, melting
+Beach shower: water, sand, cold
+July Morning: sunrise, sea, tradition
+Snorkel mask: underwater, eyes, fish
+Inflatable flamingo: floating, pink, Instagram
+Sunglasses tan: sun, skin, funny
+Sunscreen: skin, sun, protection
+Sandcastle: kids, sand, building
+Flip-flops: feet, sand, summer
+Sunburn: skin, pain, red
+#winter
+Snowball: snow, throwing, kids
+Snowball fight: snow, throwing, friends
+Snowflake: snow, tiny, white
+Snow angel: snow, kids, lying down
+Mittens: hands, warm, wool
+Earmuffs: ears, warm, fluffy
+Ski lift: skiing, mountains, queues
+Ski pass: skiing, tickets, expensive
+Ski goggles: skiing, eyes, gear
+Ski slope: skiing, mountains, speed
+Chalet: mountains, wood, cozy
+Snowplow: snow, machines, roads
+Ice rink: ice, skating, music
+Sauna: hot, relax, sweat
+Puffer jacket: warm, clothes, fluffy
+Snow boots: feet, warm, snow
+Frozen lake: ice, danger, quiet
+Snowmobile: snow, speed, machines
+Ski instructor: skiing, jobs, lessons
+Mulled wine: hot drinks, spices, markets
+Electric blanket: warm, bed, home
+Chapped lips: cold, dry, annoying
+Black ice: danger, roads, slippery
+Snow chains: cars, roads, snow
+Shoveling snow: snow, work, mornings
+Snow day: snow, school, freedom
+Runny nose: cold, sick, tissues
+Woolen socks: feet, warm, grandma
+Hand warmer: hands, warm, pockets
+Ice sculpture: ice, art, cold
+Winter Olympics: sport, competition, snow
+Ski jump: skiing, flying, danger
+Hot water bottle: warm, bed, grandma
+Sledding: snow, kids, speed
+Borovets: skiing, mountains, Balkans
+Pamporovo: skiing, mountains, Balkans
+Frostbite: cold, danger, fingers
+Winter tires: cars, roads, safety
+Pompom hat: warm, head, cute
+Ice skates: ice, skating, blades
+Christmas market: markets, lights, hot drinks
+Hot soup: warm, food, home
+Breath fog: cold, air, mornings
+Slush: snow, wet, annoying
+Snowman: snow, kids, building
+Hot chocolate: hot drinks, sweet, cozy
+Christmas lights: lights, decoration, cozy
+Cold hands: cold, gloves, annoying
+#camping
+Tent: sleeping, outdoors, gear
+Sleeping bag: sleeping, warm, gear
+Sleeping mat: sleeping, gear, ground
+Headlamp: light, night, gear
+Hiking boots: walking, gear, mountains
+Trail: walking, mountains, forest
+Mountain hut: mountains, sleeping, shelter
+Shelter: safety, rain, mountains
+Pocketknife: gear, sharp, small
+Rope: gear, climbing, tying
+Trekking poles: walking, gear, mountains
+Fishing rod: lakes, patience, fish
+Firewood: fire, night, chopping
+Canteen: water, drinking, gear
+Picnic basket: food, outdoors, lunch
+Grill: food, fire, meat
+Ghost stories: night, scary, fire
+Caravan: travel, sleeping, roads
+Summit: mountains, views, pride
+Survival kit: gear, emergency, safety
+Rain poncho: rain, clothes, gear
+Camping stove: cooking, gear, fire
+Tent pegs: tent, ground, small
+Mosquito net: bugs, sleeping, night
+Mountain spring: water, mountains, fresh
+Eco trail: walking, forest, nature
+Mountain rescuers: safety, mountains, heroes
+Scout: kids, uniform, skills
+Wild camping: freedom, nature, risky
+Campfire songs: singing, night, fire
+Sunrise from the peak: mountains, mornings, views
+Seven Rila Lakes: mountains, lakes, Balkans
+Vihren: mountains, Balkans, peaks
+Rafting: water, adrenaline, team
+Trout: fish, lakes, food
+Blister: feet, pain, walking
+Mushroom picking: forest, autumn, food
+Wild strawberries: forest, sweet, summer
+Insect bite: bugs, itchy, summer
+No signal: phone, mountains, disconnected
+Getting lost: forest, panic, maps
+Rope bridge: danger, crossing, rivers
+Starry sky: night, views, calm
+Marshmallows: fire, sweet, sticks
+Bear: forest, danger, wildlife
+Guitar by the fire: singing, night, fire
+Sausages on a stick: fire, food, sticks
+#office
+Meeting: talking, boring, schedule
+Deadline: stress, time, work
+Email: computers, inbox, everyday
+Spreadsheet: numbers, computers, boring
+Photocopier: machines, paper, broken
+Paper jam: machines, paper, annoying
+Cubicle: desks, small, everyday
+Salary: money, monthly, work
+Promotion: career, money, pride
+Job interview: nervous, questions, career
+CV: paper, career, job hunting
+Overtime: late, tired, work
+Monday: start, tired, week
+Lunch break: food, freedom, colleagues
+Intern: young, coffee, learning
+Presentation: talking, nervous, slides
+Sticky note: paper, desks, reminders
+Video call: screens, cameras, home
+Working from home: pajamas, home, laptop
+Receptionist: front desk, phone, visitors
+Business card: paper, networking, career
+Briefcase: carrying, suits, documents
+Team building: colleagues, games, awkward
+Vacation days: freedom, holidays, counting
+Sick leave: health, home, rest
+HR: rules, people, complaints
+Payday: money, happy, monthly
+Conference: talking, travel, badges
+Contract: paper, rules, signing
+Budget: numbers, money, planning
+Coffee break: coffee, chatting, colleagues
+Water cooler: gossip, chatting, colleagues
+Open space: noise, desks, colleagues
+Office chair: desks, spinning, sitting
+Reply all: email, mistakes, awkward
+Out of office: email, holidays, freedom
+Pay raise: money, career, happy
+Resignation: leaving, career, freedom
+Office party: colleagues, awkward, drinks
+Secret Santa: gifts, colleagues, secrets
+Elevator: awkward, buildings, small talk
+You're on mute: video call, awkward, funny
+To-do list: planning, paper, tasks
+Brainstorming: ideas, meetings, creativity
+Commute: traffic, mornings, travel
+Boss: rules, power, stress
+Annoying coworker: colleagues, annoying, noise
+Friday: freedom, weekend, happy
+Excel: numbers, computers, boring
+#childhood
+Teddy bear: toys, soft, bedtime
+Doll: toys, dress up, girls
+Toy car: toys, racing, small
+Toy train: toys, tracks, wood
+Rocking horse: toys, wood, riding
+Jump rope: games, outdoors, jumping
+Spinning top: toys, spinning, retro
+Play-Doh: crafts, colorful, squishy
+Coloring book: crafts, colors, calm
+Sandbox: outdoors, sand, playground
+Swing: playground, outdoors, flying
+Slide: playground, outdoors, speed
+Seesaw: playground, outdoors, two kids
+Water balloons: summer, water, throwing
+Hide and seek: games, outdoors, hiding
+Tag: games, running, outdoors
+Cops and robbers: games, running, pretend
+Dodgeball: games, throwing, school
+Elastic jump: games, jumping, outdoors
+Hopscotch: games, jumping, chalk
+Telephone game: games, whispers, funny
+Hot and cold: games, hiding, guessing
+Pacifier: babies, sleep, mouth
+Stroller: babies, walks, wheels
+Baby bottle: babies, milk, feeding
+Diaper: babies, smell, changing
+Building blocks: toys, building, colorful
+Action figure: toys, heroes, plastic
+Tamagotchi: retro, pets, digital
+Fidget spinner: trendy, spinning, hands
+Rubber duck: bath time, yellow, toys
+Kindergarten: school, friends, naps
+Nap time: sleep, afternoon, kindergarten
+Chalk drawings: outdoors, colors, street
+Sticker album: collecting, trading, football
+Pokemon cards: collecting, trading, cards
+Bedtime story: books, night, parents
+Lollipop: candy, sweet, colorful
+Training wheels: bikes, learning, wheels
+Slingshot: outdoors, trouble, throwing
+Paper boat: crafts, paper, water
+Paper airplane: crafts, paper, flying
+Hula hoop: spinning, outdoors, games
+Barbie: toys, dolls, fashion
+Cartoons: TV, mornings, weekend
+Bubble gum: candy, chewing, bubbles
+Kinder Surprise: chocolate, toys, surprise
+Lego: building, toys, pain
+#spooky
+Mummy: monsters, Egypt, wrapped
+Jack-o'-lantern: Halloween, pumpkins, candles
+Black cat: bad luck, night, animals
+Coffin: death, wood, vampires
+Tombstone: death, cemetery, names
+Flying broom: witches, magic, flying
+Trick or treat: Halloween, candy, kids
+Halloween costume: Halloween, dress up, scary
+Creepy clown: scary, smiles, circus
+Frankenstein: monsters, science, classic
+Dracula: monsters, vampires, classic
+Ouija board: spirits, games, scary
+Curse: bad luck, magic, scary
+Full moon: night, werewolves, sky
+Creaky door: sounds, old houses, scary
+Haunted doll: toys, scary, eyes
+Demon: evil, scary, fire
+Horror movie: movies, scary, screaming
+Jump scare: sudden, screaming, movies
+Nightmare: sleep, scary, night
+Monster under the bed: kids, night, scary
+Boogeyman: kids, night, scary
+Grim Reaper: death, black, scary
+Ghost ship: sea, ghosts, mystery
+Haunted castle: ghosts, old houses, night
+Goosebumps: skin, scary, cold
+Flickering lights: lights, scary, old houses
+Abandoned hospital: buildings, scary, dark
+Bloody Mary: mirrors, legends, scary
+Slenderman: internet, legends, forest
+Possessed: evil, scary, spirits
+Witch's hat: witches, Halloween, pointy
+Spooky forest: night, trees, lost
+Zombie apocalypse: zombies, survival, movies
+Vampire fangs: vampires, teeth, Halloween
+Garlic necklace: vampires, smell, protection
+Ghost hunter: ghosts, cameras, night
+Midnight: night, clocks, dark
+Friday the 13th: bad luck, dates, movies
+Candle in the dark: lights, night, old houses
+Escape room: puzzles, friends, locked
+Secret passage: hidden, old houses, mystery
+Tarot cards: future, cards, mystery
+Fortune teller: future, mystery, money
+Mad scientist: science, monsters, crazy
+Ghost: spirits, night, invisible
+Skeleton: bones, Halloween, death
+Zombie: monsters, slow, movies
+Spider web: corners, sticky, old houses
+#detective
+Magnifying glass: looking, tools, clues
+Alibi: stories, questions, proof
+Suspect: questions, lies, police
+Witness: questions, seeing, court
+Clue: mystery, small, puzzles
+Handcuffs: police, metal, arrests
+Interrogation: questions, police, pressure
+Lie detector: lies, machines, nervous
+Mugshot: police, photos, arrests
+Wanted poster: rewards, faces, police
+Sherlock Holmes: detectives, Britain, classic
+Dr. Watson: detectives, Britain, friends
+Hercule Poirot: detectives, moustache, classic
+Miss Marple: detectives, old ladies, classic
+Agatha Christie: books, mystery, Britain
+Secret agent: spies, gadgets, secrets
+Disguise: hiding, costumes, secrets
+Bodyguard: protection, suits, strong
+Security camera: watching, videos, proof
+Safe: money, locked, secrets
+Heist: money, plans, team
+Getaway car: escape, speed, crime
+Pickpocket: stealing, crowds, sneaky
+Footprints: clues, ground, tracks
+Crime scene tape: police, yellow, clues
+Evidence bag: police, proof, clues
+Crime novel: books, mystery, reading
+Riddle: puzzles, words, brain
+Secret code: puzzles, secrets, spies
+Invisible ink: secrets, spies, writing
+Trench coat: clothes, detectives, rain
+The butler: suspects, mansion, classic
+Plot twist: surprise, stories, endings
+Spy gadget: spies, tech, secrets
+Stakeout: waiting, cars, night
+Undercover cop: police, secrets, lies
+Ransom note: crime, letters, money
+Detective board: clues, photos, strings
+Case closed: endings, solved, proud
+Thief: stealing, crime, sneaky
+Fingerprint: clues, proof, fingers
+Prison: crime, locked, bars
+Bank robbery: money, masks, crime
+Police siren: police, noise, chase
+Secret: hidden, whispers, trust

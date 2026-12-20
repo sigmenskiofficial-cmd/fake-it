@@ -1,0 +1,418 @@
+#brands
+Nike: sport, shoes, fashion
+Apple: tech, phone, expensive
+Coca-Cola: drinks, sweet, classic
+McDonald's: fast food, kids, everywhere
+IKEA: home, weekend, shopping
+Netflix: streaming, evenings, couch
+Adidas: sport, shoes, fashion
+Samsung: tech, phone, home
+Starbucks: coffee, mornings, expensive
+Lego: kids, toys, creativity
+Tesla: cars, tech, expensive
+Spotify: music, phone, streaming
+Zara: fashion, shopping, clothes
+Google: tech, everywhere, phone
+Pepsi: drinks, sweet, classic
+Red Bull: drinks, energy, sport
+Amazon: shopping, delivery, everywhere
+Nintendo: gaming, kids, classic
+Sony: tech, gaming, music
+Microsoft: tech, work, gaming
+Disney: kids, movies, magic
+Ferrari: cars, luxury, speed
+BMW: cars, luxury, speed
+Mercedes: cars, luxury, work
+Toyota: cars, everyday, classic
+Honda: cars, everyday, speed
+Puma: sport, shoes, fashion
+Reebok: sport, shoes, classic
+Levi's: fashion, clothes, classic
+Gucci: fashion, luxury, expensive
+Louis Vuitton: fashion, luxury, expensive
+Chanel: fashion, luxury, beauty
+Rolex: luxury, expensive, classic
+Nestle: sweet, food, everywhere
+KFC: fast food, food, evenings
+Burger King: fast food, food, kids
+Subway: fast food, food, lunch
+Domino's: fast food, delivery, evenings
+Uber: phone, travel, evenings
+Airbnb: travel, home, weekend
+Instagram: social, phone, photos
+TikTok: social, phone, music
+YouTube: streaming, phone, everywhere
+Facebook: social, phone, classic
+Pringles: snacks, evenings, couch
+Oreo: snacks, sweet, kids
+Ray-Ban: fashion, summer, classic
+Pampers: kids, home, everyday
+Duracell: everyday, energy, home
+Lacoste: fashion, clothes, sport
+H&M: fashion, clothes, cheap
+Lidl: shopping, food, cheap
+Kaufland: shopping, food, everyday
+Fanta: drinks, sweet, summer
+Sprite: drinks, summer, classic
+Gillette: everyday, beauty, mornings
+Colgate: everyday, mornings, beauty
+Xiaomi: tech, phone, cheap
+Nutella: sweet, snacks, mornings
+Milka: sweet, snacks, kids
+Snickers: sweet, snacks, energy
+Shein: fashion, cheap, delivery
+Temu: shopping, cheap, delivery
+Kinder: sweet, kids, toys
+Monster Energy: drinks, energy, gaming
+PlayStation: gaming, tech, couch
+#food
+Pizza: Italy, sharing, evenings
+Sushi: Asia, rice, restaurant
+Burger: fast food, meat, hands
+Pancakes: breakfast, sweet, weekend
+Tacos: Mexico, hands, spicy
+Ice cream: sweet, summer, cold
+Spaghetti: Italy, dinner, sauce
+Fries: fast food, side dish, salty
+Chocolate: sweet, snack, gifts
+Popcorn: cinema, snack, salty
+Omelette: breakfast, eggs, quick
+Donut: sweet, snack, mornings
+Kebab: late night, meat, street food
+Lasagna: Italy, dinner, cheese
+Waffles: breakfast, sweet, weekend
+Sandwich: lunch, quick, hands
+Dumplings: Asia, dough, steam
+Cheesecake: sweet, dessert, cheese
+Ramen: Asia, soup, late night
+Falafel: street food, vegetarian, spicy
+Hummus: vegetarian, dip, sharing
+Nachos: Mexico, cheese, sharing
+Burrito: Mexico, hands, spicy
+Gyro: street food, Greece, meat
+Moussaka: Balkans, dinner, oven
+Baklava: sweet, Balkans, dessert
+Banitsa: Balkans, breakfast, cheese
+Shopska salad: Balkans, summer, vegetables
+Tarator: Balkans, summer, cold
+Kebapche: Balkans, grill, meat
+Risotto: Italy, rice, restaurant
+Ravioli: Italy, dough, sauce
+Carbonara: Italy, eggs, dinner
+Tiramisu: Italy, sweet, coffee
+Croissant: breakfast, France, bakery
+Baguette: France, bakery, lunch
+Crepes: sweet, France, street food
+Pretzel: snack, salty, bakery
+Bagel: breakfast, bakery, quick
+Hot dog: street food, fast food, hands
+Meatballs: meat, dinner, sauce
+Schnitzel: meat, dinner, fried
+Curry: spicy, Asia, rice
+Spring rolls: Asia, fried, snack
+Fish and chips: fried, fast food, sea
+Caesar salad: lunch, restaurant, vegetables
+Mac and cheese: cheese, kids, comfort
+Cornflakes: breakfast, quick, kids
+Muffin: sweet, bakery, coffee
+Lentil soup: soup, comfort, healthy
+Stuffed peppers: Balkans, oven, vegetables
+Steak: meat, grill, restaurant
+Mashed potatoes: side dish, comfort, dinner
+French toast: breakfast, eggs, sweet
+Grilled cheese: cheese, quick, comfort
+Chicken soup: soup, comfort, healthy
+Fried eggs: breakfast, eggs, quick
+Fish sticks: kids, fried, sea
+Pasta: Italy, dinner, sauce
+#shops
+Supermarket: food, everyday, queues
+Pharmacy: health, everyday, quick
+Bakery: food, mornings, smell
+Bookstore: quiet, gifts, school
+Toy store: kids, gifts, colors
+Pet shop: animals, kids, cute
+Barber: hair, men, chat
+Flower shop: gifts, love, smell
+Gas station: cars, road trip, snacks
+Shopping mall: weekend, crowds, fashion
+Butcher: food, meat, local
+Jeweler: gifts, luxury, love
+Electronics store: tech, expensive, gifts
+Hardware store: home, repair, weekend
+Shoe store: fashion, trying on, weekend
+Thrift store: cheap, fashion, treasure
+Candy store: kids, sweet, colors
+Optician: health, eyes, appointment
+Furniture store: home, weekend, expensive
+Garden center: home, plants, weekend
+Tattoo studio: art, pain, appointment
+Nail salon: beauty, appointment, chat
+Hair salon: beauty, hair, appointment
+Car wash: cars, weekend, water
+Phone store: tech, contracts, queues
+Game store: gaming, kids, tech
+Craft store: art, kids, creativity
+Stationery shop: school, paper, colors
+Gift shop: gifts, tourists, souvenirs
+Duty free: travel, luxury, airport
+Farmers market: food, local, fresh
+Fish market: food, sea, smell
+Chocolate shop: sweet, gifts, luxury
+Coffee shop: coffee, mornings, chat
+Ice cream parlor: sweet, summer, kids
+Pizzeria: food, evenings, sharing
+Sushi bar: food, Asia, evenings
+Kiosk: quick, snacks, local
+Vending machine: quick, snacks, coins
+Department store: fashion, crowds, expensive
+Outlet: cheap, fashion, crowds
+Perfume shop: beauty, gifts, smell
+Cosmetics store: beauty, gifts, colors
+Bike shop: sport, repair, weekend
+Sports store: sport, shoes, clothes
+Baby store: kids, gifts, cute
+Wedding shop: love, expensive, appointment
+Mini market: everyday, quick, local
+Flea market: cheap, treasure, weekend
+Kebab shop: food, late night, quick
+Dollar store: cheap, everyday, treasure
+Clothing store: fashion, trying on, clothes
+Sneaker store: fashion, shoes, sport
+#party
+Birthday: cake, gifts, friends
+Karaoke: singing, embarrassing, friends
+Pool party: summer, water, music
+Costume party: costumes, funny, photos
+Wedding: love, family, dancing
+Barbecue: summer, food, outdoors
+Sleepover: night, friends, snacks
+Prom: school, dancing, outfits
+New Year's Eve: midnight, countdown, fireworks
+Housewarming: home, gifts, friends
+Beach party: summer, outdoors, music
+Disco: dancing, lights, music
+Game night: games, friends, snacks
+Graduation: school, family, photos
+Halloween: costumes, night, scary
+Picnic: outdoors, food, summer
+Masquerade: costumes, secrets, dancing
+Baby shower: family, gifts, cute
+Baptism: family, church, tradition
+Engagement party: love, family, rings
+Anniversary: love, dinner, years
+Farewell party: goodbyes, friends, emotional
+Gender reveal: family, surprise, colors
+Rooftop party: night, view, music
+House party: music, friends, mess
+Pre-party: drinks, friends, before
+After-party: night, tired, music
+Rave: night, lights, music
+Silent disco: headphones, dancing, funny
+Pajama party: night, friends, comfy
+Tea party: calm, cups, fancy
+Pizza party: food, friends, sharing
+Movie night: couch, snacks, friends
+Bonfire: night, outdoors, summer
+Foam party: water, summer, mess
+Neon party: lights, night, colors
+Pub quiz: games, friends, team
+Talent show: stage, nervous, school
+Dance-off: dancing, competition, funny
+Costume contest: costumes, competition, photos
+Pinata: kids, sweet, games
+Confetti: colors, mess, celebration
+Balloons: colors, kids, decoration
+Party hat: kids, funny, decoration
+Streamers: colors, decoration, celebration
+DJ booth: music, lights, night
+Dress code: outfits, fancy, rules
+Guest list: rules, friends, entrance
+VIP: fancy, entrance, expensive
+Photo booth: photos, funny, friends
+Toast: drinks, speech, celebration
+Truth or dare: games, secrets, embarrassing
+Spin the bottle: games, embarrassing, teenagers
+Beer pong: games, drinks, competition
+Birthday cake: cake, celebration, candles
+Dance floor: dancing, lights, crowds
+Hangover: morning, tired, regret
+Party crasher: uninvited, funny, entrance
+Noise complaint: neighbors, night, trouble
+#drinks
+Coffee: mornings, energy, hot
+Lemonade: summer, sour, cold
+Milkshake: sweet, cold, fast food
+Smoothie: healthy, fruit, cold
+Hot chocolate: winter, sweet, hot
+Orange juice: breakfast, fruit, cold
+Bubble tea: sweet, trendy, Asia
+Tea: hot, calm, cups
+Cola: fizzy, sweet, fast food
+Espresso: mornings, energy, small
+Iced tea: summer, cold, sweet
+Mocktail: party, fruit, fancy
+Energy drink: energy, gaming, cans
+Milk: breakfast, kids, white
+Apple juice: fruit, kids, cold
+Latte: coffee shop, milk, mornings
+Water: everyday, healthy, free
+Green tea: healthy, Asia, hot
+Matcha latte: trendy, Asia, milk
+Cappuccino: coffee shop, milk, mornings
+Mocha: coffee shop, sweet, hot
+Frappe: summer, coffee shop, cold
+Cold brew: coffee shop, cold, trendy
+Sparkling water: fizzy, healthy, restaurant
+Mineral water: healthy, bottles, everyday
+Coconut water: tropical, healthy, summer
+Almond milk: healthy, milk, trendy
+Oat milk: milk, trendy, coffee shop
+Soy milk: milk, healthy, vegetarian
+Kefir: healthy, Balkans, breakfast
+Ayran: Balkans, cold, salty
+Boza: Balkans, sweet, breakfast
+Lemon tea: hot, sour, winter
+Peach tea: sweet, cold, summer
+Mint tea: hot, calm, healthy
+Herbal tea: calm, healthy, grandma
+Pineapple juice: tropical, fruit, sweet
+Tomato juice: vegetables, salty, airplane
+Carrot juice: vegetables, healthy, fresh
+Grape juice: fruit, sweet, kids
+Lemon water: healthy, mornings, sour
+Slush: summer, kids, cold
+Protein shake: gym, healthy, shaker
+Sports drink: sport, energy, bottles
+Iced coffee: summer, energy, cold
+Virgin mojito: party, fresh, fancy
+Nescafe: mornings, quick, Balkans
+Compote: grandma, fruit, sweet
+Tap water: free, everyday, kitchen
+Fresh juice: fruit, healthy, fresh
+Cola Zero: fizzy, diet, cans
+Hot milk with honey: winter, grandma, bedtime
+#animals
+Dog: pets, loyal, walks
+Cat: pets, lazy, independent
+Elephant: big, Africa, zoo
+Penguin: cold, cute, zoo
+Giraffe: Africa, tall, zoo
+Dolphin: sea, smart, swimming
+Lion: Africa, dangerous, king
+Owl: night, birds, forest
+Kangaroo: Australia, jumping, zoo
+Shark: sea, dangerous, swimming
+Monkey: jungle, funny, zoo
+Panda: cute, Asia, zoo
+Frog: water, jumping, small
+Horse: farm, fast, riding
+Octopus: sea, smart, weird
+Snake: dangerous, scary, desert
+Butterfly: colors, spring, small
+Bear: forest, big, dangerous
+Zebra: Africa, stripes, zoo
+Tiger: dangerous, stripes, jungle
+Leopard: Africa, fast, spots
+Cheetah: Africa, fast, spots
+Wolf: forest, night, pack
+Fox: forest, clever, night
+Rabbit: cute, pets, jumping
+Squirrel: forest, small, cute
+Hedgehog: small, cute, night
+Deer: forest, calm, cute
+Moose: cold, big, forest
+Camel: desert, hot, riding
+Llama: funny, mountains, farm
+Gorilla: jungle, big, strong
+Chimpanzee: jungle, smart, funny
+Koala: Australia, cute, sleepy
+Sloth: lazy, sleepy, jungle
+Hippo: Africa, big, water
+Rhino: Africa, big, strong
+Crocodile: water, dangerous, teeth
+Turtle: slow, water, old
+Lizard: small, desert, sun
+Chameleon: colors, weird, jungle
+Bat: night, scary, cave
+Beaver: water, forest, teeth
+Otter: water, cute, swimming
+Raccoon: night, trouble, clever
+Skunk: smell, night, stripes
+Cow: farm, milk, calm
+Pig: farm, mud, funny
+Sheep: farm, calm, wool
+Goat: farm, mountains, funny
+Donkey: farm, stubborn, funny
+Polar bear: cold, big, white
+Walrus: cold, sea, teeth
+Spider: scary, small, home
+Bee: small, flowers, summer
+Ant: small, teamwork, summer
+Scorpion: desert, dangerous, small
+Mouse: small, home, scary
+Hamster: pets, small, cute
+Parrot: pets, colors, talking
+#countries
+Italy: food, Europe, history
+Japan: Asia, tech, culture
+Brazil: football, carnival, beaches
+Egypt: history, desert, Africa
+France: Europe, food, romance
+Canada: cold, nature, America
+Australia: beaches, animals, far away
+Greece: beaches, history, summer
+Mexico: food, America, sun
+India: Asia, food, crowds
+Spain: football, Europe, summer
+Switzerland: mountains, chocolate, expensive
+Germany: Europe, cars, football
+Norway: cold, nature, Europe
+Turkey: neighbors, food, holidays
+Bulgaria: home, Balkans, summer
+China: Asia, crowds, history
+USA: America, big, movies
+Portugal: football, beaches, Europe
+Netherlands: Europe, bikes, flat
+Belgium: Europe, chocolate, small
+Austria: mountains, Europe, skiing
+Poland: Europe, history, cold
+Czechia: Europe, history, beer
+Hungary: Europe, neighbors, history
+Romania: neighbors, Balkans, mountains
+Serbia: neighbors, Balkans, food
+Croatia: beaches, Balkans, summer
+Slovenia: Europe, small, nature
+Ukraine: Europe, big, history
+Russia: big, cold, history
+Sweden: cold, Europe, design
+Finland: cold, nature, saunas
+Denmark: Europe, design, bikes
+Ireland: Europe, green, rain
+United Kingdom: Europe, rain, royalty
+Iceland: cold, nature, islands
+Morocco: Africa, desert, markets
+South Africa: Africa, nature, animals
+Kenya: Africa, animals, running
+Nigeria: Africa, music, crowds
+Argentina: football, America, meat
+Chile: America, mountains, long
+Peru: America, mountains, history
+Colombia: America, coffee, music
+Cuba: islands, music, America
+Jamaica: islands, music, sun
+Thailand: Asia, beaches, food
+Vietnam: Asia, food, motorbikes
+Indonesia: Asia, islands, beaches
+Philippines: Asia, islands, beaches
+South Korea: Asia, tech, music
+Saudi Arabia: desert, rich, hot
+UAE: desert, rich, luxury
+Israel: history, desert, religion
+New Zealand: nature, far away, islands
+Cyprus: islands, beaches, summer
+Albania: Balkans, beaches, cheap
+North Macedonia: neighbors, Balkans, small
+Maldives: islands, luxury, beaches
+Montenegro: Balkans, beaches, small
+Georgia: mountains, food, wine
