@@ -163,30 +163,92 @@
     if (!pool.length) categories.forEach(function (c) { if (c !== cat) c.words.forEach(function (w) { if (ok(w)) pool.push(w); }); });
     return pool.length ? pool[Math.floor(rng() * pool.length)] : null;
   }
+  /* ---------- game modes (v4) ----------
+   * classic    one impostor (or more), impostor gets a hint by difficulty
+   * blind      impostor gets no hint (category optional)
+   * undercover impostor gets a related word (curated pairs first) and doesn't know they're different
+   * double     2+ impostors; optional: they know each other; optional: keep voting until all are caught
+   * mystery    a secret twist is picked for some rounds (frequency setting), revealed at the end
+   * wrongq     everyone answers a question; one player has a different but compatible question
+   * chaos      a random compatible mode + one public rule every round
+   * sudden     classic with short timers (the app shortens them) */
+  var MODES = { classic: 3, blind: 3, undercover: 3, double: 5, mystery: 4, wrongq: 3, chaos: 3, sudden: 3 }; // mode -> min players
+  var TWISTS = { nobody: { min: 3, secret: true }, everyone: { min: 3, secret: true }, partners: { min: 5, secret: true }, agent: { min: 5, secret: true }, hidden: { min: 5, secret: true }, reverse: { min: 3, secret: true },
+    oneword: { min: 3 }, silent: { min: 3 }, speed: { min: 3 }, lastchance: { min: 3 } };
+  var MODIFIERS = ['oneword', 'silent', 'fivesec', 'norepeat', 'reverse', 'short', 'speed'];
+  var FREQ = { low: .3, normal: .5, high: .8 };
+  var NONE = -2, ALL = -3; // special ballots: "nobody is faking" / "everyone is faking"
+  function modeAllowed(mode, n) { return MODES[mode] !== undefined && n >= MODES[mode]; }
+  function pickOne(list, rng, not) { var l = list.filter(function (x) { return x !== not; }); if (!l.length) l = list; return l[Math.floor(rng() * l.length)]; }
+  function findEntry(categories, id) { for (var i = 0; i < categories.length; i++) for (var j = 0; j < categories[i].words.length; j++) if (categories[i].words[j][0] === id) return { cat: categories[i], entry: categories[i].words[j] }; return null; }
   function createRound(o) {
-    var rng = o.rng || Math.random, n = o.players.length;
+    var rng = o.rng || Math.random, n = o.players.length, last = o.last || {}, opt = o.opts || {};
     if (n < LIMITS.minPlayers || n > LIMITS.maxPlayers) throw new Error('bad player count');
+    var session = MODES[o.mode] !== undefined ? o.mode : 'classic';
+    if (!modeAllowed(session, n)) session = 'classic';
+    var mode = session, modifier = null, twist = null;
+    if (session === 'chaos') {
+      mode = pickOne(['classic', 'blind', 'undercover', 'double', 'mystery', 'wrongq'].filter(function (m) { return modeAllowed(m, n) && (m !== 'wrongq' || (o.questions && o.questions.length)); }), rng, last.mode);
+      modifier = pickOne(MODIFIERS, rng, last.modifier);
+    }
+    if (session === 'sudden') mode = 'classic';
+    if (mode === 'mystery') {
+      mode = 'classic';
+      if (rng() < (FREQ[opt.twistFreq] || FREQ.normal)) twist = pickOne(Object.keys(TWISTS).filter(function (k) { return n >= TWISTS[k].min && (k !== 'speed' || !modifier); }), rng, last.twist);
+      if (twist === 'reverse') mode = 'undercover';
+      if (twist && !TWISTS[twist].secret) modifier = twist === 'lastchance' ? modifier : twist; // public twists are announced like rules
+    }
+    if (mode === 'wrongq' && !(o.questions && o.questions.length)) mode = 'classic';
     var k = clamp(o.impostorCount || 1, 1, maxImpostors(n));
-    var pick = pickWord(o.categories, o.selected, o.used, rng, o.last);
+    if (mode === 'double') k = clamp(Math.max(2, o.impostorCount || 2), 2, maxImpostors(n));
+    if (twist === 'partners') k = 2;
+    if (twist === 'agent') k = 1;
+    if (twist === 'hidden') k = 1 + Math.floor(rng() * maxImpostors(n));
     var idx = shuffle(o.players.map(function (_, i) { return i; }), rng);
     // fair rotation: players who were impostor last round go to the back of the line (if enough others are left)
     var avoid = Array.isArray(o.avoid) ? o.avoid.filter(function (i) { return i >= 0 && i < n; }) : [];
     if (avoid.length && n - avoid.length >= k) idx = idx.filter(function (i) { return avoid.indexOf(i) < 0; }).concat(idx.filter(function (i) { return avoid.indexOf(i) >= 0; }));
     var impostors = idx.slice(0, k).sort(function (a, b) { return a - b; });
-    var mode = o.mode === 'undercover' ? 'undercover' : 'classic';
-    var decoy = mode === 'undercover' ? pickDecoy(o.categories, pick.cat, pick.entry, rng) : null;
-    if (!decoy) mode = 'classic';
-    var round = {
-      players: o.players.slice(), catId: pick.cat.id, wordId: pick.entry[0], word: pick.entry[1],
-      hint: hintFor(pick.entry, pick.cat, o.hintLevel || 'normal', { rng: rng, hints: o.hints, recent: o.recentHints }), impostors: impostors,
-      starter: o.randomStarter === false ? 0 : (function () { var st = Math.floor(rng() * n); if (n > 1 && o.last && st === o.last.starter) st = (st + 1 + Math.floor(rng() * (n - 1))) % n; return st; })(),
-      mode: mode, decoyId: decoy ? decoy[0] : null, decoy: decoy ? decoy[1] : null
-    };
+    if (twist === 'nobody') impostors = [];
+    if (twist === 'everyone') impostors = o.players.map(function (_, i) { return i; });
+    var round = { players: o.players.slice(), session: session, mode: mode, twist: twist, modifier: modifier, impostors: impostors,
+      impKnow: mode === 'double' ? !!opt.impKnow : twist === 'partners', elim: mode === 'double' && !!opt.elim, hiddenCount: twist === 'hidden' || twist === 'nobody' || twist === 'everyone',
+      finalForced: twist === 'lastchance', specials: session === 'mystery' || (session === 'chaos' && !!twist), decoyId: null, decoy: null, agent: null, agentKnows: null };
+    round.starter = o.randomStarter === false ? 0 : (function () { var st = Math.floor(rng() * n); if (n > 1 && st === last.starter) st = (st + 1 + Math.floor(rng() * (n - 1))) % n; return st; })();
+    if (twist === 'agent') { var civs = idx.slice(k); round.agent = civs[Math.floor(rng() * civs.length)]; round.agentKnows = impostors[0]; }
+    var bagReset = false;
+    if (mode === 'wrongq') { // questions: id 'q.<i>' in the same shuffle bag as words
+      var qs = o.questions, free = qs.map(function (_, i) { return i; }).filter(function (i) { return !o.used['q.' + i] && 'q.' + i !== last.wordId; });
+      if (!free.length) { qs.forEach(function (_, i) { delete o.used['q.' + i]; }); free = qs.map(function (_, i) { return i; }).filter(function (i) { return 'q.' + i !== last.wordId || qs.length === 1; }); bagReset = true; }
+      var qi = free[Math.floor(rng() * free.length)], q = qs[qi], flip = rng() < .5, bg = o.wl === 'bg';
+      o.used['q.' + qi] = 1;
+      var A = bg ? q[2] : q[0], Bq = bg ? q[3] : q[1];
+      round.catId = 'questions'; round.wordId = 'q.' + qi; round.word = flip ? Bq : A; round.decoy = flip ? A : Bq; round.decoyId = round.wordId + '.b';
+      round.hint = { level: 'expert', tags: [], text: null, showCat: false }; round.choices = [];
+      return { round: round, bagReset: bagReset };
+    }
+    var pick = null, decoy = null;
+    if (mode === 'undercover' && o.pairs && o.pairs.length) { // curated pairs whose words are in the selected categories
+      var cand = [];
+      o.pairs.forEach(function (pr) { [0, 1].forEach(function (side) {
+        var main = findEntry(o.categories, pr[side]), other = findEntry(o.categories, pr[1 - side]);
+        if (main && other && o.selected.indexOf(main.cat.id) >= 0 && !o.used[main.entry[0]] && main.entry[0] !== last.wordId) cand.push({ main: main, other: other });
+      }); });
+      if (cand.length) { var c = cand[Math.floor(rng() * cand.length)]; pick = { cat: c.main.cat, entry: c.main.entry }; decoy = c.other.entry; o.used[pick.entry[0]] = 1; }
+    }
+    if (!pick) { var pw = pickWord(o.categories, o.selected, o.used, rng, last); pick = { cat: pw.cat, entry: pw.entry }; bagReset = pw.bagReset; }
+    if (mode === 'undercover' && !decoy) decoy = pickDecoy(o.categories, pick.cat, pick.entry, rng);
+    if (mode === 'undercover' && !decoy) mode = round.mode = 'classic';
+    var level = mode === 'blind' ? 'expert' : (o.hintLevel || 'normal');
+    round.catId = pick.cat.id; round.wordId = pick.entry[0]; round.word = pick.entry[1];
+    round.hint = hintFor(pick.entry, pick.cat, level, { rng: rng, hints: o.hints, recent: o.recentHints });
+    if (mode === 'blind' && opt.blindCat) round.hint.showCat = true;
+    if (twist === 'everyone') round.hint = hintFor(pick.entry, pick.cat, 'normal', { rng: rng, hints: o.hints, recent: o.recentHints }); // everyone gets the same clue
+    if (decoy) { round.decoyId = decoy[0]; round.decoy = decoy[1]; }
     round.choices = buildChoices(o.categories, pick.cat, pick.entry, rng, 4, decoy ? [decoy[1]] : null);
-    return { round: round, bagReset: pick.bagReset };
+    return { round: round, bagReset: bagReset };
   }
 
-  /* ---------- custom word packs ---------- */
   // one word per line; optional hint after " - ", " – ", " — " or ":" (so "Spider-Man" stays one word)
   function parsePack(text, prefix) {
     var words = [], errors = [], seen = {};
@@ -208,12 +270,14 @@
 
   /* ---------- party scoreboard ---------- */
   // civilians: +1 for a civilian win, +1 for voting for an impostor; impostors: +2 for an impostor win
-  function scoreRound(n, impostors, ballots, outcome) {
-    var pts = [], civWin = outcome.winner === 'civilians';
+  function scoreRound(n, impostors, ballots, outcome, round) {
+    var pts = [], civWin = outcome.winner === 'civilians', tw = round && round.twist;
     for (var i = 0; i < n; i++) {
       var p = 0, b = ballots[i];
-      if (impostors.indexOf(i) >= 0) { if (!civWin) p += 2; }
+      if (tw === 'nobody' || tw === 'everyone') { if (b === (tw === 'nobody' ? NONE : ALL)) p += 2; pts.push(p); continue; } // spotting the twist pays
+      if (impostors.indexOf(i) >= 0) { if (outcome.winner === 'impostors') p += 2; }
       else { if (civWin) p += 1; if (b !== null && b !== undefined && b >= 0 && impostors.indexOf(b) >= 0) p += 1; }
+      if (round && round.agent === i && civWin && (!outcome.accused || outcome.accused !== i)) p += 1; // double agent bonus
       pts.push(p);
     }
     return pts;
@@ -235,6 +299,7 @@
   Clock.prototype.done = function () { return this.remaining() <= 0; };
   Clock.prototype.room = function () { return this.max - this.total; };
   Clock.prototype.extend = function (ms) { if (this.t0 !== null) { this.base = this.elapsed(); this.t0 = this.mono(); } else this.base = this.elapsed(); var add = Math.min(ms, this.room()); if (add <= 0) return 0; this.total += add; return add; };
+  Clock.prototype.cutTo = function (ms) { if (this.remaining() <= ms) return false; var e = this.elapsed(); if (this.t0 !== null) this.t0 = this.mono(); this.base = e; this.total = e + ms; return true; }; // Speed Trap
   Clock.prototype.save = function () { return { total: this.total, base: this.elapsed(), running: this.running(), at: Date.now() }; };
   Clock.restore = function (s, now) {
     var c = new Clock(s.total, now); c.base = s.base;
@@ -243,38 +308,54 @@
   };
 
   /* ---------- voting ---------- */
-  function validateVote(voter, target, n, ballots) {
+  function validateVote(voter, target, n, ballots, o) {
+    o = o || {};
     if (voter < 0 || voter >= n) return 'bad-voter';
+    if ((o.out || []).indexOf(voter) >= 0) return 'eliminated';
     if (ballots[voter] !== null && ballots[voter] !== undefined) return 'already-voted';
-    if (target === null) return null; // abstain is allowed
+    if (target === null || target === -1) return null; // abstain is allowed
+    if (target === NONE || target === ALL) return o.specials ? null : 'bad-target';
     if (target < 0 || target >= n) return 'bad-target';
+    if ((o.out || []).indexOf(target) >= 0) return 'eliminated';
     if (target === voter) return 'self-vote';
     return null;
   }
-  // ballots[i] = target index | -1 (explicit abstain) | null (not cast: abstention at timeout)
   function tally(ballots, impostors) {
-    var n = ballots.length, counts = ballots.map(function () { return 0; }), abstain = 0;
-    ballots.forEach(function (b) { if (b === null || b === undefined || b < 0) abstain++; else counts[b]++; });
-    var top = Math.max.apply(null, counts), leaders = [];
+    var n = ballots.length, counts = ballots.map(function () { return 0; }), abstain = 0, none = 0, all = 0;
+    ballots.forEach(function (b) { if (b === NONE) none++; else if (b === ALL) all++; else if (b === null || b === undefined || b < 0) abstain++; else counts[b]++; });
+    var top = Math.max(none, all, Math.max.apply(null, counts)), leaders = [];
     counts.forEach(function (c, i) { if (c === top && top > 0) leaders.push(i); });
+    if (none === top && top > 0) leaders.push(NONE); if (all === top && top > 0) leaders.push(ALL);
     var topIdx = leaders.length === 1 ? leaders[0] : null;
-    var caught = topIdx !== null && impostors.indexOf(topIdx) >= 0;
-    var kind = top === 0 ? 'novotes' : leaders.length > 1 ? 'tie' : caught ? 'caught' : 'wrongperson';
-    return { counts: counts, abstain: abstain, top: top, leaders: leaders, topIdx: topIdx, caught: caught, kind: kind };
+    var caught = topIdx !== null && topIdx >= 0 && impostors.indexOf(topIdx) >= 0;
+    var kind = top === 0 ? 'novotes' : leaders.length > 1 ? 'tie' : topIdx === NONE ? 'nobody' : topIdx === ALL ? 'everyone' : caught ? 'caught' : 'wrongperson';
+    return { counts: counts, abstain: abstain, none: none, all: all, top: top, leaders: leaders, topIdx: topIdx, caught: caught, kind: kind };
   }
-  function resolve(t, finalChanceOn, guessCorrect) {
+  function resolve(t, finalChanceOn, guessCorrect, round) {
+    var tw = round && round.twist;
+    if (tw === 'nobody') return t.kind === 'nobody' ? { winner: 'civilians', reason: 'nobody-spotted' } : { winner: 'none', reason: 'nobody-fooled' };
+    if (tw === 'everyone') return t.kind === 'everyone' ? { winner: 'civilians', reason: 'everyone-spotted' } : { winner: 'none', reason: 'everyone-fooled' };
+    if (t.kind === 'nobody' || t.kind === 'everyone') return { winner: 'impostors', reason: 'wrong-special' };
     if (!t.caught) return { winner: 'impostors', reason: t.kind === 'wrongperson' ? 'wrong-accusation' : t.kind === 'tie' ? 'tie' : 'no-votes' };
     if (!finalChanceOn) return { winner: 'civilians', reason: 'caught' };
     return guessCorrect ? { winner: 'impostors', reason: 'final-guess' } : { winner: 'civilians', reason: 'caught-wrong-guess' };
   }
+  // Double Trouble with elimination: after a correct catch, keep voting while impostors are left and still outnumbered
+  function nextElimination(round, out) {
+    var left = round.impostors.filter(function (i) { return out.indexOf(i) < 0; }), civ = round.players.length - out.length - left.length;
+    if (!left.length) return { done: true, winner: 'civilians', reason: 'all-caught' };
+    if (left.length >= civ) return { done: true, winner: 'impostors', reason: 'outnumbered' };
+    return { done: false, left: left.length };
+  }
 
   /* ---------- phases ---------- */
   var FLOW = {
-    home: ['lobby', 'categories', 'settings', 'stats', 'howto', 'reveal', 'ready', 'discussion', 'voting', 'accusation', 'finalguess', 'results'], // last ones = Continue Party
-    lobby: ['home', 'categories', 'settings', 'reveal'],
-    categories: ['home', 'lobby', 'pack'], pack: ['categories'], settings: ['home', 'lobby'], stats: ['home'], howto: ['home'],
+    home: ['lobby', 'modes', 'categories', 'settings', 'stats', 'howto', 'reveal', 'ready', 'discussion', 'voting', 'accusation', 'finalguess', 'results'], // last ones = Continue Party
+    lobby: ['home', 'modes', 'categories', 'settings', 'reveal'],
+    modes: ['home', 'lobby', 'settings'],
+    categories: ['home', 'lobby', 'pack'], pack: ['categories'], settings: ['home', 'lobby', 'modes'], stats: ['home'], howto: ['home'],
     reveal: ['ready', 'home'], ready: ['discussion', 'home'], discussion: ['voting', 'home'],
-    voting: ['accusation', 'home'], accusation: ['finalguess', 'results', 'home'],
+    voting: ['accusation', 'home'], accusation: ['finalguess', 'results', 'voting', 'home'],
     finalguess: ['results', 'home'], results: ['reveal', 'lobby', 'categories', 'home']
   };
   function canGo(from, to) { return !!FLOW[from] && FLOW[from].indexOf(to) >= 0; }
@@ -284,7 +365,7 @@
   function P(s, name) { var k = nameKey(name); return s.players[k] || (s.players[k] = { name: name.trim(), played: 0, asImp: 0, impWins: 0, escapes: 0, correctVotes: 0, suspected: 0 }); }
   function applyResult(s, r) { // r: {players, impostors, ballots, tally, outcome, guessCorrect|null}
     s.games++;
-    if (r.outcome.winner === 'civilians') { s.civWins++; s.streak++; s.best = Math.max(s.best, s.streak); } else { s.impWins++; s.streak = 0; }
+    if (r.outcome.winner === 'civilians') { s.civWins++; s.streak++; s.best = Math.max(s.best, s.streak); } else if (r.outcome.winner === 'impostors') { s.impWins++; s.streak = 0; }
     if (r.tally.caught) s.caught++; else s.escaped++;
     if (r.guessCorrect === true) s.guessRight++; if (r.guessCorrect === false) s.guessWrong++;
     r.players.forEach(function (nm, i) {
@@ -305,7 +386,7 @@
   return {
     LIMITS: LIMITS, norm: norm, nameKey: nameKey, shuffle: shuffle, seeded: seeded, clamp: clamp, fmt: fmt,
     validateNames: validateNames, resizeNames: resizeNames, maxImpostors: maxImpostors, validateData: validateData,
-    pickWord: pickWord, hintFor: hintFor, tagCounts: tagCounts, HINT_LEVELS: LEVELS, buildChoices: buildChoices, pickDecoy: pickDecoy, createRound: createRound, parsePack: parsePack, scoreRound: scoreRound,
+    MODES: MODES, TWISTS: TWISTS, MODIFIERS: MODIFIERS, NONE: NONE, ALL: ALL, modeAllowed: modeAllowed, nextElimination: nextElimination, pickWord: pickWord, hintFor: hintFor, tagCounts: tagCounts, HINT_LEVELS: LEVELS, buildChoices: buildChoices, pickDecoy: pickDecoy, createRound: createRound, parsePack: parsePack, scoreRound: scoreRound,
     Clock: Clock, validateVote: validateVote, tally: tally, resolve: resolve, FLOW: FLOW, canGo: canGo,
     emptyStats: emptyStats, applyResult: applyResult, awards: awards
   };

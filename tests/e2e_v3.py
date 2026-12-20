@@ -75,7 +75,7 @@ with sync_playwright() as p:
     act(pg, 'to-settings'); pg.wait_for_timeout(100); act(pg, 'lang', v='en'); pg.wait_for_timeout(100)
     act(pg, 'wlang', v='en'); pg.wait_for_timeout(100)
     # ---------- Undercover ----------
-    act(pg, 'set', k='mode', v='undercover'); pg.wait_for_timeout(150)
+    act(pg, 'to-modes'); pg.wait_for_timeout(150); act(pg, 'pickmode', m='undercover'); pg.wait_for_timeout(100); act(pg, 'modesdone'); pg.wait_for_timeout(150)
     ok('settings: Undercover selected, hint setting marked unused', ev(pg, "FakeItApp.P.mode") == 'undercover' and 'Not used in Undercover' in pg.inner_text('.scroll'))
     pg.screenshot(path='shots/24-settings-v3.png', full_page=True)
     act(pg, 'back'); pg.wait_for_timeout(150)
@@ -113,7 +113,7 @@ with sync_playwright() as p:
     ok('scoreboard reset clears points', ev(pg, "Object.keys(FakeItApp.P.board).length") == 0 and pg.locator('#board .plus').count() == 0)
     ok('results do not replay the animation after a reset', ev(pg, "[...document.querySelectorAll('#res .stg')].every(e=>e.classList.contains('show'))"))
     act(pg, 'tomenu'); pg.wait_for_timeout(150)
-    act(pg, 'to-settings'); act(pg, 'set', k='mode', v='classic'); act(pg, 'back'); pg.wait_for_timeout(100)
+    ev(pg, "FakeItApp.P.mode='classic'"); pg.wait_for_timeout(50)
     # ---------- Custom packs ----------
     act(pg, 'to-categories'); pg.wait_for_timeout(150); act(pg, 'newpack'); pg.wait_for_timeout(150)
     ok('pack editor opens', ev(pg, "FakeItApp.phase") == 'pack')

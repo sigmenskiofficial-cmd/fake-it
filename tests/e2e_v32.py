@@ -31,7 +31,7 @@ with sync_playwright() as p:
     pg.click('[data-a=qsound]'); pg.wait_for_timeout(100)
     ok('home: sound button mutes', ev(pg, "FakeItApp.P.sound") is False and ev(pg, "document.querySelector('[data-a=qsound]').getAttribute('aria-pressed')") == 'false')
     pg.click('[data-a=qsound]')
-    ok('home: version label', 'v3.2' in pg.inner_text('.ver'))
+    ok('home: version label', 'v4.0' in pg.inner_text('.ver'))
     ev(pg, "FakeItApp.ACT.back()"); pg.wait_for_timeout(100)
     ok('home: back once shows a toast instead of exiting', 'back again' in (pg.inner_text('.toast') if pg.query_selector('.toast') else ''))
 

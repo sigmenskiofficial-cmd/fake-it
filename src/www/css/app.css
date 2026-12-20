@@ -589,3 +589,42 @@ h3.sec{color:var(--pur)}
 .row.on .chk{background:var(--pur);border-color:transparent}
 .row.on .chk svg{stroke:#fff}
 .btn.b{background:var(--pur3);color:#CDBBFF;box-shadow:none!important}
+/* ---------- v4 modes ---------- */
+.mcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px;margin-bottom:10px;border-radius:var(--r-lg);background:var(--sf);border:1px solid var(--ln);box-shadow:var(--sh1);transition:transform .28s var(--spring),background .2s}
+.mcard:active{transform:scale(.97)}
+.mcard .mi{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--pur3);color:#CDBBFF;flex:none}
+.mcard .mt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mcard .mt b{font-family:var(--fd);font-size:1.12rem}
+.mcard .mt small{color:var(--tx2);font-weight:700;line-height:1.25}
+.mcard .mt em{font-style:normal;color:var(--yel);font-size:.8rem;font-weight:900}
+.mcard.on{background:var(--sf2);box-shadow:0 0 0 2px var(--pur),var(--sh1)}
+.mcard.on .mi{background:var(--pur);color:#fff}
+.mcard.off{opacity:.55}
+.mopts{margin:-2px 0 14px}
+.mopts .rules{margin:0 0 10px;color:var(--tx);opacity:.9;line-height:1.4}
+.mopts h4{margin:10px 0 8px}
+.pill.mpill{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px;border-radius:var(--r-md);background:var(--sf);margin-bottom:10px}
+.pill.mpill>svg.i:first-child{color:var(--pur)}
+.pill.mpill span{flex:1;display:flex;flex-direction:column;line-height:1.15}
+.pill.mpill small{color:var(--tx2);font-size:.75rem;text-transform:uppercase;font-weight:900}
+.pill.mpill b{font-family:var(--fd);font-size:1.05rem}
+svg.i.fl{transform:scaleX(-1);opacity:.5}
+.home .pill.mpill{margin-bottom:0}
+.secret{margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(0,0,0,.28);color:#fff;font-weight:900;font-size:.95rem;line-height:1.3}
+.rule{display:flex;align-items:center;gap:10px;margin:12px auto 0;max-width:100%;padding:10px 14px;border-radius:var(--r-md);background:var(--pur3);color:#E4DAFF;font-weight:900;line-height:1.25;text-align:left}
+.rule svg.i{color:var(--pur);flex:none}
+.opt.vs{grid-column:span 1;flex-direction:column;justify-content:center;gap:6px;min-height:clamp(120px,36vw,170px);margin:0;border-radius:var(--r-lg);background:var(--sf2);font-family:var(--fd);text-align:center}
+.opt.vs svg.i{width:34px;height:34px;color:var(--pur)}
+.opt.vs.on{background:var(--pur);color:#fff}.opt.vs.on svg.i{color:#fff}
+.win.n{background:var(--pur)}
+.kv.col{flex-direction:column;align-items:flex-start;gap:4px}
+.kv.col b{text-align:left}
+.kv.col small{color:var(--tx2);font-weight:700}
+.card.over h4{margin-bottom:6px;color:var(--yel)}
+.chip.setup{display:inline-flex;gap:0;padding:0;overflow:hidden}
+.chip.setup button{padding:0 12px;min-height:44px;font-weight:900}
+.chip.setup .x{padding:0 10px;opacity:.7}
+.chip.setup .x svg.i{width:16px;height:16px}
+.face.qcard{background:var(--pur);color:#fff}
+.mopts .set{box-shadow:none!important;background:var(--sf2);border:0!important}
+@media (max-height:620px){.home .pill.mpill{padding:6px 12px}.home .pill.mpill small{display:none}.home .hbtns{gap:7px}.hero{margin-top:46px}.home .lineup .lt .tc{width:min(17vw,62px)}}
