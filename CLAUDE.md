@@ -23,7 +23,7 @@ You are continuing work on **Fake It**, an offline pass-and-play impostor word p
   - `js/i18n.js` — `window.I18N.en` / `.bg`, same keys in both (test this).
   - `js/hints.js` — generated hint tags (do not hand-edit; edit tools/hint-src and run `node tools/build-hints.js write`). `js/modes-data.js` — Wrong Question pairs + Undercover pairs.
   - `css/app.css`, bundled Nunito font, `manifest.webmanifest`, `sw.js` (network-first, registers only on https top-level outside Capacitor), `icons/`.
-- `android/` — Capacitor 7 project (`webDir: src/www`), portrait, FLAG_SECURE `PrivacyPlugin.java`, no INTERNET permission, versionName 3.0. Run `npx cap sync android` after web changes.
+- `android/` — Capacitor 7 project (`webDir: src/www`), portrait, FLAG_SECURE `PrivacyPlugin.java`, no INTERNET permission, versionName 4.0. Run `npx cap sync android` after web changes.
 - `.github/workflows/android.yml` builds a debug APK; `pages.yml` publishes `src/www` to GitHub Pages.
 - `tests/engine.test.js` (93 unit tests), `tests/e2e.py` (75), `tests/e2e_v3.py` (~42), `tests/e2e_v32.py` (47), `tests/e2e_v4.py` (38 checks for modes/hints). `tools/simulate.js N` runs N random rounds across all modes.
 
@@ -31,8 +31,8 @@ You are continuing work on **Fake It**, an offline pass-and-play impostor word p
 ```
 cd src/www && python3 -m http.server 8765      # keep running
 npm test                                        # unit tests
-python3 tests/e2e.py && python3 tests/e2e_v3.py && python3 tests/e2e_v32.py && python3 tests/e2e_v4.py # browser tests
-node tools/simulate.js 100000                    # engine simulation (need playwright + chromium)
+python3 tests/e2e.py && python3 tests/e2e_v3.py && python3 tests/e2e_v32.py && python3 tests/e2e_v4.py # browser tests (need playwright + chromium)
+node tools/simulate.js 100000                    # engine simulation
 ```
 All must pass with 0 JS errors before you call anything done. Add tests for every new feature.
 
