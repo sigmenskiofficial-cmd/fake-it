@@ -13,8 +13,8 @@
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:background">@null</item>
-        <item name="android:statusBarColor">#101117</item>
-        <item name="android:navigationBarColor">#101117</item>
+        <item name="android:statusBarColor">#0B0B12</item>
+        <item name="android:navigationBarColor">#0B0B12</item>
     </style>
 
 

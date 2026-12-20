@@ -224,4 +224,20 @@ t('fair rotation: last round\'s impostor is skipped while others are free', () =
 t('fair rotation never blocks a round (everyone avoided -> still valid)', () => { const r = E.createRound({ players: players(4), categories: cats, selected: allIds, used: {}, impostorCount: 2, avoid: [0, 1, 2] }).round; assert.strictEqual(r.impostors.length, 1); const r2 = E.createRound({ players: players(6), categories: cats, selected: allIds, used: {}, impostorCount: 2, avoid: [0, 1, 2, 3, 4, 5] }).round; assert.strictEqual(new Set(r2.impostors).size, 2); });
 t('category presets only name real categories', () => { const src = require('fs').readFileSync(__dirname + '/../src/www/js/app.js', 'utf8'); const blk = src.slice(src.indexOf('var PRESETS'), src.indexOf('var FIRST')); const ids = new Set(DATA.categories.map(c => c.id)); const used = blk.match(/'[a-z-]+'/g).map(x => x.slice(1, -1)); const bad = used.filter(x => !ids.has(x)); assert.deepStrictEqual(bad, []); });
 t('no obscure leftovers: removed words stay removed', () => { const all = new Set(); DATA.categories.forEach(c => c.words.forEach(w => all.add(w[1]))); ['Kohlrabi', 'Theremin', 'Pachycephalosaurus', 'Quasar', 'Magna Carta', 'Weimaraner', 'Larisa Latynina', 'Ignazhden'].forEach(w => assert(!all.has(w), w)); });
+t('anti-repeat: never the same word twice in a row, even across bag resets', () => {
+  const small = [{ id: 's', words: [['s.a', 'A', 'x y'], ['s.b', 'B', 'x y'], ['s.c', 'C', 'x y']] }], used = {}; let last = null;
+  for (let i = 0; i < 300; i++) { const p = E.pickWord(small, ['s'], used, E.seeded(i), last ? { wordId: last } : null); assert.notStrictEqual(p.entry[0], last); last = p.entry[0]; }
+});
+t('anti-repeat: avoids last round\'s category while others are available', () => {
+  const two = [{ id: 'a', words: [['a.1', 'A1', 'x y'], ['a.2', 'A2', 'x y']] }, { id: 'b', words: [['b.1', 'B1', 'x y'], ['b.2', 'B2', 'x y']] }];
+  for (let i = 0; i < 100; i++) assert.strictEqual(E.pickWord(two, ['a', 'b'], {}, E.seeded(i), { catId: 'a' }).cat.id, 'b');
+});
+t('anti-repeat: first speaker is not the same as last round', () => {
+  for (let i = 0; i < 200; i++) { const r = E.createRound({ players: players(5), categories: cats, selected: allIds, used: {}, rng: E.seeded(i), last: { starter: 2 } }).round; assert.notStrictEqual(r.starter, 2); }
+});
+t('word pool exhaustion resets without looping forever (1000 rounds on one category)', () => {
+  const c = [DATA.categories[0]], used = {}; let resets = 0, last = null;
+  for (let i = 0; i < 1000; i++) { const p = E.pickWord(c, [c[0].id], used, E.seeded(i), last); if (p.bagReset) resets++; last = { wordId: p.entry[0] }; }
+  assert(resets >= Math.floor(1000 / c[0].words.length) - 1, resets);
+});
 console.log('\n' + pass + ' passed, ' + fail + ' failed'); if (fail) { console.log(failures); process.exit(1); }

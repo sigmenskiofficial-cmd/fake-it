@@ -390,7 +390,7 @@
   /* ---------- starting a round ---------- */
   function newRound(prev) {
     var players = P.names.map(function (s) { return s.trim().replace(/\s+/g, ' '); });
-    var wl = wordLang(), r = E.createRound({ players: players, categories: allCats(wl), selected: P.selected, used: P.used, impostorCount: P.imp, hintLevel: P.hint, hints: HN, recentHints: P.recentHints || {}, randomStarter: P.starter, mode: P.mode, avoid: P.fair && prev ? prev.impostors : null });
+    var wl = wordLang(), r = E.createRound({ players: players, categories: allCats(wl), selected: P.selected, used: P.used, impostorCount: P.imp, hintLevel: P.hint, hints: HN, recentHints: P.recentHints || {}, last: prev && prev.last ? prev.last : (G && G.round ? { wordId: G.round.wordId, catId: G.round.catId, starter: G.round.starter } : null), randomStarter: P.starter, mode: P.mode, avoid: P.fair && prev ? prev.impostors : null });
     r.round.wl = wl;
     if (r.round.hint.tags && r.round.hint.tags.length) { P.recentHints = P.recentHints || {}; P.recentHints[r.round.wordId] = r.round.hint.tags[0]; var rk = Object.keys(P.recentHints); if (rk.length > 400) rk.slice(0, rk.length - 400).forEach(function (k) { delete P.recentHints[k]; }); }
     G = { players: players, round: r.round, ri: 0, ballots: players.map(function () { return null; }), vi: 0, clock: null, vclock: null, guess: null, statsApplied: false, tally: null, outcome: null, boardApplied: false, roundPts: null, roundNo: prev ? (prev.roundNo || 1) + 1 : 1 };
@@ -730,7 +730,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') back(); else if (e.key === ' ' && phase === 'discussion' && !modal) { e.preventDefault(); ACT.tpause(); } });
   try { var cap = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App; if (cap) cap.addListener('backButton', back); } catch (e) { }
 
-  function applyLook() { var th = P.theme === 'auto' ? (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : P.theme; document.documentElement.dataset.theme = th; document.documentElement.dataset.size = P.size || 'n'; var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', th === 'light' ? '#F6F0E4' : '#F23948'); }
+  function applyLook() { var th = P.theme === 'auto' ? (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : P.theme; document.documentElement.dataset.theme = th; document.documentElement.dataset.size = P.size || 'n'; var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', th === 'light' ? '#F4F3F8' : '#0B0B12'); }
   applyLook(); try { matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () { if (P.theme === 'auto') applyLook(); }); } catch (e) { }
   if (reduced()) root.classList.add('rm');
   window.FakeItApp = { get phase() { return phase; }, get G() { return G; }, get P() { return P; }, go: go, ACT: ACT };

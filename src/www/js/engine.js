@@ -66,15 +66,20 @@
   }
 
   /* ---------- shuffle bag: no repeats until selected categories are exhausted ---------- */
-  function pickWord(categories, selectedIds, used, rng) {
-    rng = rng || Math.random;
+  /* Shuffle-bag word picker. Every word of the selected categories is played once before any repeats;
+   * when the bag is empty it refills (bagReset) but never hands out last round's word again, and it avoids
+   * last round's category while another one still has words, so similar words don't come back-to-back. */
+  function pickWord(categories, selectedIds, used, rng, last) {
+    rng = rng || Math.random; last = last || {};
     var sel = categories.filter(function (c) { return selectedIds.indexOf(c.id) >= 0 && c.words.length; });
     if (!sel.length) throw new Error('no categories selected');
     var avail = sel.filter(function (c) { return c.words.some(function (w) { return !used[w[0]]; }); });
     var reset = false;
     if (!avail.length) { sel.forEach(function (c) { c.words.forEach(function (w) { delete used[w[0]]; }); }); avail = sel; reset = true; }
+    if (avail.length > 1 && last.catId) { var other = avail.filter(function (c) { return c.id !== last.catId; }); if (other.length) avail = other; }
     var cat = avail[Math.floor(rng() * avail.length)];
     var pool = cat.words.filter(function (w) { return !used[w[0]]; });
+    if (pool.length > 1 && last.wordId) pool = pool.filter(function (w) { return w[0] !== last.wordId; });
     var entry = pool[Math.floor(rng() * pool.length)];
     used[entry[0]] = 1;
     return { cat: cat, entry: entry, bagReset: reset };
@@ -162,7 +167,7 @@
     var rng = o.rng || Math.random, n = o.players.length;
     if (n < LIMITS.minPlayers || n > LIMITS.maxPlayers) throw new Error('bad player count');
     var k = clamp(o.impostorCount || 1, 1, maxImpostors(n));
-    var pick = pickWord(o.categories, o.selected, o.used, rng);
+    var pick = pickWord(o.categories, o.selected, o.used, rng, o.last);
     var idx = shuffle(o.players.map(function (_, i) { return i; }), rng);
     // fair rotation: players who were impostor last round go to the back of the line (if enough others are left)
     var avoid = Array.isArray(o.avoid) ? o.avoid.filter(function (i) { return i >= 0 && i < n; }) : [];
@@ -174,7 +179,7 @@
     var round = {
       players: o.players.slice(), catId: pick.cat.id, wordId: pick.entry[0], word: pick.entry[1],
       hint: hintFor(pick.entry, pick.cat, o.hintLevel || 'normal', { rng: rng, hints: o.hints, recent: o.recentHints }), impostors: impostors,
-      starter: o.randomStarter === false ? 0 : Math.floor(rng() * n),
+      starter: o.randomStarter === false ? 0 : (function () { var st = Math.floor(rng() * n); if (n > 1 && o.last && st === o.last.starter) st = (st + 1 + Math.floor(rng() * (n - 1))) % n; return st; })(),
       mode: mode, decoyId: decoy ? decoy[0] : null, decoy: decoy ? decoy[1] : null
     };
     round.choices = buildChoices(o.categories, pick.cat, pick.entry, rng, 4, decoy ? [decoy[1]] : null);
